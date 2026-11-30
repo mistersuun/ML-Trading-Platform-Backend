@@ -1,9 +1,9 @@
 {
   "inception": "2026-10-15",
-  "last_asof": "2026-11-25",
+  "last_asof": "2026-11-30",
   "books": {
     "QQQ": {
-      "equity": 24986.88,
+      "equity": 24728.3,
       "bench_start": 718.55,
       "trades": [
         {
@@ -455,11 +455,26 @@
           "r": -1.017,
           "pnl": -256.84,
           "fees": 2.0
+        },
+        {
+          "date": "2026-11-30",
+          "trade": true,
+          "side": "long",
+          "shares": 103,
+          "entry": 656.6157,
+          "stop": 654.19,
+          "target": 680.8722,
+          "exit": 654.1246,
+          "exit_time": "10:10",
+          "reason": "stop",
+          "r": -1.035,
+          "pnl": -258.58,
+          "fees": 2.0
         }
       ]
     },
     "SPY": {
-      "equity": 28303.78,
+      "equity": 28122.17,
       "bench_start": 766.24,
       "trades": [
         {
@@ -910,6 +925,21 @@
           "reason": "stop",
           "r": -1.014,
           "pnl": -290.03,
+          "fees": 2.0
+        },
+        {
+          "date": "2026-11-30",
+          "trade": true,
+          "side": "long",
+          "shares": 154,
+          "entry": 732.0632,
+          "stop": 730.97,
+          "target": 742.9952,
+          "exit": 730.8969,
+          "exit_time": "09:35",
+          "reason": "stop",
+          "r": -0.642,
+          "pnl": -181.61,
           "fees": 2.0
         }
       ]

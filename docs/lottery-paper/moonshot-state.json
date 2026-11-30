@@ -37,7 +37,22 @@
    "underlying_close": 150.49,
    "proceeds": 344.35,
    "multiple": 0.4919
+  },
+  {
+   "week_of": "2026-11-30",
+   "label": "NVDA 2026-12-04 157.5C",
+   "symbol": "NVDA",
+   "ret5": 0.2152,
+   "spot": 152.55,
+   "strike": 157.5,
+   "expiry": "2026-12-04",
+   "contract_id": 945280937,
+   "qty": 2,
+   "entry": 3.45,
+   "cost": 691.3,
+   "unspent": 8.7,
+   "settled": false
   }
  ],
- "last_asof": "2026-11-27"
+ "last_asof": "2026-11-30"
 }

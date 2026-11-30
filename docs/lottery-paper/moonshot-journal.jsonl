@@ -2,3 +2,4 @@
 {"asof": "2026-11-20", "events": ["settle TSLA 2026-11-20 392.5C x1 at 0.00 (TSLA 345.82): US$700 -> US$234.35 (0.33x)"]}
 {"asof": "2026-11-23", "events": ["buy NVDA 2026-11-27 172.5C x1 at 3.55 (US$355.65; US$344.35 unspent)"]}
 {"asof": "2026-11-27", "events": ["settle NVDA 2026-11-27 172.5C x1 at 0.00 (NVDA 150.49): US$700 -> US$344.35 (0.49x)"]}
+{"asof": "2026-11-30", "events": ["buy NVDA 2026-12-04 157.5C x2 at 3.45 (US$691.30; US$8.70 unspent)"]}
