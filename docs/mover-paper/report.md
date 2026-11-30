@@ -1,20 +1,18 @@
 # Y7 Mover sprint: US$1,000 to US$200,000
 
-As of 2026-11-30T12:06 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
+As of 2026-11-30T13:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
 
 | | Value |
 |---|---:|
-| Equity | **US$2,751.05** |
+| Equity | **US$3,282.10** |
 | Status | live |
-| Progress to US$200,000 | 1.38% |
-| US$1,000 in SPY | US$1,014.10 |
-| Closed trades | 5 (2 wins) |
+| Progress to US$200,000 | 1.64% |
+| US$1,000 in SPY | US$1,016.79 |
+| Closed trades | 6 (3 wins) |
 
 ## Last check
 
-- hold GOOGL 2026-11-30 292.5C x43: bid 0.40 vs entry 0.23
-
-Open: GOOGL 2026-11-30 292.5C x43, entry 0.23 at 2026-11-30T11:25, last bid 0.40.
+- sell GOOGL 2026-11-30 292.5C x43 at 0.53 (take profit): P&L +1234.10
 
 ## Trades
 
@@ -25,3 +23,4 @@ Open: GOOGL 2026-11-30 292.5C x43, entry 0.23 at 2026-11-30T11:25, last bid 0.40
 | AMZN 2026-11-27 255C | 11 | AMZN +2.3% (1.1x a typical day) | 11-27T10:27 | 0.24 | 11-27T11:06 | 0.59 | take profit | +370.70 |
 | AMZN 2026-11-27 257.5C | 62 | AMZN +4.0% (2.0x a typical day) | 11-27T11:26 | 0.07 | 11-27T12:05 | 0.01 | final check | -452.60 |
 | GOOGL 2026-11-30 287.5C | 11 | GOOGL +2.8% (1.4x a typical day) | 11-30T10:25 | 0.21 | 11-30T11:06 | 1.63 | take profit | +1,547.70 |
+| GOOGL 2026-11-30 292.5C | 43 | GOOGL +4.7% (2.3x a typical day) | 11-30T11:25 | 0.23 | 11-30T13:05 | 0.53 | take profit | +1,234.10 |
