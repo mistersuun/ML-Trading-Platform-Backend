@@ -1,0 +1,1 @@
+{"ts": "2026-11-30T10:25", "kind": "fill", "source": "IBKR get_price_snapshot (bid_ask, 15 minutes delayed) of the ordered GOOGL 287.5 call, requested about 20 minutes after the order.", "quotes": [{"contract_id": 945710609, "underlying": "GOOGL", "right": "C", "strike": 287.5, "expiry": "2026-11-30", "bid": 0.2, "ask": 0.21, "delta": null}]}
