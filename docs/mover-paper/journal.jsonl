@@ -26,3 +26,4 @@
 {"ts": "2026-11-30T12:06", "kind": "regular", "events": ["hold GOOGL 2026-11-30 292.5C x43: bid 0.40 vs entry 0.23"], "equity": 2751.05, "cash": 1031.05, "status": "live", "pending": false, "bench_value": 1014.1}
 {"ts": "2026-11-30T13:05", "kind": "regular", "events": ["sell GOOGL 2026-11-30 292.5C x43 at 0.53 (take profit): P&L +1234.10"], "equity": 3282.1, "cash": 3282.1, "status": "live", "pending": false, "bench_value": 1016.79}
 {"ts": "2026-11-30T14:05", "kind": "regular", "events": ["nothing to do"], "equity": 3282.1, "cash": 3282.1, "status": "live", "pending": false, "bench_value": 1016.47}
+{"ts": "2026-11-30T15:06", "kind": "regular", "events": ["nothing to do"], "equity": 3282.1, "cash": 3282.1, "status": "live", "pending": false, "bench_value": 1015.99}
