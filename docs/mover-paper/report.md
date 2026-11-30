@@ -1,20 +1,20 @@
 # Y7 Mover sprint: US$1,000 to US$200,000
 
-As of 2026-11-30T11:25 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
+As of 2026-11-30T12:06 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
 
 | | Value |
 |---|---:|
-| Equity | **US$1,977.05** |
+| Equity | **US$2,751.05** |
 | Status | live |
-| Progress to US$200,000 | 0.99% |
-| US$1,000 in SPY | US$1,011.91 |
+| Progress to US$200,000 | 1.38% |
+| US$1,000 in SPY | US$1,014.10 |
 | Closed trades | 5 (2 wins) |
 
 ## Last check
 
-- buy GOOGL 2026-11-30 292.5C x43 at 0.23 (US$1016.95); ordered 11:06: GOOGL +4.7% (2.3x a typical day)
+- hold GOOGL 2026-11-30 292.5C x43: bid 0.40 vs entry 0.23
 
-Open: GOOGL 2026-11-30 292.5C x43, entry 0.23 at 2026-11-30T11:25, last bid 0.22.
+Open: GOOGL 2026-11-30 292.5C x43, entry 0.23 at 2026-11-30T11:25, last bid 0.40.
 
 ## Trades
 
