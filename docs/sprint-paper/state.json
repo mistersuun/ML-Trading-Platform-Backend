@@ -1,6 +1,18 @@
 {
- "cash": 1119.9,
- "position": null,
+ "cash": 570.7,
+ "position": {
+  "contract_id": 886494283,
+  "label": "SPY 2026-11-30 737C",
+  "strike": 737.0,
+  "expiry": "2026-11-30",
+  "qty": 8,
+  "entry": 0.68,
+  "entry_ts": "2026-11-30T10:05",
+  "entry_asof": "09:49:58",
+  "cost": 549.2,
+  "spy_entry": 732.35,
+  "mark": 0.67
+ },
  "trades": [
   {
    "contract_id": 927881262,
@@ -40,12 +52,12 @@
   }
  ],
  "day": {
-  "date": "2026-11-27",
-  "entries": 0,
+  "date": "2026-11-30",
+  "entries": 1,
   "stopped": false
  },
  "status": "live",
- "last_ts": "2026-11-27T12:05",
+ "last_ts": "2026-11-30T10:05",
  "inception": "2026-11-20T10:05",
  "spy_start": 715.84
 }

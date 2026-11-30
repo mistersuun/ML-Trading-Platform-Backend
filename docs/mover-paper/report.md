@@ -1,18 +1,20 @@
 # Y7 Mover sprint: US$1,000 to US$200,000
 
-As of 2026-11-27T12:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
+As of 2026-11-30T10:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
 
 | | Value |
 |---|---:|
 | Equity | **US$500.30** |
 | Status | live |
 | Progress to US$200,000 | 0.25% |
-| US$1,000 in SPY | US$1,005.64 |
+| US$1,000 in SPY | US$1,012.87 |
 | Closed trades | 4 (1 wins) |
 
 ## Last check
 
-- sell AMZN 2026-11-27 257.5C x62 at 0.01 (final check): P&L -452.60
+- order: buy GOOGL 2026-11-30 287.5C (delayed ask 0.32); GOOGL +2.8% (1.4x a typical day); movers GOOGL +2.8% (1.4x)
+
+Order waiting for its fill: GOOGL 2026-11-30 287.5C, placed 2026-11-30T10:05.
 
 ## Trades
 

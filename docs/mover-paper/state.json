@@ -1,7 +1,17 @@
 {
  "cash": 500.3,
  "position": null,
- "pending": null,
+ "pending": {
+  "ts": "2026-11-30T10:05",
+  "contract_id": 945710609,
+  "label": "GOOGL 2026-11-30 287.5C",
+  "underlying": "GOOGL",
+  "right": "C",
+  "strike": 287.5,
+  "expiry": "2026-11-30",
+  "reason": "GOOGL +2.8% (1.4x a typical day)",
+  "seen_ask": 0.32
+ },
  "trades": [
   {
    "contract_id": 943826160,
@@ -81,13 +91,13 @@
   }
  ],
  "day": {
-  "date": "2026-11-27",
-  "entries": 2,
+  "date": "2026-11-30",
+  "entries": 0,
   "stopped": false
  },
  "status": "live",
- "last_ts": "2026-11-27T12:05",
+ "last_ts": "2026-11-30T10:05",
  "inception": "2026-11-23T10:13",
  "spy_start": 721.9,
- "bench_last": 1005.64
+ "bench_last": 1012.87
 }
