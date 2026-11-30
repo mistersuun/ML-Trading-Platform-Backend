@@ -1,0 +1,68 @@
+{
+ "asof": "2026-11-30",
+ "target": "2026-12-01",
+ "made_at": "2026-11-30T22:49:27Z",
+ "method": "Each call follows the base rate computed tonight for that name from 5 years of daily bars: next-day direction after days of the same size (in units of the name's own 20-day volatility) and a similar close within the day's range. News: a broad month-end rally led by Alphabet (+7.4%) and Tesla (+3.4%); this week brings ISM manufacturing (Tue), Marvell earnings (Tue after the close), Snowflake and Salesforce (Wed) and the November jobs report (Fri 12-4, per BLS). Record so far: 44 of 90.",
+ "calls": [
+  {
+   "symbol": "SPY",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "+0.6% to 732.92 (5 days +6.2%), closing at 59% of the range. Days of this size were followed by an up day 54% of the time (n=476), 50% with a similar close (n=215). Coin flip; ISM manufacturing Tue, jobs report Fri 12-4."
+  },
+  {
+   "symbol": "QQQ",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "+1.1% to 658.15 (5 days +8.2%), mid-range close. 52% up after days of this size (n=486), 49% with a similar close (n=227). Coin flip."
+  },
+  {
+   "symbol": "NVDA",
+   "direction": "up",
+   "confidence": 0.55,
+   "reason": "+1.4% to 152.55, closing at 86% of the range after a 21% five-day rebound. 55% up after days of this size (n=494) and with a similar close (n=200)."
+  },
+  {
+   "symbol": "AAPL",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "-1.3% to 354.00, closing low in the range (26%). 53% up after days of this size (n=352), 49% with a similar close. Coin flip."
+  },
+  {
+   "symbol": "MSFT",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "-1.2% to 487.20, closing near the low (14%). 51% up after days of this size (n=448), 52% with a similar close (n=201)."
+  },
+  {
+   "symbol": "AMZN",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "+1.8% to 258.74 (20 days +7.7%). 50% up after days of this size (n=379), 53% with a similar close (n=143)."
+  },
+  {
+   "symbol": "META",
+   "direction": "up",
+   "confidence": 0.53,
+   "reason": "+0.7% to 633.47, near its 20-day high after +13% in 5 days. 56% up after days of this size (n=485), 54% with a similar close."
+  },
+  {
+   "symbol": "TSLA",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "+3.4% to 413.73, a new 20-day closing high (5 days +19.6%). 51% up after days of this size (n=344) and with a similar close. Coin flip."
+  },
+  {
+   "symbol": "GOOGL",
+   "direction": "up",
+   "confidence": 0.55,
+   "reason": "+7.4% to 295.16 (3 standard deviations), closing at 95% of the range. Rare: 56% up after days this large (n=18), 62% with a similar close (n=16); small sample, so confidence kept low."
+  },
+  {
+   "symbol": "AMD",
+   "direction": "down",
+   "confidence": 0.51,
+   "reason": "+0.8% to 427.78 but closing at the bottom of the range (12%), 20 days -15%. 50% up after days of this size (n=534); 55% up with a similar close (n=132) argues the other way, so this is a coin-flip lean against the weak close; Marvell reports Tue after the close."
+  }
+ ]
+}
