@@ -1,7 +1,17 @@
 {
  "cash": 3282.1000000000004,
  "position": null,
- "pending": null,
+ "pending": {
+  "ts": "2026-12-01T10:05",
+  "contract_id": 946288118,
+  "label": "AMD 2026-12-02 455C",
+  "underlying": "AMD",
+  "right": "C",
+  "strike": 455.0,
+  "expiry": "2026-12-02",
+  "reason": "AMD +4.4% (1.2x a typical day)",
+  "seen_ask": 6.9
+ },
  "trades": [
   {
    "contract_id": 943826160,
@@ -119,13 +129,13 @@
   }
  ],
  "day": {
-  "date": "2026-11-30",
-  "entries": 2,
+  "date": "2026-12-01",
+  "entries": 0,
   "stopped": false
  },
  "status": "live",
- "last_ts": "2026-11-30T15:50",
+ "last_ts": "2026-12-01T10:05",
  "inception": "2026-11-23T10:13",
  "spy_start": 721.9,
- "bench_last": 1018.56
+ "bench_last": 1020.45
 }

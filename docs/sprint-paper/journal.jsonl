@@ -29,3 +29,4 @@
 {"ts": "2026-11-30T14:05", "asof": "13:50:00", "final": false, "spy": 733.8, "events": ["nothing to do"], "equity": 773.5, "cash": 773.5, "status": "live", "bench_value": 1025.09}
 {"ts": "2026-11-30T15:05", "asof": "14:50:00", "final": false, "spy": 732.9, "events": ["nothing to do"], "equity": 773.5, "cash": 773.5, "status": "live", "bench_value": 1023.83}
 {"ts": "2026-11-30T15:50", "asof": "15:35:00", "final": true, "spy": 734.21, "events": ["nothing to do"], "equity": 773.5, "cash": 773.5, "status": "live", "bench_value": 1025.66}
+{"ts": "2026-12-01T10:05", "asof": "09:49:59", "final": false, "spy": 737.63, "events": ["buy SPY 2026-12-01 742C x10 at 0.35 (US$356.50), SPY 737.63"], "equity": 757.0, "cash": 417.0, "status": "live", "bench_value": 1030.44}
