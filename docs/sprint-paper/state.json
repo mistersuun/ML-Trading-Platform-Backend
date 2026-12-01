@@ -11,7 +11,7 @@
   "entry_asof": "09:49:59",
   "cost": 356.5,
   "spy_entry": 737.63,
-  "mark": 0.26
+  "mark": 0.21
  },
  "trades": [
   {
@@ -75,7 +75,7 @@
   "stopped": false
  },
  "status": "live",
- "last_ts": "2026-12-01T12:05",
+ "last_ts": "2026-12-01T13:05",
  "inception": "2026-11-20T10:05",
  "spy_start": 715.84
 }
