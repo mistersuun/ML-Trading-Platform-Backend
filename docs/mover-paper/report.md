@@ -1,20 +1,18 @@
 # Y7 Mover sprint: US$1,000 to US$200,000
 
-As of 2026-12-01T15:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
+As of 2026-12-01T15:50 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
 
 | | Value |
 |---|---:|
-| Equity | **US$5,186.90** |
+| Equity | **US$5,704.30** |
 | Status | live |
-| Progress to US$200,000 | 2.59% |
-| US$1,000 in SPY | US$1,024.12 |
-| Closed trades | 7 (4 wins) |
+| Progress to US$200,000 | 2.85% |
+| US$1,000 in SPY | US$1,024.26 |
+| Closed trades | 8 (5 wins) |
 
 ## Last check
 
-- hold AMD 2026-12-02 467.5C x4: bid 6.90 vs entry 5.60
-
-Open: AMD 2026-12-02 467.5C x4, entry 5.60 at 2026-12-01T12:25, last bid 6.90.
+- sell AMD 2026-12-02 467.5C x4 at 8.20 (final check): P&L +1034.80
 
 ## Trades
 
@@ -27,3 +25,4 @@ Open: AMD 2026-12-02 467.5C x4, entry 5.60 at 2026-12-01T12:25, last bid 6.90.
 | GOOGL 2026-11-30 287.5C | 11 | GOOGL +2.8% (1.4x a typical day) | 11-30T10:25 | 0.21 | 11-30T11:06 | 1.63 | take profit | +1,547.70 |
 | GOOGL 2026-11-30 292.5C | 43 | GOOGL +4.7% (2.3x a typical day) | 11-30T11:25 | 0.23 | 11-30T13:05 | 0.53 | take profit | +1,234.10 |
 | AMD 2026-12-02 455C | 2 | AMD +4.4% (1.2x a typical day) | 12-01T10:25 | 5.70 | 12-01T12:05 | 12.65 | take profit | +1,387.40 |
+| AMD 2026-12-02 467.5C | 4 | AMD +7.4% (2.1x a typical day) | 12-01T12:25 | 5.60 | 12-01T15:50 | 8.20 | final check | +1,034.80 |
