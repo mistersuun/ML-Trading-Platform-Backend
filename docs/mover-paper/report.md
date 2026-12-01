@@ -1,20 +1,20 @@
 # Y7 Mover sprint: US$1,000 to US$200,000
 
-As of 2026-12-01T10:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
+As of 2026-12-01T10:25 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
 
 | | Value |
 |---|---:|
-| Equity | **US$3,282.10** |
+| Equity | **US$3,220.80** |
 | Status | live |
-| Progress to US$200,000 | 1.64% |
+| Progress to US$200,000 | 1.61% |
 | US$1,000 in SPY | US$1,020.45 |
 | Closed trades | 6 (3 wins) |
 
 ## Last check
 
-- order: buy AMD 2026-12-02 455C (delayed ask 6.90); AMD +4.4% (1.2x a typical day); movers AMD +4.4% (1.2x), NVDA +3.5% (1.2x)
+- buy AMD 2026-12-02 455C x2 at 5.70 (US$1141.30); ordered 10:05: AMD +4.4% (1.2x a typical day)
 
-Order waiting for its fill: AMD 2026-12-02 455C, placed 2026-12-01T10:05.
+Open: AMD 2026-12-02 455C x2, entry 5.70 at 2026-12-01T10:25, last bid 5.40.
 
 ## Trades
 

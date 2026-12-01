@@ -1,0 +1,1 @@
+{"ts": "2026-12-01T10:25", "kind": "fill", "source": "IBKR get_price_snapshot (bid_ask, 15 minutes delayed) of the ordered AMD 2026-12-02 455 call, requested about 20 minutes after the order.", "quotes": [{"contract_id": 946288118, "underlying": "AMD", "right": "C", "strike": 455.0, "expiry": "2026-12-02", "bid": 5.4, "ask": 5.7, "delta": null}]}
