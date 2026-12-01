@@ -33,3 +33,4 @@
 {"ts": "2026-12-01T11:05", "asof": "10:49:59", "final": false, "spy": 738.08, "events": ["hold SPY 2026-12-01 742C x10: bid 0.26 vs entry 0.35"], "equity": 677.0, "cash": 417.0, "status": "live", "bench_value": 1031.07}
 {"ts": "2026-12-01T12:05", "asof": "11:49:59", "final": false, "spy": 738.93, "events": ["hold SPY 2026-12-01 742C x10: bid 0.26 vs entry 0.35"], "equity": 677.0, "cash": 417.0, "status": "live", "bench_value": 1032.26}
 {"ts": "2026-12-01T13:05", "asof": "12:50:58", "final": false, "spy": 739.1, "events": ["hold SPY 2026-12-01 742C x10: bid 0.21 vs entry 0.35"], "equity": 627.0, "cash": 417.0, "status": "live", "bench_value": 1032.49}
+{"ts": "2026-12-01T14:05", "asof": "13:49:54", "final": false, "spy": 738.93, "events": ["sell SPY 2026-12-01 742C x10 at 0.09 (stop): P&L -273.00"], "equity": 500.5, "cash": 500.5, "status": "live", "bench_value": 1032.26}
