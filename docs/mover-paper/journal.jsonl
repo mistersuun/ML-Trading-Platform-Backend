@@ -30,3 +30,4 @@
 {"ts": "2026-11-30T15:50", "kind": "final", "events": ["nothing to do"], "equity": 3282.1, "cash": 3282.1, "status": "live", "pending": false, "bench_value": 1018.56}
 {"ts": "2026-12-01T10:05", "kind": "regular", "events": ["order: buy AMD 2026-12-02 455C (delayed ask 6.90); AMD +4.4% (1.2x a typical day); movers AMD +4.4% (1.2x), NVDA +3.5% (1.2x)"], "equity": 3282.1, "cash": 3282.1, "status": "live", "pending": true, "bench_value": 1020.45}
 {"ts": "2026-12-01T10:25", "kind": "fill", "events": ["buy AMD 2026-12-02 455C x2 at 5.70 (US$1141.30); ordered 10:05: AMD +4.4% (1.2x a typical day)"], "equity": 3220.8, "cash": 2140.8, "status": "live", "pending": false}
+{"ts": "2026-12-01T11:05", "kind": "regular", "events": ["hold AMD 2026-12-02 455C x2: bid 8.35 vs entry 5.70"], "equity": 3810.8, "cash": 2140.8, "status": "live", "pending": false, "bench_value": 1022.98}
