@@ -1,7 +1,7 @@
 {
   "inception": "2026-10-16",
-  "last_date": "2026-11-30",
-  "equity": 5115.7,
+  "last_date": "2026-12-01",
+  "equity": 5041.41,
   "trades": [
     {
       "date": "2026-10-26",
@@ -481,6 +481,50 @@
       ],
       "r": -0.014,
       "pnl": -0.7,
+      "fees": 2.0
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "CBRS",
+      "gap": 0.1599,
+      "trade": true,
+      "shares": 7,
+      "entry": 119.3292,
+      "entry_time": "09:35",
+      "stop": 112.21,
+      "target": 133.5676,
+      "exits": [
+        {
+          "shares": 7,
+          "price": 116.6432,
+          "why": "close",
+          "time": "15:55"
+        }
+      ],
+      "r": -0.407,
+      "pnl": -20.8,
+      "fees": 2.0
+    },
+    {
+      "date": "2026-12-01",
+      "symbol": "COIN",
+      "gap": 0.0698,
+      "trade": true,
+      "shares": 15,
+      "entry": 113.073,
+      "entry_time": "09:35",
+      "stop": 109.75,
+      "target": 119.7189,
+      "exits": [
+        {
+          "shares": 15,
+          "price": 109.6402,
+          "why": "stop",
+          "time": "15:55"
+        }
+      ],
+      "r": -1.046,
+      "pnl": -53.49,
       "fees": 2.0
     }
   ]
