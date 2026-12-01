@@ -1,0 +1,68 @@
+{
+ "asof": "2026-12-01",
+ "target": "2026-12-02",
+ "made_at": "2026-12-01T22:49:59Z",
+ "method": "Each call follows the base rate computed tonight for that name from 5 years of daily bars: next-day direction after days of the same size (in units of the name's own 20-day volatility) and a similar close within the day's range. News: broad gains led by AMD (+8.4%); after the close Marvell beat (EPS 1.11 vs 1.04, Q4 revenue guide 3.9B vs about 3.74B) yet fell about 6% after hours, which tilts NVDA and AMD against their base rates. Calendar: ADP and ISM services Wed, Salesforce and Snowflake report Wed after the close, Tesla meeting and NVIDIA Senate hearing Thu, jobs report Fri. Record so far: 51 of 100.",
+ "calls": [
+  {
+   "symbol": "SPY",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "+0.8% to 739.05, closing at 82% of the range. 53% up after days of this size (n=465), 54% with a similar close (n=296). Coin flip; ADP and ISM services Wed, jobs report Fri 12-4."
+  },
+  {
+   "symbol": "QQQ",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "+1.8% to 670.01, closing near the high (91%). 54% up after days of this size (n=433), 56% with a similar close (n=254); Marvell's after-hours drop weighs on chips, so confidence is kept low."
+  },
+  {
+   "symbol": "NVDA",
+   "direction": "down",
+   "confidence": 0.52,
+   "reason": "+2.7% to 156.67 but closing low in the range (25%). Base rate leans up (54-55%), but peer Marvell fell about 6% after hours on its report despite a beat and raised guide, a sell-the-news signal for AI chips; the Senate hearing is Thu 12-3. Lean against the base rate, low confidence."
+  },
+  {
+   "symbol": "AAPL",
+   "direction": "up",
+   "confidence": 0.55,
+   "reason": "-0.8% to 351.19, closing high in the range (84%). 55% up after days of this size (n=435), 63% with a similar close (n=82)."
+  },
+  {
+   "symbol": "MSFT",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "-2.4% to 475.46, near its 20-day low and closing low in the range (27%). 53% up after days of this size (n=261) and with a similar close (n=178)."
+  },
+  {
+   "symbol": "AMZN",
+   "direction": "down",
+   "confidence": 0.51,
+   "reason": "+1.5% to 262.48, closing at the high (96%). 51% up after days of this size (n=438) but 47% with a similar close (n=188). Coin flip; Marvell (an AWS chip partner) fell after hours."
+  },
+  {
+   "symbol": "META",
+   "direction": "up",
+   "confidence": 0.53,
+   "reason": "+2.3% to 647.97 (5 days +8.4%). 53% up after days of this size (n=310), 54% with a similar close (n=216)."
+  },
+  {
+   "symbol": "TSLA",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "+2.6% to 424.46 (5 days +10.1%), closing near the high. 51-52% up after days of this size; annual meeting Thu 12-3 with SpaceX merger talk. Coin flip."
+  },
+  {
+   "symbol": "GOOGL",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "+1.6% to 299.98 (5 days +6.3%). 54% up after days of this size (n=450), 52% with a similar close (n=289). Coin flip."
+  },
+  {
+   "symbol": "AMD",
+   "direction": "down",
+   "confidence": 0.53,
+   "reason": "+8.4% to 463.70 (1 standard deviation). Base rate 51-52% up, but chip peer Marvell fell about 6% after hours on its report and a day this large often gives some back; lean down, low confidence."
+  }
+ ]
+}
