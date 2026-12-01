@@ -1,18 +1,18 @@
 # Y6 Put sprint: US$1,000 to US$200,000
 
-As of 2026-12-01T14:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-20T10:05.
+As of 2026-12-01T15:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-20T10:05.
 
 | | Value |
 |---|---:|
 | Equity | **US$500.50** |
 | Status | live |
 | Progress to US$200,000 | 0.25% |
-| US$1,000 in SPY | US$1,032.26 |
+| US$1,000 in SPY | US$1,032.59 |
 | Closed trades | 4 (1 wins) |
 
 ## Last check
 
-- sell SPY 2026-12-01 742C x10 at 0.09 (stop): P&L -273.00
+- nothing to do
 
 ## Trades
 

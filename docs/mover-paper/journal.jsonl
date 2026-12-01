@@ -35,3 +35,4 @@
 {"ts": "2026-12-01T12:25", "kind": "fill", "events": ["buy AMD 2026-12-02 467.5C x4 at 5.60 (US$2242.60); ordered 12:05: AMD +7.4% (2.1x a typical day)"], "equity": 4546.9, "cash": 2426.9, "status": "live", "pending": false}
 {"ts": "2026-12-01T13:06", "kind": "regular", "events": ["hold AMD 2026-12-02 467.5C x4: bid 6.45 vs entry 5.60"], "equity": 5006.9, "cash": 2426.9, "status": "live", "pending": false, "bench_value": 1023.09}
 {"ts": "2026-12-01T14:05", "kind": "regular", "events": ["hold AMD 2026-12-02 467.5C x4: bid 6.25 vs entry 5.60"], "equity": 4926.9, "cash": 2426.9, "status": "live", "pending": false, "bench_value": 1024.23}
+{"ts": "2026-12-01T15:05", "kind": "regular", "events": ["hold AMD 2026-12-02 467.5C x4: bid 6.90 vs entry 5.60"], "equity": 5186.9, "cash": 2426.9, "status": "live", "pending": false, "bench_value": 1024.12}
