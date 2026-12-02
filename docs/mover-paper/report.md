@@ -1,20 +1,18 @@
 # Y7 Mover sprint: US$1,000 to US$200,000
 
-As of 2026-12-02T11:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
+As of 2026-12-02T12:06 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
 
 | | Value |
 |---|---:|
-| Equity | **US$4,721.95** |
+| Equity | **US$3,385.60** |
 | Status | live |
-| Progress to US$200,000 | 2.36% |
-| US$1,000 in SPY | US$1,023.95 |
-| Closed trades | 8 (5 wins) |
+| Progress to US$200,000 | 1.69% |
+| US$1,000 in SPY | US$1,024.03 |
+| Closed trades | 9 (5 wins) |
 
 ## Last check
 
-- hold NVDA 2026-12-02 148P x59: bid 0.31 vs entry 0.47
-
-Open: NVDA 2026-12-02 148P x59, entry 0.47 at 2026-12-02T10:26, last bid 0.31.
+- sell NVDA 2026-12-02 148P x59 at 0.09 (stop): P&L -2318.70
 
 ## Trades
 
@@ -28,3 +26,4 @@ Open: NVDA 2026-12-02 148P x59, entry 0.47 at 2026-12-02T10:26, last bid 0.31.
 | GOOGL 2026-11-30 292.5C | 43 | GOOGL +4.7% (2.3x a typical day) | 11-30T11:25 | 0.23 | 11-30T13:05 | 0.53 | take profit | +1,234.10 |
 | AMD 2026-12-02 455C | 2 | AMD +4.4% (1.2x a typical day) | 12-01T10:25 | 5.70 | 12-01T12:05 | 12.65 | take profit | +1,387.40 |
 | AMD 2026-12-02 467.5C | 4 | AMD +7.4% (2.1x a typical day) | 12-01T12:25 | 5.60 | 12-01T15:50 | 8.20 | final check | +1,034.80 |
+| NVDA 2026-12-02 148P | 59 | NVDA -3.8% (1.3x a typical day) | 12-02T10:26 | 0.47 | 12-02T12:06 | 0.09 | stop | -2,318.70 |
