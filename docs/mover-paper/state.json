@@ -1,7 +1,17 @@
 {
  "cash": 5704.299999999999,
  "position": null,
- "pending": null,
+ "pending": {
+  "ts": "2026-12-02T10:06",
+  "contract_id": 946311197,
+  "label": "NVDA 2026-12-02 148P",
+  "underlying": "NVDA",
+  "right": "P",
+  "strike": 148.0,
+  "expiry": "2026-12-02",
+  "reason": "NVDA -3.8% (1.3x a typical day)",
+  "seen_ask": 0.27
+ },
  "trades": [
   {
    "contract_id": 943826160,
@@ -157,13 +167,13 @@
   }
  ],
  "day": {
-  "date": "2026-12-01",
-  "entries": 2,
+  "date": "2026-12-02",
+  "entries": 0,
   "stopped": false
  },
  "status": "live",
- "last_ts": "2026-12-01T15:50",
+ "last_ts": "2026-12-02T10:06",
  "inception": "2026-11-23T10:13",
  "spy_start": 721.9,
- "bench_last": 1024.26
+ "bench_last": 1025.18
 }
