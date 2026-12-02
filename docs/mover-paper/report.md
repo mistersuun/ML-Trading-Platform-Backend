@@ -1,20 +1,20 @@
 # Y7 Mover sprint: US$1,000 to US$200,000
 
-As of 2026-12-02T10:26 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
+As of 2026-12-02T11:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
 
 | | Value |
 |---|---:|
-| Equity | **US$5,606.95** |
+| Equity | **US$4,721.95** |
 | Status | live |
-| Progress to US$200,000 | 2.80% |
-| US$1,000 in SPY | US$1,025.18 |
+| Progress to US$200,000 | 2.36% |
+| US$1,000 in SPY | US$1,023.95 |
 | Closed trades | 8 (5 wins) |
 
 ## Last check
 
-- buy NVDA 2026-12-02 148P x59 at 0.47 (US$2811.35); ordered 10:06: NVDA -3.8% (1.3x a typical day)
+- hold NVDA 2026-12-02 148P x59: bid 0.31 vs entry 0.47
 
-Open: NVDA 2026-12-02 148P x59, entry 0.47 at 2026-12-02T10:26, last bid 0.46.
+Open: NVDA 2026-12-02 148P x59, entry 0.47 at 2026-12-02T10:26, last bid 0.31.
 
 ## Trades
 

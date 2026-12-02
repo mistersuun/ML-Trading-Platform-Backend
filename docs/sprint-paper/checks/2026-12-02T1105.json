@@ -1,0 +1,23 @@
+{
+ "ts": "2026-12-02T11:05",
+ "asof": "10:49:58",
+ "final": false,
+ "source": "IBKR. spy.last is the close of SPY's 1-minute bar 10:49 (the bar containing the option quote's last-trade time 10:49:58) New York (738.36), about 15 minutes before the check (option quotes are 15 minutes delayed). Open 738.01 from the SPY snapshot; prior close 739.05 = last minus change.",
+ "spy": {
+  "last": 738.36,
+  "open": 738.01,
+  "prior_close": 739.05
+ },
+ "quotes": [
+  {
+   "contract_id": 946318579,
+   "underlying": "SPY",
+   "right": "C",
+   "strike": 745.0,
+   "expiry": "2026-12-02",
+   "bid": 0.08,
+   "ask": 0.09,
+   "delta": null
+  }
+ ]
+}
