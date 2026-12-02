@@ -1,0 +1,13 @@
+{
+ "ts": "2026-12-02T15:50",
+ "kind": "final",
+ "source": "IBKR real-time snapshots (last, open, change; prior close = last minus change); option quotes 15 minutes delayed (top_status DELAYED).",
+ "prices": {
+  "SPY": {
+   "last": 739.89,
+   "open": 738.01,
+   "prior_close": 739.05
+  }
+ },
+ "quotes": []
+}
