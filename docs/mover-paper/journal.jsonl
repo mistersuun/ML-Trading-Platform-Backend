@@ -41,3 +41,4 @@
 {"ts": "2026-12-02T10:26", "kind": "fill", "events": ["buy NVDA 2026-12-02 148P x59 at 0.47 (US$2811.35); ordered 10:06: NVDA -3.8% (1.3x a typical day)"], "equity": 5606.95, "cash": 2892.95, "status": "live", "pending": false}
 {"ts": "2026-12-02T11:05", "kind": "regular", "events": ["hold NVDA 2026-12-02 148P x59: bid 0.31 vs entry 0.47"], "equity": 4721.95, "cash": 2892.95, "status": "live", "pending": false, "bench_value": 1023.95}
 {"ts": "2026-12-02T12:06", "kind": "regular", "events": ["sell NVDA 2026-12-02 148P x59 at 0.09 (stop): P&L -2318.70"], "equity": 3385.6, "cash": 3385.6, "status": "live", "pending": false, "bench_value": 1024.03}
+{"ts": "2026-12-02T15:06", "kind": "regular", "events": ["nothing to do"], "equity": 3385.6, "cash": 3385.6, "status": "live", "pending": false, "bench_value": 1025.83}
