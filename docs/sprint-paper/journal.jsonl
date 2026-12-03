@@ -41,3 +41,4 @@
 {"ts": "2026-12-02T12:05", "asof": "11:50:00", "final": false, "spy": 739.28, "events": ["nothing to do"], "equity": 330.4, "cash": 330.4, "status": "live", "bench_value": 1032.74}
 {"ts": "2026-12-02T15:05", "asof": "14:50:00", "final": false, "spy": 740.06, "events": ["nothing to do"], "equity": 330.4, "cash": 330.4, "status": "live", "bench_value": 1033.83}
 {"ts": "2026-12-02T15:50", "asof": "15:35:00", "final": true, "spy": 740.24, "events": ["nothing to do"], "equity": 330.4, "cash": 330.4, "status": "live", "bench_value": 1034.09}
+{"ts": "2026-12-03T10:05", "asof": "09:50:00", "final": false, "spy": 734.79, "events": ["no entry: SPY 734.79 is not beyond both the prior close 738.86 and the open 733.20"], "equity": 330.4, "cash": 330.4, "status": "live", "bench_value": 1026.47}

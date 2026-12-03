@@ -43,3 +43,4 @@
 {"ts": "2026-12-02T12:06", "kind": "regular", "events": ["sell NVDA 2026-12-02 148P x59 at 0.09 (stop): P&L -2318.70"], "equity": 3385.6, "cash": 3385.6, "status": "live", "pending": false, "bench_value": 1024.03}
 {"ts": "2026-12-02T15:06", "kind": "regular", "events": ["nothing to do"], "equity": 3385.6, "cash": 3385.6, "status": "live", "pending": false, "bench_value": 1025.83}
 {"ts": "2026-12-02T15:50", "kind": "final", "events": ["nothing to do"], "equity": 3385.6, "cash": 3385.6, "status": "live", "pending": false, "bench_value": 1024.92}
+{"ts": "2026-12-03T10:06", "kind": "regular", "events": ["order: buy META 2026-12-04 617.5P (delayed ask 2.80); META -3.2% (1.4x a typical day); movers META -3.2% (1.4x), AMD +4.0% (1.1x), MSFT -1.7% (1.0x)"], "equity": 3385.6, "cash": 3385.6, "status": "live", "pending": true, "bench_value": 1019.49}
