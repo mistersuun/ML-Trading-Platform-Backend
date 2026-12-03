@@ -1,0 +1,1 @@
+{"ts": "2026-12-03T10:26", "kind": "fill", "source": "IBKR get_price_snapshot (bid_ask, 15 minutes delayed) of the ordered META 2026-12-04 617.5 put, requested about 20 minutes after the order.", "quotes": [{"contract_id": 945276296, "underlying": "META", "right": "P", "strike": 617.5, "expiry": "2026-12-04", "bid": 4.15, "ask": 4.3, "delta": null}]}
