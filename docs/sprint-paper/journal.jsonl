@@ -44,3 +44,4 @@
 {"ts": "2026-12-03T10:05", "asof": "09:50:00", "final": false, "spy": 734.79, "events": ["no entry: SPY 734.79 is not beyond both the prior close 738.86 and the open 733.20"], "equity": 330.4, "cash": 330.4, "status": "live", "bench_value": 1026.47}
 {"ts": "2026-12-03T11:05", "asof": "10:50:00", "final": false, "spy": 735.23, "events": ["no entry: SPY 735.23 is not beyond both the prior close 738.86 and the open 733.20"], "equity": 330.4, "cash": 330.4, "status": "live", "bench_value": 1027.09}
 {"ts": "2026-12-03T12:05", "asof": "11:50:55", "final": false, "spy": 739.44, "events": ["buy SPY 2026-12-03 744C x14 at 0.11 (US$163.10), SPY 739.44"], "equity": 307.3, "cash": 167.3, "status": "live", "bench_value": 1032.97}
+{"ts": "2026-12-03T13:05", "asof": "12:49:59", "final": false, "spy": 740.48, "events": ["hold SPY 2026-12-03 744C x14: bid 0.10 vs entry 0.11"], "equity": 307.3, "cash": 167.3, "status": "live", "bench_value": 1034.42}
