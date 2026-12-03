@@ -1,0 +1,12 @@
+{
+ "ts": "2026-12-03T15:05",
+ "asof": "14:50:00",
+ "final": false,
+ "source": "IBKR. spy.last is the close of SPY's 1-minute bar 14:50 New York (737.41), about 15 minutes before the check (option quotes are 15 minutes delayed). Open 733.2 from the SPY snapshot; prior close 738.86 = last minus change.",
+ "spy": {
+  "last": 737.41,
+  "open": 733.2,
+  "prior_close": 738.86
+ },
+ "quotes": []
+}

@@ -49,3 +49,4 @@
 {"ts": "2026-12-03T12:05", "kind": "regular", "events": ["sell META 2026-12-04 617.5P x3 at 2.04 (stop): P&L -681.90"], "equity": 2703.7, "cash": 2703.7, "status": "live", "pending": false, "bench_value": 1024.56}
 {"ts": "2026-12-03T13:05", "kind": "regular", "events": ["nothing to do"], "equity": 2703.7, "cash": 2703.7, "status": "live", "pending": false, "bench_value": 1025.03}
 {"ts": "2026-12-03T14:05", "kind": "regular", "events": ["nothing to do"], "equity": 2703.7, "cash": 2703.7, "status": "live", "pending": false, "bench_value": 1023.13}
+{"ts": "2026-12-03T15:05", "kind": "regular", "events": ["nothing to do"], "equity": 2703.7, "cash": 2703.7, "status": "live", "pending": false, "bench_value": 1022.14}
