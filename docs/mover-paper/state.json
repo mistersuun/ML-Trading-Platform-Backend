@@ -1,20 +1,6 @@
 {
- "cash": 2093.6499999999996,
- "position": {
-  "contract_id": 945276296,
-  "label": "META 2026-12-04 617.5P",
-  "underlying": "META",
-  "right": "P",
-  "strike": 617.5,
-  "expiry": "2026-12-04",
-  "reason": "META -3.2% (1.4x a typical day)",
-  "qty": 3,
-  "entry": 4.3,
-  "ordered_ts": "2026-12-03T10:06",
-  "entry_ts": "2026-12-03T10:26",
-  "cost": 1291.95,
-  "mark": 2.2800000000000002
- },
+ "cash": 2703.7,
+ "position": null,
  "pending": null,
  "trades": [
   {
@@ -187,16 +173,35 @@
    "exit_ts": "2026-12-02T12:06",
    "why": "stop",
    "pnl": -2318.7
+  },
+  {
+   "contract_id": 945276296,
+   "label": "META 2026-12-04 617.5P",
+   "underlying": "META",
+   "right": "P",
+   "strike": 617.5,
+   "expiry": "2026-12-04",
+   "reason": "META -3.2% (1.4x a typical day)",
+   "qty": 3,
+   "entry": 4.3,
+   "ordered_ts": "2026-12-03T10:06",
+   "entry_ts": "2026-12-03T10:26",
+   "cost": 1291.95,
+   "mark": 2.2800000000000002,
+   "exit": 2.04,
+   "exit_ts": "2026-12-03T12:05",
+   "why": "stop",
+   "pnl": -681.9
   }
  ],
  "day": {
   "date": "2026-12-03",
   "entries": 1,
-  "stopped": false
+  "stopped": true
  },
  "status": "live",
- "last_ts": "2026-12-03T11:06",
+ "last_ts": "2026-12-03T12:05",
  "inception": "2026-11-23T10:13",
  "spy_start": 721.9,
- "bench_last": 1024.16
+ "bench_last": 1024.56
 }
