@@ -1,20 +1,18 @@
 # Y6 Put sprint: US$1,000 to US$200,000
 
-As of 2026-12-03T13:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-20T10:05.
+As of 2026-12-03T14:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-20T10:05.
 
 | | Value |
 |---|---:|
-| Equity | **US$307.30** |
+| Equity | **US$186.20** |
 | Status | live |
-| Progress to US$200,000 | 0.15% |
-| US$1,000 in SPY | US$1,034.42 |
-| Closed trades | 5 (1 wins) |
+| Progress to US$200,000 | 0.09% |
+| US$1,000 in SPY | US$1,031.75 |
+| Closed trades | 6 (1 wins) |
 
 ## Last check
 
-- hold SPY 2026-12-03 744C x14: bid 0.10 vs entry 0.11
-
-Open: SPY 2026-12-03 744C x14, entry 0.11 at 2026-12-03T12:05, last bid 0.10.
+- sell SPY 2026-12-03 744C x14 at 0.02 (stop): P&L -144.20
 
 ## Trades
 
@@ -25,3 +23,4 @@ Open: SPY 2026-12-03 744C x14, entry 0.11 at 2026-12-03T12:05, last bid 0.10.
 | SPY 2026-11-30 737C | 8 | 11-30T10:05 | 0.68 | 11-30T11:05 | 0.26 | stop | -346.40 |
 | SPY 2026-12-01 742C | 10 | 12-01T10:05 | 0.35 | 12-01T14:05 | 0.09 | stop | -273.00 |
 | SPY 2026-12-02 745C | 7 | 12-02T10:05 | 0.31 | 12-02T11:05 | 0.08 | stop | -170.10 |
+| SPY 2026-12-03 744C | 14 | 12-03T12:05 | 0.11 | 12-03T14:05 | 0.02 | stop | -144.20 |
