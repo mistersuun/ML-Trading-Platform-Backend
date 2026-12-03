@@ -1,0 +1,68 @@
+{
+ "asof": "2026-12-03",
+ "target": "2026-12-04",
+ "made_at": "2026-12-03T22:51:44Z",
+ "method": "Each call follows the base rate computed tonight for that name from 5 years of IBKR daily bars: next-day direction after days of similar size (today's return within 0.5 of the same multiple of the name's 20-day volatility) and, within those, a similar close within the day's range (within 0.2). News only tilts coin flips. Tonight: S&P 500 flat, Nasdaq up; AMD +7.1% while NVDA slipped on its CEO's Senate testimony about China exports; MSFT and META fell 2-3% on AI capex worries. Calendar: November jobs report Fri 12-4 at 08:30 New York. Note: no calls were made for the 2026-12-03 target (the 12-02 nightly run was missed in a session outage), and the base rates were recomputed tonight from freshly fetched bars after a container rebuild.",
+ "calls": [
+  {
+   "symbol": "SPY",
+   "direction": "up",
+   "confidence": 0.53,
+   "reason": "+0.0% to 739.18, closing at 80% of the range (5 days +3.1%). 53% up after days of this size (n=515), 55% with a similar close (n=233). Jobs report Fri 12-4 before the open."
+  },
+  {
+   "symbol": "QQQ",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "+0.9% to 672.16, closing at 73% of the range (5 days +6.0%). 53% up after days of this size (n=499) and with a similar close (n=268). Coin flip ahead of the jobs report."
+  },
+  {
+   "symbol": "NVDA",
+   "direction": "down",
+   "confidence": 0.51,
+   "reason": "-0.8% to 150.57 (20 days about -25%). 52% up after days of this size (n=490) but 49% with a similar close (n=190); CEO's Senate Banking testimony on China exports today keeps the export-control overhang. Coin flip, slight lean down."
+  },
+  {
+   "symbol": "AAPL",
+   "direction": "up",
+   "confidence": 0.53,
+   "reason": "-1.2% to 346.85, mid-range close (54%), near the bottom of its 20-day range. 53% up after days of this size (n=353), 54% with a similar close (n=112)."
+  },
+  {
+   "symbol": "MSFT",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "-2.0% to 467.11, a new 20-day low, closing low in the range (33%); reports cite a revenue hit from a November outage and AI capex worries. 53% up after days of this size (n=298) and with a similar close (n=184)."
+  },
+  {
+   "symbol": "AMZN",
+   "direction": "down",
+   "confidence": 0.51,
+   "reason": "-1.4% to 258.78 (5 days +5.9%). 50% up after days of this size (n=432), 49% with a similar close (n=129). Coin flip."
+  },
+  {
+   "symbol": "META",
+   "direction": "down",
+   "confidence": 0.52,
+   "reason": "-2.9% to 627.51, closing near the low (21%), no company-specific news found. 47% up after days of this size (n=223), 48% with a similar close (n=174)."
+  },
+  {
+   "symbol": "TSLA",
+   "direction": "down",
+   "confidence": 0.52,
+   "reason": "+0.0% to 424.76 at the top of its 20-day range (5 days +11.7%) after today's annual meeting. 46% up after days of this size (n=520), 50% with a similar close (n=264)."
+  },
+  {
+   "symbol": "GOOGL",
+   "direction": "up",
+   "confidence": 0.55,
+   "reason": "+0.0% to 291.71, closing high in the range (87%). 56% up after days of this size (n=543), 57% with a similar close (n=184)."
+  },
+  {
+   "symbol": "AMD",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "+7.1% to 490.43, closing at the high (92%; 5 days +20.8%) as money rotated to chip names seen as less exposed to export-control risk. 53% up after days of this size (n=308), 52% with a similar close (n=187). Low confidence after a 21% week."
+  }
+ ]
+}
