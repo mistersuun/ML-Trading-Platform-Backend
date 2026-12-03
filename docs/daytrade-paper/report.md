@@ -1,18 +1,20 @@
-# Day-trading paper test: 5-minute opening range breakout (as of 2026-12-01)
+# Day-trading paper test: 5-minute opening range breakout (as of 2026-12-03)
 
 Paper only, rules in `PREREG.md` (frozen 2026-10-15). Forward record from 2026-10-15. Warm-up replay of the pre-freeze sessions is in `warmup.md` and is not counted here. Not advice.
 
 | Book | Start | Equity | Return | Buy-and-hold | Trades |
 |---|---:|---:|---:|---:|---:|
-| QQQ ORB | $25,000 | $24,473.31 | -2.11% | $23,310.83 | 32 |
-| SPY ORB | $25,000 | $27,881.92 | +11.53% | $24,116.46 | 32 |
+| QQQ ORB | $25,000 | $25,286.76 | +1.15% | $23,380.77 | 34 |
+| SPY ORB | $25,000 | $28,601.98 | +14.41% | $24,112.22 | 34 |
 
 ## QQQ
 
-32 trades, win rate 19%, mean -0.05R (t = -0.13), total P&L -526.69, max drawdown -9.8%
+34 trades, win rate 21%, mean +0.05R (t = 0.15), total P&L +286.76, max drawdown -10.0%
 
 | Date | Side | Shares | Entry | Exit | Exit time | Reason | R | P&L |
 |---|---|---:|---:|---:|---|---|---:|---:|
+| 2026-12-03 | long | 132 | 665.26 | 671.94 | 15:55 | end of day | +3.61 | +880.59 |
+| 2026-12-02 | long | 147 | 665.78 | 665.33 | 09:35 | stop | -0.27 | -67.14 |
 | 2026-12-01 | short | 117 | 660.41 | 662.58 | 09:45 | stop | -1.03 | -254.99 |
 | 2026-11-30 | long | 103 | 656.62 | 654.12 | 10:10 | stop | -1.03 | -258.58 |
 | 2026-11-25 | short | 45 | 612.19 | 617.85 | 09:55 | stop | -1.02 | -256.84 |
@@ -31,15 +33,15 @@ Paper only, rules in `PREREG.md` (frozen 2026-10-15). Forward record from 2026-1
 | 2026-11-06 | short | 101 | 656.38 | 659.03 | 09:35 | stop | -1.03 | -268.80 |
 | 2026-11-05 | short | 40 | 677.54 | 647.83 | 15:55 | end of day | +4.78 | +1,186.30 |
 | 2026-11-04 | short | 73 | 688.01 | 691.50 | 09:35 | stop | -1.02 | -256.62 |
-| 2026-11-03 | long | 107 | 685.61 | 685.27 | 15:55 | end of day | -0.15 | -38.07 |
-| 2026-11-02 | short | 145 | 694.99 | 695.79 | 09:40 | stop | -0.47 | -117.87 |
 
 ## SPY
 
-32 trades, win rate 28%, mean +0.36R (t = 1.00), total P&L +2,881.92, max drawdown -7.4%
+34 trades, win rate 29%, mean +0.42R (t = 1.20), total P&L +3,601.98, max drawdown -7.6%
 
 | Date | Side | Shares | Entry | Exit | Exit time | Reason | R | P&L |
 |---|---|---:|---:|---:|---|---|---:|---:|
+| 2026-12-03 | long | 151 | 733.75 | 738.96 | 15:55 | end of day | +2.82 | +783.61 |
+| 2026-12-02 | long | 151 | 738.24 | 737.84 | 09:35 | stop | -0.23 | -63.55 |
 | 2026-12-01 | short | 153 | 735.14 | 736.69 | 09:45 | stop | -0.85 | -240.25 |
 | 2026-11-30 | long | 154 | 732.06 | 730.90 | 09:35 | stop | -0.64 | -181.61 |
 | 2026-11-25 | short | 72 | 699.77 | 703.77 | 09:55 | stop | -1.01 | -290.03 |
@@ -58,7 +60,5 @@ Paper only, rules in `PREREG.md` (frozen 2026-10-15). Forward record from 2026-1
 | 2026-11-06 | long | 151 | 735.70 | 735.32 | 15:55 | end of day | -0.22 | -60.45 |
 | 2026-11-05 | short | 67 | 762.12 | 733.23 | 15:55 | end of day | +7.45 | +1,933.66 |
 | 2026-11-04 | short | 137 | 762.80 | 764.43 | 09:35 | stop | -0.86 | -224.31 |
-| 2026-11-03 | long | 138 | 753.59 | 754.32 | 15:55 | end of day | +0.38 | +100.01 |
-| 2026-11-02 | short | 137 | 759.33 | 759.78 | 09:35 | stop | -0.24 | -62.54 |
 
 A real edge needs at least 60 trades and t above about 2. Costs: 1 bp slippage per side, US$0.005 per share (US$1 minimum) commission; no borrow fee on shorts.

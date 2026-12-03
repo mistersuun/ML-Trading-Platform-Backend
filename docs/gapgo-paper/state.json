@@ -1,7 +1,7 @@
 {
   "inception": "2026-10-16",
-  "last_date": "2026-12-01",
-  "equity": 5041.41,
+  "last_date": "2026-12-03",
+  "equity": 5037.69,
   "trades": [
     {
       "date": "2026-10-26",
@@ -525,6 +525,50 @@
       ],
       "r": -1.046,
       "pnl": -53.49,
+      "fees": 2.0
+    },
+    {
+      "date": "2026-12-03",
+      "symbol": "PANW",
+      "gap": 0.1032,
+      "trade": true,
+      "shares": 2,
+      "entry": 462.472,
+      "entry_time": "09:35",
+      "stop": 444.91,
+      "target": 497.596,
+      "exits": [
+        {
+          "shares": 2,
+          "price": 461.508,
+          "why": "close",
+          "time": "15:55"
+        }
+      ],
+      "r": -0.078,
+      "pnl": -3.93,
+      "fees": 2.0
+    },
+    {
+      "date": "2026-12-03",
+      "symbol": "ZS",
+      "gap": 0.0919,
+      "trade": true,
+      "shares": 3,
+      "entry": 301.8716,
+      "entry_time": "09:35",
+      "stop": 288.1,
+      "target": 329.4147,
+      "exits": [
+        {
+          "shares": 3,
+          "price": 302.6071,
+          "why": "close",
+          "time": "15:55"
+        }
+      ],
+      "r": 0.004,
+      "pnl": 0.21,
       "fees": 2.0
     }
   ]

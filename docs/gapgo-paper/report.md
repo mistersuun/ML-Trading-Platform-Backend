@@ -1,11 +1,13 @@
-# Gap-and-go day-trading paper account (as of 2026-12-01)
+# Gap-and-go day-trading paper account (as of 2026-12-03)
 
-Paper only, US$5,000 start, rules in `PREREG.md` (frozen 2026-10-16). Forward record from 2026-10-16. Equity **US$5,041.41** (+0.83%).
+Paper only, US$5,000 start, rules in `PREREG.md` (frozen 2026-10-16). Forward record from 2026-10-16. Equity **US$5,037.69** (+0.75%).
 
-23 trades, win rate 48%, mean +0.04R (t = 0.21), total P&L +41.41, max drawdown -4.5%
+25 trades, win rate 48%, mean +0.04R (t = 0.19), total P&L +37.69, max drawdown -4.6%
 
 | Date | Stock | Gap | Entry | Exits | R | P&L |
 |---|---|---:|---:|---|---:|---:|
+| 2026-12-03 | ZS | +9.2% | 3 @ 301.87 09:35 | 3 @ 302.61 close 15:55 | +0.00 | +0.21 |
+| 2026-12-03 | PANW | +10.3% | 2 @ 462.47 09:35 | 2 @ 461.51 close 15:55 | -0.08 | -3.93 |
 | 2026-12-01 | COIN | +7.0% | 15 @ 113.07 09:35 | 15 @ 109.64 stop 15:55 | -1.05 | -53.49 |
 | 2026-12-01 | CBRS | +16.0% | 7 @ 119.33 09:35 | 7 @ 116.64 close 15:55 | -0.41 | -20.80 |
 | 2026-11-30 | MU | +4.3% | 2 @ 689.00 09:35 | 2 @ 689.65 close 15:55 | -0.01 | -0.70 |
@@ -32,6 +34,8 @@ Paper only, US$5,000 start, rules in `PREREG.md` (frozen 2026-10-16). Forward re
 
 ## Session log (latest first)
 
+- **2026-12-03** P&L -3.72. NET +11.4% (no breakout above the first bar's high by 10:30), PANW +10.3% (trade), ZS +9.2% (trade), CRWD +9.0% (daily trade limit reached), IONQ +7.3% (daily trade limit reached), CSCO +4.9% (daily trade limit reached)
+- **2026-12-02** P&L +0.00. no gap candidates
 - **2026-12-01** P&L -74.29. CBRS +16.0% (trade), COIN +7.0% (trade), MSTR +6.9% (daily trade limit reached), HOOD +5.9% (daily trade limit reached), MARA +4.5% (daily trade limit reached)
 - **2026-11-30** P&L +10.26. WDC +6.6% (trade), STX +6.6% (opening volume 118,317 below 5% of average daily volume), MRNA +4.5% (no breakout above the first bar's high by 10:30), NET +4.3% (first 5-minute bar not green), MU +4.3% (trade)
 - **2026-11-27** P&L +0.00. MRVL +6.5% (5-minute bars missing), ARM +6.0% (5-minute bars missing), MSTR +5.6% (5-minute bars missing), CBRS +5.6% (5-minute bars missing), APP +5.3% (5-minute bars missing), RKLB +5.3% (5-minute bars missing), IONQ +5.1% (5-minute bars missing), HOOD +4.9% (5-minute bars missing), OKLO +4.9% (5-minute bars missing), MU +4.8% (5-minute bars missing), MARA +4.8% (5-minute bars missing), COIN +4.6% (5-minute bars missing), WDC +4.6% (5-minute bars missing), ENPH +4.5% (5-minute bars missing), LRCX +4.4% (5-minute bars missing), AMAT +4.4% (5-minute bars missing), BABA +4.3% (5-minute bars missing), SHOP +4.2% (5-minute bars missing)
@@ -45,7 +49,5 @@ Paper only, US$5,000 start, rules in `PREREG.md` (frozen 2026-10-16). Forward re
 - **2026-11-16** P&L +0.00. no gap candidates
 - **2026-11-13** P&L +0.00. CBRS +11.2% (no breakout above the first bar's high by 10:30)
 - **2026-11-12** P&L +0.00. no gap candidates
-- **2026-11-11** P&L -18.66. CRWV +14.8% (first 5-minute bar not green), STX +8.9% (first 5-minute bar not green), MRVL +8.2% (first 5-minute bar not green), DELL +7.8% (trade), MU +7.2% (first 5-minute bar not green), WDC +6.9% (first 5-minute bar not green), SMCI +6.6% (first 5-minute bar not green), LRCX +6.4% (first 5-minute bar not green), INTC +6.3% (first 5-minute bar not green), ARM +5.8% (first 5-minute bar not green), SMR +5.8% (first 5-minute bar not green), AMAT +5.6% (first 5-minute bar not green), AMD +5.4% (first 5-minute bar not green), AVGO +5.4% (no breakout above the first bar's high by 10:30), ORCL +5.3% (trade), KLAC +5.3% (daily trade limit reached), ANET +5.3% (daily trade limit reached), OKLO +4.7% (5-minute bars missing), TSM +4.7% (5-minute bars missing), CBRS +4.7% (5-minute bars missing), MARA +4.5% (5-minute bars missing), ON +4.4% (5-minute bars missing), MDB +4.4% (5-minute bars missing), CRWD +4.2% (5-minute bars missing)
-- **2026-11-10** P&L +0.00. no gap candidates
 
 Costs: 10 bp slippage per side, US$0.005 per share (US$1 minimum). The scan uses a fixed universe of about 130 liquid US stocks, not a full-market scanner, so it misses small-cap gappers.

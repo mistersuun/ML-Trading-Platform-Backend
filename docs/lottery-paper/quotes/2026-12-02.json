@@ -1,0 +1,5 @@
+{
+ "asof": "2026-12-02",
+ "source": "No quotes: the 2026-12-02 nightly run was missed (session outage), so no closing quotes were captured and no entries were made for the 2026-12-03 expiry. This file only lets the step settle the open contracts at the 2026-12-02 SPY close.",
+ "quotes": []
+}
