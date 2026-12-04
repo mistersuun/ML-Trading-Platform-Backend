@@ -1,0 +1,1 @@
+{"ts": "2026-12-04T10:25", "kind": "fill", "source": "IBKR get_price_snapshot (bid_ask, 15 minutes delayed) of the ordered NVDA 2026-12-04 136 put, requested about 20 minutes after the order.", "quotes": [{"contract_id": 947640390, "underlying": "NVDA", "right": "P", "strike": 136.0, "expiry": "2026-12-04", "bid": 1.01, "ask": 1.02, "delta": null}]}

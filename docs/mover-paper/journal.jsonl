@@ -52,3 +52,4 @@
 {"ts": "2026-12-03T15:05", "kind": "regular", "events": ["nothing to do"], "equity": 2703.7, "cash": 2703.7, "status": "live", "pending": false, "bench_value": 1022.14}
 {"ts": "2026-12-03T15:50", "kind": "final", "events": ["nothing to do"], "equity": 2703.7, "cash": 2703.7, "status": "live", "pending": false, "bench_value": 1022.54}
 {"ts": "2026-12-04T10:05", "kind": "regular", "events": ["order: buy NVDA 2026-12-04 136P (delayed ask 0.80); NVDA -8.2% (2.7x a typical day); movers NVDA -8.2% (2.7x), AMD -9.4% (2.7x), QQQ -2.5% (1.9x)"], "equity": 2703.7, "cash": 2703.7, "status": "live", "pending": true, "bench_value": 1012.07}
+{"ts": "2026-12-04T10:25", "kind": "fill", "events": ["buy NVDA 2026-12-04 136P x13 at 1.02 (US$1334.45); ordered 10:05: NVDA -8.2% (2.7x a typical day)"], "equity": 2682.25, "cash": 1369.25, "status": "live", "pending": false}
