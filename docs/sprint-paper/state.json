@@ -1,6 +1,18 @@
 {
- "cash": 186.20000000000005,
- "position": null,
+ "cash": 66.55000000000004,
+ "position": {
+  "contract_id": 943204940,
+  "label": "SPY 2026-12-04 727P",
+  "strike": 727.0,
+  "expiry": "2026-12-04",
+  "qty": 1,
+  "entry": 1.19,
+  "entry_ts": "2026-12-04T10:05",
+  "entry_asof": "09:50:59",
+  "cost": 119.65,
+  "spy_entry": 730.97,
+  "mark": 1.18
+ },
  "trades": [
   {
    "contract_id": 927881262,
@@ -112,12 +124,12 @@
   }
  ],
  "day": {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "entries": 1,
-  "stopped": true
+  "stopped": false
  },
  "status": "live",
- "last_ts": "2026-12-03T15:50",
+ "last_ts": "2026-12-04T10:05",
  "inception": "2026-11-20T10:05",
  "spy_start": 715.84
 }

@@ -48,3 +48,4 @@
 {"ts": "2026-12-03T14:05", "asof": "13:49:40", "final": false, "spy": 738.57, "events": ["sell SPY 2026-12-03 744C x14 at 0.02 (stop): P&L -144.20"], "equity": 186.2, "cash": 186.2, "status": "live", "bench_value": 1031.75}
 {"ts": "2026-12-03T15:05", "asof": "14:50:00", "final": false, "spy": 737.41, "events": ["nothing to do"], "equity": 186.2, "cash": 186.2, "status": "live", "bench_value": 1030.13}
 {"ts": "2026-12-03T15:50", "asof": "15:35:00", "final": true, "spy": 738.58, "events": ["nothing to do"], "equity": 186.2, "cash": 186.2, "status": "live", "bench_value": 1031.77}
+{"ts": "2026-12-04T10:05", "asof": "09:50:59", "final": false, "spy": 730.97, "events": ["buy SPY 2026-12-04 727P x1 at 1.19 (US$119.65), SPY 730.97"], "equity": 184.55, "cash": 66.55, "status": "live", "bench_value": 1021.14}
