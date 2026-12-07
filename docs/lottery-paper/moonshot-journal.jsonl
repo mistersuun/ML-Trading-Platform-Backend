@@ -3,3 +3,4 @@
 {"asof": "2026-11-23", "events": ["buy NVDA 2026-11-27 172.5C x1 at 3.55 (US$355.65; US$344.35 unspent)"]}
 {"asof": "2026-11-27", "events": ["settle NVDA 2026-11-27 172.5C x1 at 0.00 (NVDA 150.49): US$700 -> US$344.35 (0.49x)"]}
 {"asof": "2026-11-30", "events": ["buy NVDA 2026-12-04 157.5C x2 at 3.45 (US$691.30; US$8.70 unspent)"]}
+{"asof": "2026-12-07", "events": ["settle NVDA 2026-12-04 157.5C x2 at 0.00 (NVDA 138.81): US$700 -> US$8.70 (0.01x)", "no ticket this week: AMD 2026-12-11 442.5C at 15.25 costs more than US$700"]}

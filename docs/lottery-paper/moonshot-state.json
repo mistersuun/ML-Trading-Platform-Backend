@@ -51,8 +51,27 @@
    "entry": 3.45,
    "cost": 691.3,
    "unspent": 8.7,
-   "settled": false
+   "settled": true,
+   "settle": 0.0,
+   "underlying_close": 138.81,
+   "proceeds": 8.7,
+   "multiple": 0.0124
+  },
+  {
+   "week_of": "2026-12-07",
+   "label": "AMD 2026-12-11 442.5C",
+   "symbol": "AMD",
+   "ret5": 0.0021,
+   "spot": 428.69,
+   "strike": 442.5,
+   "expiry": "2026-12-11",
+   "skipped": "over budget",
+   "settled": true,
+   "qty": 0,
+   "unspent": 700.0,
+   "proceeds": 700.0,
+   "multiple": 1.0
   }
  ],
- "last_asof": "2026-12-03"
+ "last_asof": "2026-12-07"
 }

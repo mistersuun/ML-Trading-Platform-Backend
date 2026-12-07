@@ -1,11 +1,12 @@
 # Y4 weekly US$700 moonshot ticket
 
-As of 2026-12-03. Paper only; rules frozen in `MOONSHOT.md`. A fresh US$700 every week, all-in on one short-dated call. The question: how often does US$700 become US$1,000,000 (1,429x) in a week?
+As of 2026-12-07. Paper only; rules frozen in `MOONSHOT.md`. A fresh US$700 every week, all-in on one short-dated call. The question: how often does US$700 become US$1,000,000 (1,429x) in a week?
 
-Tickets: 3 (US$2,100 staked); settled 2, returning US$578.70. Weeks at 2x or more: 0; 10x or more: 0; US$1M (1,429x): 0.
+Tickets: 4 (US$2,800 staked); settled 4, returning US$1,287.40. Weeks at 2x or more: 0; 10x or more: 0; US$1M (1,429x): 0.
 
 | Week of | Contract | 5-day move | Qty | Entry | Settle | Returned | Multiple |
 |---|---|---:|---:|---:|---:|---:|---:|
 | 2026-11-16 | TSLA 2026-11-20 392.5C | +0.4% | 1 | 4.65 | 0.00 | US$234.35 | 0.33x |
 | 2026-11-23 | NVDA 2026-11-27 172.5C | +5.7% | 1 | 3.55 | 0.00 | US$344.35 | 0.49x |
-| 2026-11-30 | NVDA 2026-12-04 157.5C | +21.5% | 2 | 3.45 | - | open | - |
+| 2026-11-30 | NVDA 2026-12-04 157.5C | +21.5% | 2 | 3.45 | 0.00 | US$8.70 | 0.01x |
+| 2026-12-07 | AMD 2026-12-11 442.5C | +0.2% | 0 | 0.00 | over budget | US$700.00 | 1.00x |
