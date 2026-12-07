@@ -1,0 +1,68 @@
+{
+ "asof": "2026-12-07",
+ "target": "2026-12-08",
+ "made_at": "2026-12-07T22:49:59Z",
+ "calls": [
+  {
+   "symbol": "SPY",
+   "direction": "up",
+   "confidence": 0.54,
+   "reason": "-1.0% to 721.14, closing at 33% of the range (5 days -1.6%). 55% up after days of this size (n=372), 52% with a similar close (n=207). Fed meeting starts Tuesday with a hike priced in."
+  },
+  {
+   "symbol": "QQQ",
+   "direction": "up",
+   "confidence": 0.54,
+   "reason": "-1.6% to 644.16, closing at 39% of the range (5 days -2.1%). 54% up after days of this size (n=360), 53% with a similar close (n=184)."
+  },
+  {
+   "symbol": "NVDA",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "-5.7% to 130.87 but closing at 73% of the range; 5 days -14.2%, near the bottom of its 20-day range. 51% up after days of this size (n=359), 49% with a similar close (n=72). Coin flip."
+  },
+  {
+   "symbol": "AAPL",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "+1.0% to 349.46, closing at 60% of the range. 52% up after days of this size (n=330), 50% with a similar close (n=143). Coin flip."
+  },
+  {
+   "symbol": "MSFT",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "+1.9% to 458.57 off its 20-day low, closing at 83% of the range. 50% up after days of this size (n=229), 52% with a similar close (n=181). Coin flip."
+  },
+  {
+   "symbol": "AMZN",
+   "direction": "down",
+   "confidence": 0.51,
+   "reason": "+0.3% to 255.26, closing low in the range (30%). 49% up after days of this size (n=501) and with a similar close (n=210). Coin flip, slight lean down."
+  },
+  {
+   "symbol": "META",
+   "direction": "down",
+   "confidence": 0.53,
+   "reason": "+4.0% to 650.60, a new 20-day high, closing at 61% of the range. 48% up after days of this size (n=166), 44% with a similar close (n=61)."
+  },
+  {
+   "symbol": "TSLA",
+   "direction": "up",
+   "confidence": 0.55,
+   "reason": "-10.4% to 368.12 (z -2.6) after Tesla disclosed the end of its SpaceX merger talks, closing at 75% of the day's range. 67% up after days this large, but only n=27 (none with a similar close), so shrunk toward 50%."
+  },
+  {
+   "symbol": "GOOGL",
+   "direction": "up",
+   "confidence": 0.55,
+   "reason": "+0.8% to 287.75, closing low in the range (20%). 55% up after days of this size (n=521), 57% with a similar close (n=129)."
+  },
+  {
+   "symbol": "AMD",
+   "direction": "down",
+   "confidence": 0.52,
+   "reason": "-5.0% to 428.69, closing at 77% of the range. 47% up after days of this size (n=382), 53% with a similar close (n=70); blended 48%."
+  }
+ ],
+ "method": "Each call follows the base rate computed tonight for that name from 5 years of IBKR daily bars (regular-hours bars only): next-day direction after days of similar size (today's return within 0.5 of the same multiple of the name's 20-day volatility) and, within those, a similar close within the day's range (within 0.2); tonight the two samples are blended by their sizes. News only tilts coin flips. Tonight: S&P 500 -1.0%, Nasdaq 100 -1.6%; Tesla -10.4% after it disclosed that its merger talks with SpaceX had ended; NVDA -5.7% and AMD -5.0% extend the chip slide; META +4.0% and MSFT +1.9%. Calendar: the Fed's two-day meeting starts Tue 12-8 (decision Wed 12-9; futures priced a hike as very likely on 12-4), November CPI Thu 12-10. First week of Nasdaq/NYSE Arca 23-hour trading (overnight session from Sun 12-6). Note: no calls were made for the 2026-12-07 target (the Friday 12-04 nightly run was missed)."
+}
