@@ -1,5 +1,5 @@
 {
- "cash": 1698.7999999999997,
+ "cash": 1205.8999999999996,
  "position": null,
  "pending": null,
  "trades": [
@@ -211,16 +211,35 @@
    "exit_ts": "2026-12-04T12:05",
    "why": "stop",
    "pnl": -1004.9
+  },
+  {
+   "contract_id": 949159242,
+   "label": "TSLA 2026-12-07 357.5P",
+   "underlying": "TSLA",
+   "right": "P",
+   "strike": 357.5,
+   "expiry": "2026-12-07",
+   "reason": "TSLA -11.4% (3.2x a typical day)",
+   "qty": 3,
+   "entry": 2.19,
+   "ordered_ts": "2026-12-07T10:06",
+   "entry_ts": "2026-12-07T10:25",
+   "cost": 658.95,
+   "mark": 2.14,
+   "exit": 0.56,
+   "exit_ts": "2026-12-07T11:05",
+   "why": "stop",
+   "pnl": -492.9
   }
  ],
  "day": {
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "entries": 1,
   "stopped": true
  },
  "status": "live",
- "last_ts": "2026-12-04T15:50",
+ "last_ts": "2026-12-07T13:05",
  "inception": "2026-11-23T10:13",
  "spy_start": 721.9,
- "bench_last": 1009.66
+ "bench_last": 996.58
 }

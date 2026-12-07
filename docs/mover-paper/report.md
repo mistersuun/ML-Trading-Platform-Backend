@@ -1,14 +1,14 @@
 # Y7 Mover sprint: US$1,000 to US$200,000
 
-As of 2026-12-04T15:50 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
+As of 2026-12-07T13:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
 
 | | Value |
 |---|---:|
-| Equity | **US$1,698.80** |
+| Equity | **US$1,205.90** |
 | Status | live |
-| Progress to US$200,000 | 0.85% |
-| US$1,000 in SPY | US$1,009.66 |
-| Closed trades | 11 (5 wins) |
+| Progress to US$200,000 | 0.60% |
+| US$1,000 in SPY | US$996.58 |
+| Closed trades | 12 (5 wins) |
 
 ## Last check
 
@@ -29,3 +29,4 @@ As of 2026-12-04T15:50 New York. Paper only; rules frozen in `PREREG.md`. Starte
 | NVDA 2026-12-02 148P | 59 | NVDA -3.8% (1.3x a typical day) | 12-02T10:26 | 0.47 | 12-02T12:06 | 0.09 | stop | -2,318.70 |
 | META 2026-12-04 617.5P | 3 | META -3.2% (1.4x a typical day) | 12-03T10:26 | 4.30 | 12-03T12:05 | 2.04 | stop | -681.90 |
 | NVDA 2026-12-04 136P | 13 | NVDA -8.2% (2.7x a typical day) | 12-04T10:25 | 1.02 | 12-04T12:05 | 0.26 | stop | -1,004.90 |
+| TSLA 2026-12-07 357.5P | 3 | TSLA -11.4% (3.2x a typical day) | 12-07T10:25 | 2.19 | 12-07T11:05 | 0.56 | stop | -492.90 |

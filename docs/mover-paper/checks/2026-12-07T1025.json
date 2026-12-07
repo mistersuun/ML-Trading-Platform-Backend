@@ -1,0 +1,1 @@
+{"ts": "2026-12-07T10:25", "kind": "fill", "source": "IBKR get_price_snapshot (bid_ask, 15 minutes delayed) of the ordered TSLA 2026-12-07 357.5 put, requested about 20 minutes after the order.", "quotes": [{"contract_id": 949159242, "underlying": "TSLA", "right": "P", "strike": 357.5, "expiry": "2026-12-07", "bid": 2.14, "ask": 2.19, "delta": null}]}
