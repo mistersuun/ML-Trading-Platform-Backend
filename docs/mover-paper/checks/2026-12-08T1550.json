@@ -1,0 +1,24 @@
+{
+ "ts": "2026-12-08T15:50",
+ "kind": "final",
+ "source": "IBKR real-time snapshots (last, open, change; prior close = last minus change); option quotes 15 minutes delayed (top_status DELAYED).",
+ "prices": {
+  "SPY": {
+   "last": 724.66,
+   "open": 722.86,
+   "prior_close": 721.14
+  }
+ },
+ "quotes": [
+  {
+   "contract_id": 949122861,
+   "underlying": "MSFT",
+   "right": "C",
+   "strike": 475.0,
+   "expiry": "2026-12-09",
+   "bid": 5.45,
+   "ask": 5.65,
+   "delta": null
+  }
+ ]
+}

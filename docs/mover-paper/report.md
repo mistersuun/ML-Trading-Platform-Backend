@@ -1,20 +1,18 @@
 # Y7 Mover sprint: US$1,000 to US$200,000
 
-As of 2026-12-08T15:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
+As of 2026-12-08T15:50 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
 
 | | Value |
 |---|---:|
-| Equity | **US$1,470.25** |
+| Equity | **US$1,419.60** |
 | Status | live |
-| Progress to US$200,000 | 0.74% |
-| US$1,000 in SPY | US$1,004.10 |
-| Closed trades | 12 (5 wins) |
+| Progress to US$200,000 | 0.71% |
+| US$1,000 in SPY | US$1,003.82 |
+| Closed trades | 13 (6 wins) |
 
 ## Last check
 
-- hold MSFT 2026-12-09 475C x1: bid 5.95 vs entry 3.30
-
-Open: MSFT 2026-12-09 475C x1, entry 3.30 at 2026-12-08T10:24, last bid 5.95.
+- sell MSFT 2026-12-09 475C x1 at 5.45 (final check): P&L +213.70
 
 ## Trades
 
@@ -32,3 +30,4 @@ Open: MSFT 2026-12-09 475C x1, entry 3.30 at 2026-12-08T10:24, last bid 5.95.
 | META 2026-12-04 617.5P | 3 | META -3.2% (1.4x a typical day) | 12-03T10:26 | 4.30 | 12-03T12:05 | 2.04 | stop | -681.90 |
 | NVDA 2026-12-04 136P | 13 | NVDA -8.2% (2.7x a typical day) | 12-04T10:25 | 1.02 | 12-04T12:05 | 0.26 | stop | -1,004.90 |
 | TSLA 2026-12-07 357.5P | 3 | TSLA -11.4% (3.2x a typical day) | 12-07T10:25 | 2.19 | 12-07T11:05 | 0.56 | stop | -492.90 |
+| MSFT 2026-12-09 475C | 1 | MSFT +2.4% (1.4x a typical day) | 12-08T10:24 | 3.30 | 12-08T15:50 | 5.45 | final check | +213.70 |
