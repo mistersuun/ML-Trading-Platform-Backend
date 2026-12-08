@@ -1,0 +1,1 @@
+{"ts": "2026-12-08T10:24", "kind": "fill", "source": "IBKR get_price_snapshot (bid_ask, 15 minutes delayed) of the ordered MSFT 2026-12-09 475 call, requested about 19 minutes after the order.", "quotes": [{"contract_id": 949122861, "underlying": "MSFT", "right": "C", "strike": 475.0, "expiry": "2026-12-09", "bid": 3.15, "ask": 3.3000000000000003, "delta": null}]}
