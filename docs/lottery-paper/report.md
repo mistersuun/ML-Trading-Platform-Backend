@@ -1,19 +1,19 @@
 # Short-dated SPY option accounts (Y1-Y3)
 
-As of 2026-12-07. Paper only; rules frozen in `PREREG.md`. US$1,000 each from 2026-11-13. SPY bought with US$1,000 at the same close: **US$955.95**.
+As of 2026-12-08. Paper only; rules frozen in `PREREG.md`. US$1,000 each from 2026-11-13. SPY bought with US$1,000 at the same close: **US$960.22**.
 
 | Account | Equity | Trades | Wins | Best trade | Open | Status |
 |---|---:|---:|---:|---:|---:|---|
-| Y1 calls every day | US$538.45 | 5 | 1 | +173.70 | 1 | live |
-| Y2 follow the trend | US$1,670.75 | 12 | 4 | +1,947.70 | 1 | live |
+| Y1 calls every day | US$399.80 | 6 | 1 | +173.70 | 0 | live |
+| Y2 follow the trend | US$1,471.10 | 13 | 4 | +1,947.70 | 1 | live |
 | Y3 YOLO roll | US$45.10 | 4 | 2 | +3,098.80 | 0 | BUSTED |
 
 Open contracts are carried at their entry cost until they settle at the next close.
 
 ## Tonight
 
-- **Y1**: settle SPY 2026-12-04 742C x1 at 0.00 (SPY 728.08): P&L -145.65; buy SPY 2026-12-08 724C x1 at 1.74 (cost US$174.65)
-- **Y2**: settle SPY 2026-12-04 742C x2 at 0.00 (SPY 728.08): P&L -291.30; buy SPY 2026-12-08 718P x1 at 1.99 (cost US$199.65)
+- **Y1**: settle SPY 2026-12-08 724C x1 at 0.36 (SPY 724.36): P&L -139.30; no trade: SPY 2026-12-09 727C at 2.12 does not fit US$79.96
+- **Y2**: settle SPY 2026-12-08 718P x1 at 0.00 (SPY 724.36): P&L -199.65; buy SPY 2026-12-09 722P x1 at 2.97 (cost US$297.65)
 - **Y3**: nothing
 
 ## Closed trades
@@ -25,6 +25,7 @@ Open contracts are carried at their entry cost until they settle at the next clo
 | Y1 | SPY 2026-12-01 736C | 1 | 1.30 | 3.05 | 739.05 | +173.70 |
 | Y1 | SPY 2026-12-02 742C | 1 | 1.16 | 0.00 | 738.86 | -116.65 |
 | Y1 | SPY 2026-12-04 742C | 1 | 1.45 | 0.00 | 728.08 | -145.65 |
+| Y1 | SPY 2026-12-08 724C | 1 | 1.74 | 0.36 | 724.36 | -139.30 |
 | Y2 | SPY 2026-11-16 752P | 1 | 2.99 | 12.05 | 739.95 | +904.70 |
 | Y2 | SPY 2026-11-17 737P | 1 | 2.56 | 4.56 | 732.44 | +198.70 |
 | Y2 | SPY 2026-11-18 730P | 1 | 3.67 | 0.00 | 730.20 | -367.65 |
@@ -37,6 +38,7 @@ Open contracts are carried at their entry cost until they settle at the next clo
 | Y2 | SPY 2026-12-01 730P | 2 | 2.07 | 0.00 | 739.05 | -415.30 |
 | Y2 | SPY 2026-12-02 742C | 3 | 1.16 | 0.00 | 738.86 | -349.95 |
 | Y2 | SPY 2026-12-04 742C | 2 | 1.45 | 0.00 | 728.08 | -291.30 |
+| Y2 | SPY 2026-12-08 718P | 1 | 1.99 | 0.00 | 724.36 | -199.65 |
 | Y3 | SPY 2026-11-16 750P | 4 | 2.29 | 10.05 | 739.95 | +3,098.80 |
 | Y3 | SPY 2026-11-17 736P | 18 | 2.24 | 3.56 | 732.44 | +2,352.60 |
 | Y3 | SPY 2026-11-18 728P | 21 | 2.96 | 0.00 | 730.20 | -6,229.65 |
