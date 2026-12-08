@@ -1,7 +1,7 @@
 {
   "inception": "2026-10-16",
-  "last_date": "2026-12-03",
-  "equity": 5037.69,
+  "last_date": "2026-12-08",
+  "equity": 4983.87,
   "trades": [
     {
       "date": "2026-10-26",
@@ -569,6 +569,28 @@
       ],
       "r": 0.004,
       "pnl": 0.21,
+      "fees": 2.0
+    },
+    {
+      "date": "2026-12-07",
+      "symbol": "SHOP",
+      "gap": 0.0517,
+      "trade": true,
+      "shares": 10,
+      "entry": 153.5134,
+      "entry_time": "09:40",
+      "stop": 148.48,
+      "target": 163.5801,
+      "exits": [
+        {
+          "shares": 10,
+          "price": 148.3315,
+          "why": "stop",
+          "time": "13:40"
+        }
+      ],
+      "r": -1.068,
+      "pnl": -53.82,
       "fees": 2.0
     }
   ]
