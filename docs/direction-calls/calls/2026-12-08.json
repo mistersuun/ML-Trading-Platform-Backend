@@ -1,0 +1,67 @@
+{
+ "asof": "2026-12-08",
+ "target": "2026-12-09",
+ "made_at": "2026-12-08T22:50:23Z",
+ "calls": [
+  {
+   "symbol": "SPY",
+   "direction": "up",
+   "confidence": 0.54,
+   "reason": "+0.45% to 724.36, closing at 77% of the range (5 days -2.0%). 54% up after days of this size (n=493), 56% with a similar close (n=268). Fed decides Wed 2pm, 25 bp hike ~95% priced; CPI Thu."
+  },
+  {
+   "symbol": "QQQ",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "+0.86% to 649.73, closing at 70% of the range (5 days -3.0%). 53% up after days of this size (n=493), 51% with a similar close (n=258). Hawkish dot-plot risk weighs on long-duration tech; 10-year ~5.0%."
+  },
+  {
+   "symbol": "NVDA",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "-0.77% to 129.86, closing at 27% of the range; 5 days -17.1%, near the bottom of its 20-day range. 52% up after days of this size (n=491), 55% with a similar close (n=208). Delayed 10-Q due about Wed (binary: filing is a relief, another delay a drop), so shaded toward a coin flip."
+  },
+  {
+   "symbol": "AAPL",
+   "direction": "up",
+   "confidence": 0.57,
+   "reason": "+1.31% to 354.05, closing at 90% of the range, near the top of its 20-day range. 58% up after days of this size (n=239), 58% with a similar close (n=164)."
+  },
+  {
+   "symbol": "MSFT",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "+3.99% to 476.88 (z +2.3), closing at 94% of the range. 51% up after days of this size (n=45, small), 53% with a similar close (n=32). Coin flip after a big day."
+  },
+  {
+   "symbol": "AMZN",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "+1.63% to 259.43, closing at 64% of the range. 51% up after days of this size (n=372), 52% with a similar close (n=186). Coin flip."
+  },
+  {
+   "symbol": "META",
+   "direction": "up",
+   "confidence": 0.54,
+   "reason": "+1.54% to 660.62, a new 20-day high, closing at 38% of the range. 55% up after days of this size (n=408), 53% with a similar close (n=129)."
+  },
+  {
+   "symbol": "TSLA",
+   "direction": "down",
+   "confidence": 0.52,
+   "reason": "-0.93% to 364.70 after Monday's -10% on the ended SpaceX merger talks; closing at 87% of the range, 5 days -14.1%. Only 46% up after days of this size (n=511), 49% with a similar close (n=119)."
+  },
+  {
+   "symbol": "GOOGL",
+   "direction": "up",
+   "confidence": 0.53,
+   "reason": "-1.11% to 284.55, closing at 10% of the range (5 days -5.1%). 53% up after days of this size (n=450), 54% with a similar close (n=176)."
+  },
+  {
+   "symbol": "AMD",
+   "direction": "down",
+   "confidence": 0.51,
+   "reason": "-2.27% to 418.96, closing at 23% of the range; 5 days -9.6%. 50% up after days of this size (n=502), 48% with a similar close (n=250). Coin flip; chip sentiment hangs on NVDA's 10-Q and AVGO earnings after Wed's close."
+  }
+ ]
+}
