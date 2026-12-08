@@ -98,3 +98,25 @@ def test_default_policy_is_static_fixed_leverage_and_raises_concentration_alert(
     assert any("XGD" in a for a in p.alerts)
     capped = pl.propose(pos, cash=-6000.0, ticker_closes=closes, policy={"leverage": 3.0})
     assert capped.leverage == pl.LEV_MAX
+
+
+def test_parse_account_maps_renamed_tsx_symbols_by_contract_id(tmp_path):
+    import json
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("pilot_report", "scripts/pilot_report.py")
+    pr = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(pr)
+    f = tmp_path / "account.json"
+    f.write_text(json.dumps({
+        "asof": "2030-01-02",
+        "summary": {"total_cash_value": -100.0, "net_liquidation": 900.0},
+        "positions": {"positions": [
+            {"contract_id": 700079802, "contract_description": "COPX @TSE", "position": 2, "market_price": 10.0},
+            {"contract_id": 700079737, "contract_description": "URA @TSE", "position": 3, "market_price": 20.0},
+            {"contract_id": 1, "contract_description": "VFV @TSE", "position": 4, "market_price": 100.0},
+        ]},
+    }))
+    pos, cash, nlv, asof = pr.parse_account(f)
+    assert set(pos) == {"COPP", "HURA", "VFV"}
+    assert pos["COPP"] == {"qty": 2.0, "price": 10.0} and pos["HURA"]["qty"] == 3.0
+    assert (cash, nlv, asof) == (-100.0, 900.0, "2030-01-02")

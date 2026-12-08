@@ -38,6 +38,10 @@ def load_daily(sym: str) -> pd.Series:
     return s[~s.index.duplicated(keep="last")].sort_index()
 
 
+# IBKR now describes these TSX listings by new symbols; the Pilot's sleeves still use the old ones (same contract ids).
+CONID_ALIASES = {700079802: "COPP", 700079737: "HURA"}
+
+
 def parse_account(path: Path) -> tuple[dict, float, float, str]:
     acct = json.loads(Path(path).read_text())
     summ, pos = acct["summary"], acct["positions"]
@@ -45,6 +49,7 @@ def parse_account(path: Path) -> tuple[dict, float, float, str]:
     out = {}
     for p in pos:
         sym = p["contract_description"].split(" @")[0].split(".")[0].strip()
+        sym = CONID_ALIASES.get(p.get("contract_id"), sym)
         out[sym] = {"qty": float(p["position"]), "price": float(p["market_price"])}
     return out, float(summ["total_cash_value"]), float(summ["net_liquidation"]), acct.get("asof", "")
 
