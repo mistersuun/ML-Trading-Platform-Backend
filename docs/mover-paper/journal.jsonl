@@ -67,3 +67,4 @@
 {"ts": "2026-12-07T14:05", "kind": "regular", "events": ["nothing to do"], "equity": 1205.9, "cash": 1205.9, "status": "live", "pending": false, "bench_value": 997.69}
 {"ts": "2026-12-07T15:05", "kind": "regular", "events": ["nothing to do"], "equity": 1205.9, "cash": 1205.9, "status": "live", "pending": false, "bench_value": 996.92}
 {"ts": "2026-12-07T15:50", "kind": "final", "events": ["nothing to do"], "equity": 1205.9, "cash": 1205.9, "status": "live", "pending": false, "bench_value": 997.88}
+{"ts": "2026-12-08T10:05", "kind": "regular", "events": ["order: buy MSFT 2026-12-09 475C (delayed ask 5.20); MSFT +2.4% (1.4x a typical day); movers MSFT +2.4% (1.4x)"], "equity": 1205.9, "cash": 1205.9, "status": "live", "pending": true, "bench_value": 1000.69}
