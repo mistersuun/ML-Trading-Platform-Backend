@@ -1,8 +1,6 @@
 {
- "cash": 1419.5999999999997,
- "position": null,
- "pending": {
-  "ts": "2026-12-09T10:05",
+ "cash": 743.6999999999996,
+ "position": {
   "contract_id": 949123746,
   "label": "MSFT 2026-12-09 460P",
   "underlying": "MSFT",
@@ -10,8 +8,14 @@
   "strike": 460.0,
   "expiry": "2026-12-09",
   "reason": "MSFT -2.6% (1.6x a typical day)",
-  "seen_ask": 1.12
+  "qty": 6,
+  "entry": 1.12,
+  "ordered_ts": "2026-12-09T10:05",
+  "entry_ts": "2026-12-09T10:25",
+  "cost": 675.9,
+  "mark": 1.05
  },
+ "pending": null,
  "trades": [
   {
    "contract_id": 943826160,
@@ -263,11 +267,11 @@
  ],
  "day": {
   "date": "2026-12-09",
-  "entries": 0,
+  "entries": 1,
   "stopped": false
  },
  "status": "live",
- "last_ts": "2026-12-09T10:05",
+ "last_ts": "2026-12-09T10:25",
  "inception": "2026-11-23T10:13",
  "spy_start": 721.9,
  "bench_last": 1006.55

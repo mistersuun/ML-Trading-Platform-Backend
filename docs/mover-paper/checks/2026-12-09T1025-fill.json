@@ -1,0 +1,17 @@
+{
+ "ts": "2026-12-09T10:25",
+ "kind": "fill",
+ "source": "IBKR get_price_snapshot (bid_ask, 15 minutes delayed) of the ordered MSFT 460 put, requested about 20 minutes after the order.",
+ "quotes": [
+  {
+   "contract_id": 949123746,
+   "underlying": "MSFT",
+   "right": "P",
+   "strike": 460.0,
+   "expiry": "2026-12-09",
+   "bid": 1.05,
+   "ask": 1.12,
+   "delta": null
+  }
+ ]
+}
