@@ -1,12 +1,12 @@
 # Y5 Manager's book
 
-As of 2026-12-08. Paper only; rules frozen in `PREREG.md`. US$1,000 from 2026-11-17.
+As of 2026-12-09. Paper only; rules frozen in `PREREG.md`. US$1,000 from 2026-11-17.
 
 | | Value |
 |---|---:|
 | Equity | **US$978.70** |
-| US$1,000 in SPY | US$988.97 |
-| Y2 mechanical trend account (its own US$1,000, from 2026-11-13) | US$1,471.10 |
+| US$1,000 in SPY | US$989.50 |
+| Y2 mechanical trend account (its own US$1,000, from 2026-11-13) | US$1,173.45 |
 | Closed trades | 1 (0 wins) |
 | Average win / average loss | +0.00 / -21.30 |
 
