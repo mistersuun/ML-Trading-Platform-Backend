@@ -1,0 +1,67 @@
+{
+ "asof": "2026-12-09",
+ "target": "2026-12-10",
+ "made_at": "2026-12-09T22:53:38Z",
+ "calls": [
+  {
+   "symbol": "SPY",
+   "direction": "up",
+   "confidence": 0.53,
+   "reason": "+0.05% to 724.75, closing at 78% of the range after erasing a 1.4% post-Fed drop (5 days -1.9%). 52% up after days of this size (n=515), 53% with a similar close (n=240). CPI Thu 8:30 (core consensus +0.2-0.3%) after Wed's unanimous 25 bp hike with a hawkish 2027 dot (4.625%)."
+  },
+  {
+   "symbol": "QQQ",
+   "direction": "up",
+   "confidence": 0.53,
+   "reason": "+0.61% to 653.69, closing at 88% of the range (5 days -1.9%). 52% up after days of this size (n=501), 53% with a similar close (n=223). 10-year fell to about 4.94% after the Fed. AVGO +1-3% after hours on a beat; ADBE -5-7% after hours."
+  },
+  {
+   "symbol": "NVDA",
+   "direction": "up",
+   "confidence": 0.53,
+   "reason": "+2.28% to 132.82, closing at 72% of the range; 5 days -12.5%, near the bottom of its 20-day range. 54% up after days of this size (n=476), 50% with a similar close (n=245). Delayed 10-Q filed after the close (no restatement, but SEC/DOJ/Commerce probes disclosed); shares reportedly finished after hours higher."
+  },
+  {
+   "symbol": "AAPL",
+   "direction": "up",
+   "confidence": 0.57,
+   "reason": "-0.50% to 352.27, closing at 72% of the range, inside a tight 20-day range (342.56-358.54). 54% up after days of this size (n=426), 59% with a similar close (n=117)."
+  },
+  {
+   "symbol": "MSFT",
+   "direction": "up",
+   "confidence": 0.56,
+   "reason": "-3.98% to 457.89 (a 2-sigma day, worst since June), closing at 25% of the range near its 20-day low of 450.00, after the EU named Azure a gatekeeper. 59% up after days of this size (n=63), 61% with a similar close (n=46); small samples, so shaded down."
+  },
+  {
+   "symbol": "AMZN",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "-0.72% to 257.55, closing mid-range. 50% up after days of this size (n=500), 51% with a similar close (n=233); essentially a coin flip, slight lean from the long-run drift."
+  },
+  {
+   "symbol": "META",
+   "direction": "down",
+   "confidence": 0.51,
+   "reason": "-1.43% to 651.17, closing mid-range just below its 20-day high (660.62). 51% up after days of this size (n=407) but 47% with a similar close (n=159); a coin flip leaning down."
+  },
+  {
+   "symbol": "TSLA",
+   "direction": "down",
+   "confidence": 0.52,
+   "reason": "-4.30% to 349.02, closing at 7% of the range and a new 20-day low; 5 days -17.8% since the SpaceX merger talks ended. 51% up after days of this size (n=277) but 48% with a similar close (n=163); weak close, no catalyst for a bounce found."
+  },
+  {
+   "symbol": "GOOGL",
+   "direction": "up",
+   "confidence": 0.56,
+   "reason": "-0.71% to 282.54, closing at 62% of the range. 55% up after days of this size (n=479), 58% with a similar close (n=202)."
+  },
+  {
+   "symbol": "AMD",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "+4.51% to 437.85, closing at 98% of the range (5 days -4.3%), still far below its 20-day high (585.30). 51% up after days of this size (n=362), 52% with a similar close (n=155)."
+  }
+ ]
+}
