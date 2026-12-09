@@ -1,0 +1,109 @@
+{
+ "ts": "2026-12-09T11:05",
+ "kind": "regular",
+ "source": "IBKR real-time snapshots (last, open, change; prior close = last minus change); option quotes 15 minutes delayed (top_status DELAYED).",
+ "prices": {
+  "SPY": {
+   "last": 725.61,
+   "open": 722.22,
+   "prior_close": 724.36
+  },
+  "GOOGL": {
+   "last": 282.96,
+   "open": 284.97,
+   "prior_close": 284.55
+  },
+  "AMZN": {
+   "last": 259.66,
+   "open": 260.19,
+   "prior_close": 259.43
+  },
+  "QQQ": {
+   "last": 654.45,
+   "open": 647.32,
+   "prior_close": 649.73
+  },
+  "AAPL": {
+   "last": 352.17,
+   "open": 353.69,
+   "prior_close": 354.05
+  },
+  "MSFT": {
+   "last": 461.0,
+   "open": 466.41,
+   "prior_close": 476.88
+  },
+  "META": {
+   "last": 652.88,
+   "open": 662.64,
+   "prior_close": 660.62
+  },
+  "NVDA": {
+   "last": 133.77,
+   "open": 129.99,
+   "prior_close": 129.86
+  },
+  "TSLA": {
+   "last": 358.17,
+   "open": 360.21,
+   "prior_close": 364.7
+  },
+  "AMD": {
+   "last": 437.45,
+   "open": 415.35,
+   "prior_close": 418.96
+  }
+ },
+ "quotes": [
+  {
+   "contract_id": 949123746,
+   "underlying": "MSFT",
+   "right": "P",
+   "strike": 460.0,
+   "expiry": "2026-12-09",
+   "bid": 1.3800000000000001,
+   "ask": 1.44,
+   "delta": null
+  },
+  {
+   "contract_id": 949123706,
+   "underlying": "MSFT",
+   "right": "P",
+   "strike": 455.0,
+   "expiry": "2026-12-09",
+   "bid": 0.35000000000000003,
+   "ask": 0.38,
+   "delta": null
+  },
+  {
+   "contract_id": 950307617,
+   "underlying": "MSFT",
+   "right": "P",
+   "strike": 452.5,
+   "expiry": "2026-12-09",
+   "bid": 0.17,
+   "ask": 0.19,
+   "delta": null
+  },
+  {
+   "contract_id": 949123677,
+   "underlying": "MSFT",
+   "right": "P",
+   "strike": 450.0,
+   "expiry": "2026-12-09",
+   "bid": 0.08,
+   "ask": 0.1,
+   "delta": null
+  },
+  {
+   "contract_id": 950307546,
+   "underlying": "MSFT",
+   "right": "P",
+   "strike": 447.5,
+   "expiry": "2026-12-09",
+   "bid": 0.03,
+   "ask": 0.05,
+   "delta": null
+  }
+ ]
+}
