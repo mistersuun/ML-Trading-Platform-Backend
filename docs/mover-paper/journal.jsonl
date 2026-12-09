@@ -83,3 +83,4 @@
 {"ts": "2026-12-09T13:05", "kind": "regular", "events": ["hold MSFT 2026-12-09 452.5P x15: bid 0.56 vs entry 0.74"], "equity": 2074.05, "cash": 1234.05, "status": "live", "pending": false, "bench_value": 1001.15}
 {"ts": "2026-12-09T14:05", "kind": "regular", "events": ["sell MSFT 2026-12-09 452.5P x15 at 0.35 (stop): P&L -604.50"], "equity": 1749.3, "cash": 1749.3, "status": "live", "pending": false, "bench_value": 997.42}
 {"ts": "2026-12-09T15:05", "kind": "regular", "events": ["nothing to do"], "equity": 1749.3, "cash": 1749.3, "status": "live", "pending": false, "bench_value": 998.28}
+{"ts": "2026-12-09T15:50", "kind": "final", "events": ["nothing to do"], "equity": 1749.3, "cash": 1749.3, "status": "live", "pending": false, "bench_value": 999.42}
