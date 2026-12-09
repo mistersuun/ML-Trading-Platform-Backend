@@ -1,0 +1,17 @@
+{
+ "ts": "2026-12-09T12:25",
+ "kind": "fill",
+ "source": "IBKR get_price_snapshot (bid_ask, 15 minutes delayed) of the ordered MSFT 452.5 put, requested about 20 minutes after the order.",
+ "quotes": [
+  {
+   "contract_id": 950307617,
+   "underlying": "MSFT",
+   "right": "P",
+   "strike": 452.5,
+   "expiry": "2026-12-09",
+   "bid": 0.71,
+   "ask": 0.74,
+   "delta": null
+  }
+ ]
+}
