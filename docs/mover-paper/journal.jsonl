@@ -75,3 +75,4 @@
 {"ts": "2026-12-08T14:05", "kind": "regular", "events": ["hold MSFT 2026-12-09 475C x1: bid 3.85 vs entry 3.30"], "equity": 1260.25, "cash": 875.25, "status": "live", "pending": false, "bench_value": 1003.01}
 {"ts": "2026-12-08T15:05", "kind": "regular", "events": ["hold MSFT 2026-12-09 475C x1: bid 5.95 vs entry 3.30"], "equity": 1470.25, "cash": 875.25, "status": "live", "pending": false, "bench_value": 1004.1}
 {"ts": "2026-12-08T15:50", "kind": "final", "events": ["sell MSFT 2026-12-09 475C x1 at 5.45 (final check): P&L +213.70"], "equity": 1419.6, "cash": 1419.6, "status": "live", "pending": false, "bench_value": 1003.82}
+{"ts": "2026-12-09T10:05", "kind": "regular", "events": ["order: buy MSFT 2026-12-09 460P (delayed ask 1.12); MSFT -2.6% (1.6x a typical day); movers MSFT -2.6% (1.6x)"], "equity": 1419.6, "cash": 1419.6, "status": "live", "pending": true, "bench_value": 1006.55}
