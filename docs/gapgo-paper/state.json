@@ -1,7 +1,7 @@
 {
   "inception": "2026-10-16",
-  "last_date": "2026-12-08",
-  "equity": 4983.87,
+  "last_date": "2026-12-09",
+  "equity": 5047.65,
   "trades": [
     {
       "date": "2026-10-26",
@@ -591,6 +591,50 @@
       ],
       "r": -1.068,
       "pnl": -53.82,
+      "fees": 2.0
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "CHWY",
+      "gap": 0.2008,
+      "trade": true,
+      "shares": 51,
+      "entry": 25.3753,
+      "entry_time": "09:35",
+      "stop": 24.4,
+      "target": 27.326,
+      "exits": [
+        {
+          "shares": 51,
+          "price": 26.3636,
+          "why": "close",
+          "time": "15:55"
+        }
+      ],
+      "r": 0.971,
+      "pnl": 48.4,
+      "fees": 2.0
+    },
+    {
+      "date": "2026-12-09",
+      "symbol": "MSTR",
+      "gap": 0.0502,
+      "trade": true,
+      "shares": 28,
+      "entry": 69.3993,
+      "entry_time": "09:45",
+      "stop": 67.62,
+      "target": 72.958,
+      "exits": [
+        {
+          "shares": 28,
+          "price": 70.0199,
+          "why": "close",
+          "time": "15:55"
+        }
+      ],
+      "r": 0.309,
+      "pnl": 15.38,
       "fees": 2.0
     }
   ]

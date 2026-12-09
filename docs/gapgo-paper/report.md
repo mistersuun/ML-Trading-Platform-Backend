@@ -1,11 +1,13 @@
-# Gap-and-go day-trading paper account (as of 2026-12-08)
+# Gap-and-go day-trading paper account (as of 2026-12-09)
 
-Paper only, US$5,000 start, rules in `PREREG.md` (frozen 2026-10-16). Forward record from 2026-10-16. Equity **US$4,983.87** (-0.32%).
+Paper only, US$5,000 start, rules in `PREREG.md` (frozen 2026-10-16). Forward record from 2026-10-16. Equity **US$5,047.65** (+0.95%).
 
-26 trades, win rate 46%, mean -0.01R (t = -0.04), total P&L -16.13, max drawdown -5.6%
+28 trades, win rate 50%, mean +0.04R (t = 0.23), total P&L +47.65, max drawdown -5.6%
 
 | Date | Stock | Gap | Entry | Exits | R | P&L |
 |---|---|---:|---:|---|---:|---:|
+| 2026-12-09 | MSTR | +5.0% | 28 @ 69.40 09:45 | 28 @ 70.02 close 15:55 | +0.31 | +15.38 |
+| 2026-12-09 | CHWY | +20.1% | 51 @ 25.38 09:35 | 51 @ 26.36 close 15:55 | +0.97 | +48.40 |
 | 2026-12-07 | SHOP | +5.2% | 10 @ 153.51 09:40 | 10 @ 148.33 stop 13:40 | -1.07 | -53.82 |
 | 2026-12-03 | ZS | +9.2% | 3 @ 301.87 09:35 | 3 @ 302.61 close 15:55 | +0.00 | +0.21 |
 | 2026-12-03 | PANW | +10.3% | 2 @ 462.47 09:35 | 2 @ 461.51 close 15:55 | -0.08 | -3.93 |
@@ -29,11 +31,10 @@ Paper only, US$5,000 start, rules in `PREREG.md` (frozen 2026-10-16). Forward re
 | 2026-11-04 | FSLR | +10.8% | 6 @ 212.87 09:35 | 6 @ 205.17 stop 10:20 | -0.96 | -48.19 |
 | 2026-11-02 | UAL | +4.5% | 22 @ 110.34 09:40 | 22 @ 109.13 close 15:55 | -0.57 | -28.61 |
 | 2026-11-02 | RIVN | +4.9% | 134 @ 13.01 09:35 | 134 @ 13.18 close 15:55 | +0.40 | +19.95 |
-| 2026-10-29 | CVNA | +10.5% | 12 @ 67.79 09:40 | 12 @ 68.15 close 15:55 | +0.05 | +2.37 |
-| 2026-10-29 | CROX | +17.0% | 9 @ 144.67 09:35 | 9 @ 150.10 close 15:55 | +0.94 | +46.83 |
 
 ## Session log (latest first)
 
+- **2026-12-09** P&L +63.78. CHWY +20.1% (trade), MSTR +5.0% (trade), COIN +4.9% (daily trade limit reached)
 - **2026-12-08** P&L +0.00. no gap candidates
 - **2026-12-07** P&L -53.82. RBLX +10.5% (no breakout above the first bar's high by 10:30), SHOP +5.2% (trade)
 - **2026-12-04** P&L +0.00. TTD +10.0% (first 5-minute bar not green)
@@ -48,6 +49,5 @@ Paper only, US$5,000 start, rules in `PREREG.md` (frozen 2026-10-16). Forward re
 - **2026-11-20** P&L +0.00. no gap candidates
 - **2026-11-19** P&L -44.16. ASTS +8.4% (no breakout above the first bar's high by 10:30), PDD +6.4% (trade), WDC +6.3% (first 5-minute bar not green), RIOT +6.3% (no breakout above the first bar's high by 10:30), STX +6.2% (opening volume 129,942 below 5% of average daily volume), HOOD +5.2% (trade), INTC +5.2% (daily trade limit reached), MU +4.9% (5-minute bars missing), DELL +4.7% (5-minute bars missing), LRCX +4.7% (5-minute bars missing), DDOG +4.7% (5-minute bars missing), PANW +4.7% (5-minute bars missing), MARA +4.6% (5-minute bars missing), MDB +4.6% (5-minute bars missing), CRWV +4.6% (5-minute bars missing), AMAT +4.4% (5-minute bars missing), KLAC +4.4% (5-minute bars missing), GOOGL +4.2% (5-minute bars missing), NET +4.2% (5-minute bars missing), ARM +4.1% (5-minute bars missing), GOOG +4.1% (5-minute bars missing), RKLB +4.0% (5-minute bars missing)
 - **2026-11-18** P&L +0.00. no gap candidates
-- **2026-11-17** P&L -55.95. NKE +5.1% (trade)
 
 Costs: 10 bp slippage per side, US$0.005 per share (US$1 minimum). The scan uses a fixed universe of about 130 liquid US stocks, not a full-market scanner, so it misses small-cap gappers.
