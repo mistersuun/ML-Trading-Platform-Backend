@@ -89,3 +89,4 @@
 {"ts": "2026-12-10T13:05", "kind": "regular", "events": ["hold SPY 2026-12-10 707P x10: bid 1.47 vs entry 0.86"], "equity": 2352.8, "cash": 882.8, "status": "live", "pending": false, "bench_value": 978.22}
 {"ts": "2026-12-10T14:05", "kind": "regular", "events": ["sell SPY 2026-12-10 707P x10 at 2.36 (take profit): P&L +1487.00", "no order: movers SPY -2.7% (2.7x), QQQ -3.0% (2.3x), MSFT -3.3% (2.0x); no contract fits the cash (US$3236.30)"], "equity": 3236.3, "cash": 3236.3, "status": "live", "pending": false, "bench_value": 977.12}
 {"ts": "2026-12-10T15:05", "kind": "regular", "events": ["nothing to do"], "equity": 3236.3, "cash": 3236.3, "status": "live", "pending": false, "bench_value": 976.77}
+{"ts": "2026-12-10T15:50", "kind": "final", "events": ["nothing to do"], "equity": 3236.3, "cash": 3236.3, "status": "live", "pending": false, "bench_value": 976.63}
