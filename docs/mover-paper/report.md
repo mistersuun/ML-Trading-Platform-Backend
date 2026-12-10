@@ -1,20 +1,19 @@
 # Y7 Mover sprint: US$1,000 to US$200,000
 
-As of 2026-12-10T13:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
+As of 2026-12-10T14:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
 
 | | Value |
 |---|---:|
-| Equity | **US$2,352.80** |
+| Equity | **US$3,236.30** |
 | Status | live |
-| Progress to US$200,000 | 1.18% |
-| US$1,000 in SPY | US$978.22 |
-| Closed trades | 15 (7 wins) |
+| Progress to US$200,000 | 1.62% |
+| US$1,000 in SPY | US$977.12 |
+| Closed trades | 16 (8 wins) |
 
 ## Last check
 
-- hold SPY 2026-12-10 707P x10: bid 1.47 vs entry 0.86
-
-Open: SPY 2026-12-10 707P x10, entry 0.86 at 2026-12-10T12:24, last bid 1.47.
+- sell SPY 2026-12-10 707P x10 at 2.36 (take profit): P&L +1487.00
+- no order: movers SPY -2.7% (2.7x), QQQ -3.0% (2.3x), MSFT -3.3% (2.0x); no contract fits the cash (US$3236.30)
 
 ## Trades
 
@@ -35,3 +34,4 @@ Open: SPY 2026-12-10 707P x10, entry 0.86 at 2026-12-10T12:24, last bid 1.47.
 | MSFT 2026-12-09 475C | 1 | MSFT +2.4% (1.4x a typical day) | 12-08T10:24 | 3.30 | 12-08T15:50 | 5.45 | final check | +213.70 |
 | MSFT 2026-12-09 460P | 6 | MSFT -2.6% (1.6x a typical day) | 12-09T10:25 | 1.12 | 12-09T12:05 | 2.69 | take profit | +934.20 |
 | MSFT 2026-12-09 452.5P | 15 | MSFT -4.0% (2.3x a typical day) | 12-09T12:25 | 0.74 | 12-09T14:05 | 0.35 | stop | -604.50 |
+| SPY 2026-12-10 707P | 10 | SPY -1.9% (1.9x a typical day) | 12-10T12:24 | 0.86 | 12-10T14:05 | 2.36 | take profit | +1,487.00 |

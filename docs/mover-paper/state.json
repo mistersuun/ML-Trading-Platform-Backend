@@ -1,20 +1,6 @@
 {
- "cash": 882.7999999999993,
- "position": {
-  "contract_id": 951903920,
-  "label": "SPY 2026-12-10 707P",
-  "underlying": "SPY",
-  "right": "P",
-  "strike": 707.0,
-  "expiry": "2026-12-10",
-  "reason": "SPY -1.9% (1.9x a typical day)",
-  "qty": 10,
-  "entry": 0.86,
-  "ordered_ts": "2026-12-10T12:05",
-  "entry_ts": "2026-12-10T12:24",
-  "cost": 866.5,
-  "mark": 1.47
- },
+ "cash": 3236.2999999999993,
+ "position": null,
  "pending": null,
  "trades": [
   {
@@ -301,6 +287,25 @@
    "exit_ts": "2026-12-09T14:05",
    "why": "stop",
    "pnl": -604.5
+  },
+  {
+   "contract_id": 951903920,
+   "label": "SPY 2026-12-10 707P",
+   "underlying": "SPY",
+   "right": "P",
+   "strike": 707.0,
+   "expiry": "2026-12-10",
+   "reason": "SPY -1.9% (1.9x a typical day)",
+   "qty": 10,
+   "entry": 0.86,
+   "ordered_ts": "2026-12-10T12:05",
+   "entry_ts": "2026-12-10T12:24",
+   "cost": 866.5,
+   "mark": 1.47,
+   "exit": 2.36,
+   "exit_ts": "2026-12-10T14:05",
+   "why": "take profit",
+   "pnl": 1487.0
   }
  ],
  "day": {
@@ -309,8 +314,8 @@
   "stopped": false
  },
  "status": "live",
- "last_ts": "2026-12-10T13:05",
+ "last_ts": "2026-12-10T14:05",
  "inception": "2026-11-23T10:13",
  "spy_start": 721.9,
- "bench_last": 978.22
+ "bench_last": 977.12
 }
