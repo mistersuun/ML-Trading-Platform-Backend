@@ -1,7 +1,17 @@
 {
  "cash": 1749.2999999999993,
  "position": null,
- "pending": null,
+ "pending": {
+  "ts": "2026-12-10T12:05",
+  "contract_id": 951903920,
+  "label": "SPY 2026-12-10 707P",
+  "underlying": "SPY",
+  "right": "P",
+  "strike": 707.0,
+  "expiry": "2026-12-10",
+  "reason": "SPY -1.9% (1.9x a typical day)",
+  "seen_ask": 1.31
+ },
  "trades": [
   {
    "contract_id": 943826160,
@@ -290,13 +300,13 @@
   }
  ],
  "day": {
-  "date": "2026-12-09",
-  "entries": 2,
-  "stopped": true
+  "date": "2026-12-10",
+  "entries": 0,
+  "stopped": false
  },
  "status": "live",
- "last_ts": "2026-12-09T15:50",
+ "last_ts": "2026-12-10T12:05",
  "inception": "2026-11-23T10:13",
  "spy_start": 721.9,
- "bench_last": 999.42
+ "bench_last": 985.15
 }

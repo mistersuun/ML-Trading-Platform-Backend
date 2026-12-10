@@ -84,3 +84,4 @@
 {"ts": "2026-12-09T14:05", "kind": "regular", "events": ["sell MSFT 2026-12-09 452.5P x15 at 0.35 (stop): P&L -604.50"], "equity": 1749.3, "cash": 1749.3, "status": "live", "pending": false, "bench_value": 997.42}
 {"ts": "2026-12-09T15:05", "kind": "regular", "events": ["nothing to do"], "equity": 1749.3, "cash": 1749.3, "status": "live", "pending": false, "bench_value": 998.28}
 {"ts": "2026-12-09T15:50", "kind": "final", "events": ["nothing to do"], "equity": 1749.3, "cash": 1749.3, "status": "live", "pending": false, "bench_value": 999.42}
+{"ts": "2026-12-10T12:05", "kind": "regular", "events": ["order: buy SPY 2026-12-10 707P (delayed ask 1.31); SPY -1.9% (1.9x a typical day); movers SPY -1.9% (1.9x), GOOGL -3.0% (1.5x), QQQ -1.9% (1.5x)"], "equity": 1749.3, "cash": 1749.3, "status": "live", "pending": true, "bench_value": 985.15}
