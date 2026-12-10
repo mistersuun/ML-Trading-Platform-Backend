@@ -1,0 +1,67 @@
+{
+ "asof": "2026-12-10",
+ "target": "2026-12-11",
+ "made_at": "2026-12-10T22:53:39Z",
+ "calls": [
+  {
+   "symbol": "SPY",
+   "direction": "down",
+   "confidence": 0.53,
+   "reason": "-2.93% to 703.50, closing at 3% of the range (5d -4.8%). Only 45% up after days of this size (n=106), 42% with a similar close (n=71). CPI matched consensus; the selloff came from the hawkish Fed (January hike about 75% priced), NVDA's 10-Q risks and an AI-financing scare (Nscale pause). Costco beat after hours. No major data Friday; PPI 12-15."
+  },
+  {
+   "symbol": "QQQ",
+   "direction": "down",
+   "confidence": 0.51,
+   "reason": "-3.23% to 632.60, closing at 4% of the range (5d -5.9%). 51% up after days of this size (n=185) but 48% with a similar close (n=121); AI-capex worries unresolved."
+  },
+  {
+   "symbol": "NVDA",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "-5.46% to 125.57, closing at 6% of the range at a new 20-day low; 5d -16.6%. 51% up after days of this size (n=365), 53% with a similar close (n=153); 10-Q fine/export-control risk weighs, so only a slight lean."
+  },
+  {
+   "symbol": "AAPL",
+   "direction": "down",
+   "confidence": 0.54,
+   "reason": "-3.08% to 341.43, a 2.8-sigma day closing at the 20-day low. 41% up after days of this size (n=17), 43% with a similar close (n=14); small sample."
+  },
+  {
+   "symbol": "MSFT",
+   "direction": "up",
+   "confidence": 0.56,
+   "reason": "-3.56% to 441.60, closing at 4% of the range at a new 20-day low (5d -5.5%). 59% up after days of this size (n=88), 61% with a similar close (n=64)."
+  },
+  {
+   "symbol": "AMZN",
+   "direction": "up",
+   "confidence": 0.55,
+   "reason": "-2.97% to 249.89, closing at 8% of the range. 57% up after days of this size (n=193), 58% with a similar close (n=123)."
+  },
+  {
+   "symbol": "META",
+   "direction": "up",
+   "confidence": 0.56,
+   "reason": "-0.28% to 649.34, closing at 21% of the range; held up best of the group, 5d +3.5%. 54% up after days of this size (n=503), 59% with a similar close (n=234)."
+  },
+  {
+   "symbol": "TSLA",
+   "direction": "down",
+   "confidence": 0.55,
+   "reason": "-0.33% to 347.87, closing at 13% of the range near its 20-day low (5d -18.1%). 46% up after days of this size (n=527), 40% with a similar close (n=154)."
+  },
+  {
+   "symbol": "GOOGL",
+   "direction": "down",
+   "confidence": 0.52,
+   "reason": "-3.74% to 271.98, closing at 12% of the range (5d -6.8%), hit by the Nscale AI-financing news. 49% up after days of this size (n=183), 44% with a similar close (n=133)."
+  },
+  {
+   "symbol": "AMD",
+   "direction": "down",
+   "confidence": 0.5,
+   "reason": "-6.94% to 407.45, closing at 8% of the range, just above its 20-day low (5d -16.9%). 47% up after days of this size (n=253), 50% with a similar close (n=151); a coin flip."
+  }
+ ]
+}
