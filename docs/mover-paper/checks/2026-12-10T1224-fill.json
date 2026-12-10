@@ -1,0 +1,17 @@
+{
+ "ts": "2026-12-10T12:24",
+ "kind": "fill",
+ "source": "IBKR get_price_snapshot (bid_ask, 15 minutes delayed) of the ordered SPY 707 put, requested about 19 minutes after the order.",
+ "quotes": [
+  {
+   "contract_id": 951903920,
+   "underlying": "SPY",
+   "right": "P",
+   "strike": 707.0,
+   "expiry": "2026-12-10",
+   "bid": 0.85,
+   "ask": 0.86,
+   "delta": null
+  }
+ ]
+}
