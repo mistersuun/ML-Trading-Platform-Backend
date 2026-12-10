@@ -11,3 +11,4 @@
 {"asof": "2026-12-03", "events": ["close SPY 2026-12-11 755C x1 at 1.06 (stop): P&L -21.30", "manager: no trade tonight"], "equity": 978.7, "cash": 978.7, "open": 0, "closed": 1, "bench_value": 1009.2}
 {"asof": "2026-12-08", "events": ["manager: no trade tonight"], "equity": 978.7, "cash": 978.7, "open": 0, "closed": 1, "bench_value": 988.97}
 {"asof": "2026-12-09", "events": ["manager: no trade tonight"], "equity": 978.7, "cash": 978.7, "open": 0, "closed": 1, "bench_value": 989.5}
+{"asof": "2026-12-10", "events": ["manager: no trade tonight"], "equity": 978.7, "cash": 978.7, "open": 0, "closed": 1, "bench_value": 960.49}
