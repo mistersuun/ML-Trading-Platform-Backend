@@ -1,8 +1,6 @@
 {
- "cash": 3236.2999999999993,
- "position": null,
- "pending": {
-  "ts": "2026-12-11T10:05",
+ "cash": 1679.0999999999992,
+ "position": {
   "contract_id": 939921365,
   "label": "META 2026-12-11 680C",
   "underlying": "META",
@@ -10,8 +8,14 @@
   "strike": 680.0,
   "expiry": "2026-12-11",
   "reason": "META +3.2% (1.4x a typical day)",
-  "seen_ask": 1.45
+  "qty": 8,
+  "entry": 1.94,
+  "ordered_ts": "2026-12-11T10:05",
+  "entry_ts": "2026-12-11T10:24",
+  "cost": 1557.2,
+  "mark": 1.82
  },
+ "pending": null,
  "trades": [
   {
    "contract_id": 943826160,
@@ -320,11 +324,11 @@
  ],
  "day": {
   "date": "2026-12-11",
-  "entries": 0,
+  "entries": 1,
   "stopped": false
  },
  "status": "live",
- "last_ts": "2026-12-11T10:05",
+ "last_ts": "2026-12-11T10:24",
  "inception": "2026-11-23T10:13",
  "spy_start": 721.9,
  "bench_last": 974.05
