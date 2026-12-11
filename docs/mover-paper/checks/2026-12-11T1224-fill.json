@@ -1,0 +1,17 @@
+{
+ "ts": "2026-12-11T12:24",
+ "kind": "fill",
+ "source": "IBKR get_price_snapshot (bid_ask, 15 minutes delayed) of the ordered META 692.5 call, requested about 19 minutes after the order.",
+ "quotes": [
+  {
+   "contract_id": 950276946,
+   "underlying": "META",
+   "right": "C",
+   "strike": 692.5,
+   "expiry": "2026-12-11",
+   "bid": 0.91,
+   "ask": 0.9500000000000001,
+   "delta": null
+  }
+ ]
+}
