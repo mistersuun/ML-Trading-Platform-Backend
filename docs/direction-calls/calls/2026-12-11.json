@@ -1,0 +1,67 @@
+{
+ "asof": "2026-12-11",
+ "target": "2026-12-14",
+ "made_at": "2026-12-11T22:54:07Z",
+ "calls": [
+  {
+   "symbol": "SPY",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "+0.25% to 705.29 after Thursday's -2.9%, closing at 36% of the range (5d -3.1%). 53% up after days of this size (n=523), 48% with a similar close (n=198). Tech rebound Friday; Fed hiked 12-09, January hike ~71% priced. Monday has no major data; Oracle reports after Monday's close, PPI 12-15."
+  },
+  {
+   "symbol": "QQQ",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "+1.26% to 640.57, close at 65% of range (5d -2.1%). 54% up after days of this size (n=457), 52% with a similar close (n=226). Tech-led rebound after Thursday's selloff; Oracle after Monday's close is the next AI catalyst."
+  },
+  {
+   "symbol": "NVDA",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "+1.56% to 127.53, close at 72% of range, still 5d -8.1% and near the 124.5 low. 55% up after days of this size (n=483), 52% with a similar close (n=234). Oversold bounce in progress; Oracle backlog (after Monday's close) is the next read on AI capex."
+  },
+  {
+   "symbol": "AAPL",
+   "direction": "down",
+   "confidence": 0.51,
+   "reason": "-0.81% to 338.65, a new 20-day closing low, closing at 12% of the range. Base rates are a coin flip (53% up by size, 51% with a similar close); lean with the weak close and the break of 340.6 support."
+  },
+  {
+   "symbol": "MSFT",
+   "direction": "up",
+   "confidence": 0.53,
+   "reason": "-0.38% to 439.91 at the bottom of its 20-day range (5d -2.2%, 20d -15%). 51% up after days of this size, 55% with a similar mid-range close (n=233). Stretched 9% below its 20-day average; mild mean-reversion lean."
+  },
+  {
+   "symbol": "AMZN",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "+1.00% to 252.39, close at 34% of range. 51% up after days of this size (n=451) and with a similar close (n=142). Mid-range in its 20-day band; weak lean with the tech rebound."
+  },
+  {
+   "symbol": "META",
+   "direction": "down",
+   "confidence": 0.55,
+   "reason": "+5.85% to 687.34 at the day's high (98% of range), a 2-sigma day with no identified catalyst; 5d +9.9%, a new 20-day high. Only 43% up after days of this size (n=58), 44% with a similar close (n=39). Expect some giveback Monday."
+  },
+  {
+   "symbol": "TSLA",
+   "direction": "down",
+   "confidence": 0.52,
+   "reason": "+0.37% to 349.17 (5d -15.0%), close at 60% of range, near the 344-346 lows. 46% up after days of this size (n=514), 48% with a similar close (n=263). Downtrend intact, no catalyst."
+  },
+  {
+   "symbol": "GOOGL",
+   "direction": "up",
+   "confidence": 0.53,
+   "reason": "-1.15% to 268.85 but closing at 89% of the range after testing 265.3 support (5d -5.8%). 53% up after days of this size (n=447), 56% with a similar close (n=85). Intraday reversal off support."
+  },
+  {
+   "symbol": "AMD",
+   "direction": "down",
+   "confidence": 0.51,
+   "reason": "+3.15% to 420.28, close at 81% of range, after 5d -6.8%. 51% up after days of this size but 48% with a similar close (n=248). Large bounce day; base rates lean slightly toward giveback."
+  }
+ ]
+}
