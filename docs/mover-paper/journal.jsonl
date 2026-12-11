@@ -96,3 +96,4 @@
 {"ts": "2026-12-11T12:05", "kind": "regular", "events": ["sell META 2026-12-11 680C x8 at 5.15 (take profit): P&L +2557.60", "order: buy META 2026-12-11 692.5C (delayed ask 0.83); META +5.1% (2.2x a typical day); movers META +5.1% (2.2x), QQQ +1.6% (1.2x)"], "equity": 5793.9, "cash": 5793.9, "status": "live", "pending": true, "bench_value": 982.53}
 {"ts": "2026-12-11T12:24", "kind": "fill", "events": ["buy META 2026-12-11 692.5C x30 at 0.95 (US$2869.50); ordered 12:05: META +5.1% (2.2x a typical day)"], "equity": 5654.4, "cash": 2924.4, "status": "live", "pending": false}
 {"ts": "2026-12-11T15:05", "kind": "regular", "events": ["sell META 2026-12-11 692.5C x30 at 0.40 (stop): P&L -1689.00"], "equity": 4104.9, "cash": 4104.9, "status": "live", "pending": false, "bench_value": 978.56}
+{"ts": "2026-12-11T15:50", "kind": "final", "events": ["nothing to do"], "equity": 4104.9, "cash": 4104.9, "status": "live", "pending": false, "bench_value": 978.14}
