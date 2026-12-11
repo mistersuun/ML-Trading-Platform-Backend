@@ -1,0 +1,109 @@
+{
+ "ts": "2026-12-11T12:05",
+ "kind": "regular",
+ "source": "IBKR real-time snapshots (last, open, change; prior close = last minus change); option quotes 15 minutes delayed (top_status DELAYED).",
+ "prices": {
+  "SPY": {
+   "last": 709.29,
+   "open": 703.04,
+   "prior_close": 703.5
+  },
+  "GOOGL": {
+   "last": 268.37,
+   "open": 266.36,
+   "prior_close": 271.98
+  },
+  "AMZN": {
+   "last": 253.77,
+   "open": 250.96,
+   "prior_close": 249.89
+  },
+  "QQQ": {
+   "last": 642.6,
+   "open": 633.62,
+   "prior_close": 632.6
+  },
+  "AAPL": {
+   "last": 340.28000000000003,
+   "open": 341.40000000000003,
+   "prior_close": 341.43
+  },
+  "MSFT": {
+   "last": 440.69,
+   "open": 436.39,
+   "prior_close": 441.6
+  },
+  "META": {
+   "last": 682.41,
+   "open": 668.03,
+   "prior_close": 649.34
+  },
+  "NVDA": {
+   "last": 126.25,
+   "open": 125.25,
+   "prior_close": 125.57
+  },
+  "TSLA": {
+   "last": 346.40000000000003,
+   "open": 345.76,
+   "prior_close": 347.87
+  },
+  "AMD": {
+   "last": 421.2,
+   "open": 407.87,
+   "prior_close": 407.45
+  }
+ },
+ "quotes": [
+  {
+   "contract_id": 939921365,
+   "underlying": "META",
+   "right": "C",
+   "strike": 680.0,
+   "expiry": "2026-12-11",
+   "bid": 5.15,
+   "ask": 5.3,
+   "delta": null
+  },
+  {
+   "contract_id": 950276946,
+   "underlying": "META",
+   "right": "C",
+   "strike": 692.5,
+   "expiry": "2026-12-11",
+   "bid": 0.81,
+   "ask": 0.8300000000000001,
+   "delta": null
+  },
+  {
+   "contract_id": 940441980,
+   "underlying": "META",
+   "right": "C",
+   "strike": 695.0,
+   "expiry": "2026-12-11",
+   "bid": 0.5,
+   "ask": 0.53,
+   "delta": null
+  },
+  {
+   "contract_id": 953955723,
+   "underlying": "META",
+   "right": "C",
+   "strike": 697.5,
+   "expiry": "2026-12-11",
+   "bid": 0.31,
+   "ask": 0.33,
+   "delta": null
+  },
+  {
+   "contract_id": 940442027,
+   "underlying": "META",
+   "right": "C",
+   "strike": 700.0,
+   "expiry": "2026-12-11",
+   "bid": 0.18,
+   "ask": 0.23,
+   "delta": null
+  }
+ ]
+}

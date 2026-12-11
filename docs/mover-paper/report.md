@@ -1,20 +1,21 @@
 # Y7 Mover sprint: US$1,000 to US$200,000
 
-As of 2026-12-11T11:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
+As of 2026-12-11T12:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
 
 | | Value |
 |---|---:|
-| Equity | **US$3,767.10** |
+| Equity | **US$5,793.90** |
 | Status | live |
-| Progress to US$200,000 | 1.88% |
-| US$1,000 in SPY | US$979.84 |
-| Closed trades | 16 (8 wins) |
+| Progress to US$200,000 | 2.90% |
+| US$1,000 in SPY | US$982.53 |
+| Closed trades | 17 (9 wins) |
 
 ## Last check
 
-- hold META 2026-12-11 680C x8: bid 2.61 vs entry 1.94
+- sell META 2026-12-11 680C x8 at 5.15 (take profit): P&L +2557.60
+- order: buy META 2026-12-11 692.5C (delayed ask 0.83); META +5.1% (2.2x a typical day); movers META +5.1% (2.2x), QQQ +1.6% (1.2x)
 
-Open: META 2026-12-11 680C x8, entry 1.94 at 2026-12-11T10:24, last bid 2.61.
+Order waiting for its fill: META 2026-12-11 692.5C, placed 2026-12-11T12:05.
 
 ## Trades
 
@@ -36,3 +37,4 @@ Open: META 2026-12-11 680C x8, entry 1.94 at 2026-12-11T10:24, last bid 2.61.
 | MSFT 2026-12-09 460P | 6 | MSFT -2.6% (1.6x a typical day) | 12-09T10:25 | 1.12 | 12-09T12:05 | 2.69 | take profit | +934.20 |
 | MSFT 2026-12-09 452.5P | 15 | MSFT -4.0% (2.3x a typical day) | 12-09T12:25 | 0.74 | 12-09T14:05 | 0.35 | stop | -604.50 |
 | SPY 2026-12-10 707P | 10 | SPY -1.9% (1.9x a typical day) | 12-10T12:24 | 0.86 | 12-10T14:05 | 2.36 | take profit | +1,487.00 |
+| META 2026-12-11 680C | 8 | META +3.2% (1.4x a typical day) | 12-11T10:24 | 1.94 | 12-11T12:05 | 5.15 | take profit | +2,557.60 |
