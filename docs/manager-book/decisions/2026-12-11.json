@@ -1,0 +1,13 @@
+{
+ "asof": "2026-12-11",
+ "made_at": "2026-12-11T22:58:27Z",
+ "decision": "No new trade. Both analysts say take none. Every candidate (AAPL 12-18 345C ask 2.50, AAPL 330P 1.97, SPY 720C 2.59, NVDA 134C 2.50 / 120P 2.08) needs the single-contract exception, and none shows positive expectancy at implied vol: best-case Monte Carlo EV 0.55-0.76 per dollar (asks 15-46% over model fair value except SPY 720C), red team drift-free probability of profit 9-22% and EV -0.04 to -0.63. 'Implied below realized' is again an artifact: dropping the single largest day takes AAPL 30-day realized 25%->21%, SPY 28%->25%, NVDA 107%->78%; SPY's 1-year realized 15% is below its 19.4% implied. The ORCL (12-14), PPI (12-15) and retail-sales (12-16) catalysts are two-sided and already in the NVDA 7.8% straddle; in-episode NVDA bounce signals failed (5d median -0.14%, 45% up). Orders tonight would fill at Monday's open after the weekend gap. Plan: re-screen Wednesday 12-16 after ORCL, PPI and retail sales, looking at January expiries or a cheaper underlying where a delta 0.35+ option fits the US$195.74 cap without the exception.",
+ "research": {
+  "news_scout": "Fed hiked 25bp 12-09 (two more 2027 hikes projected); January hike ~71% priced. Friday tech rebound (Nasdaq ~+1.1%, S&P ~+0.3%); META +5.4-5.9% with no catalyst found. Costco beat partly one-offs. ORCL 12-14 after close (EPS ~1.89, revenue ~21.3B), PPI 12-15, retail sales 12-16 (consensus flat), ECB/ACN/MU 12-17, opex 12-18.",
+  "price_scout": "SPY 705.29 (20d -6.8%, 2.8% under MA20); NVDA 127.53 after a new 60-day low 123.9; AAPL 338.65 at its 20-day low (range 325.3-360.8, RV 20); MSFT 439.91 at a 60-day low (cleanest downtrend); META 687.34 +5.9% at the 20-day high. Gap on 11-23 across names (NVDA +33%) distorts the history; NVDA/AMD bounce signals show no edge.",
+  "options_scout": "IV below HV30 on all ten (AAPL 24.4 vs 29.5, 44th pct; NVDA 59.6 vs 120, 94th pct; SPY 19.4 vs 25.2). 12-18 straddles: SPY 2.5%, QQQ 3.5%, AAPL 3.0%, NVDA 7.8%. In-cap candidates: SPY 720C 2.55/2.59, AAPL 345C 2.24/2.50, AAPL 330P 1.60/1.97, NVDA 134C 2.03/2.50, NVDA 120P 1.75/2.08; 01-15 SPY/QQQ/NVDA over the cap.",
+  "analyst": "Take none. Ranking SPY 720C > AAPL 345C > NVDA 134C > AAPL 330P > NVDA 120P. At implied vol EV 0.55-0.76; SPY 720C reaches 1.12 only with +1% drift and ~22% realized. If forced: SPY 720C at 2.59, take-profit 5.20, close stop 1.00, skip if SPY opens above 710.",
+  "red_team": "All refuted. Drift-free POP/EV: AAPL 345C 20% / -0.15, AAPL 330P 18% / -0.10, SPY 720C 9% / -0.60, NVDA 134C 14% / -0.58, 120P 10% / -0.63. Vol gap is the 11-23 outlier plus crash days; event vol priced; Monday-open fill at stale asks. Wait for 12-16."
+ },
+ "actions": []
+}
