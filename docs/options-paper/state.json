@@ -1,6 +1,6 @@
 {
   "inception": "2026-10-14",
-  "last_asof": "2026-12-10",
+  "last_asof": "2026-12-11",
   "bench_start": {
     "L": 728.95,
     "P": 769.6,
@@ -48,19 +48,19 @@
     },
     "P": {
       "start": 100000.0,
-      "cash": 101305.75000000003,
+      "cash": 100470.45000000004,
       "positions": [
         {
-          "contract_id": 675271087,
+          "contract_id": 730443935,
           "underlying": "SPY",
           "right": "P",
-          "strike": 715.0,
-          "expiry": "2026-12-18",
+          "strike": 665.0,
+          "expiry": "2027-01-15",
           "qty": 1,
           "side": "short",
-          "entry_price": 5.95,
-          "entry_date": "2026-11-09",
-          "last_mid": 17.62
+          "entry_price": 6.1,
+          "entry_date": "2026-12-11",
+          "last_mid": 6.16
         }
       ],
       "closed": [
@@ -95,6 +95,22 @@
           "exit_date": "2026-11-09",
           "reason": "take profit (50% of credit)",
           "pnl": 418.7
+        },
+        {
+          "contract_id": 675271087,
+          "underlying": "SPY",
+          "right": "P",
+          "strike": 715.0,
+          "expiry": "2026-12-18",
+          "qty": 1,
+          "side": "short",
+          "entry_price": 5.95,
+          "entry_date": "2026-11-09",
+          "last_mid": 13.735,
+          "exit_price": 14.44,
+          "exit_date": "2026-12-11",
+          "reason": "time exit (7d left)",
+          "pnl": -850.3
         }
       ]
     },

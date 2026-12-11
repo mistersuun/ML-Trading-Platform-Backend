@@ -1,7 +1,7 @@
 {
   "inception": "2026-10-16",
-  "last_date": "2026-12-10",
-  "equity": 5047.65,
+  "last_date": "2026-12-11",
+  "equity": 5141.89,
   "trades": [
     {
       "date": "2026-10-26",
@@ -635,6 +635,56 @@
       ],
       "r": 0.309,
       "pnl": 15.38,
+      "fees": 2.0
+    },
+    {
+      "date": "2026-12-11",
+      "symbol": "UAL",
+      "gap": 0.0561,
+      "trade": true,
+      "shares": 22,
+      "entry": 109.2191,
+      "entry_time": "09:35",
+      "stop": 106.97,
+      "target": 113.7173,
+      "exits": [
+        {
+          "shares": 11,
+          "price": 113.6036,
+          "why": "half at 2R",
+          "time": "12:10"
+        },
+        {
+          "shares": 11,
+          "price": 113.0968,
+          "why": "close",
+          "time": "15:55"
+        }
+      ],
+      "r": 1.741,
+      "pnl": 87.88,
+      "fees": 3.0
+    },
+    {
+      "date": "2026-12-11",
+      "symbol": "BIDU",
+      "gap": 0.043,
+      "trade": true,
+      "shares": 30,
+      "entry": 65.5355,
+      "entry_time": "09:40",
+      "stop": 63.9,
+      "target": 68.8064,
+      "exits": [
+        {
+          "shares": 30,
+          "price": 65.8141,
+          "why": "close",
+          "time": "15:55"
+        }
+      ],
+      "r": 0.126,
+      "pnl": 6.36,
       "fees": 2.0
     }
   ]
