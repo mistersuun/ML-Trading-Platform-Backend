@@ -1,20 +1,6 @@
 {
- "cash": 2053.35,
- "position": {
-  "contract_id": 954061673,
-  "label": "TSLA 2026-12-14 372.5C",
-  "underlying": "TSLA",
-  "right": "C",
-  "strike": 372.5,
-  "expiry": "2026-12-14",
-  "reason": "TSLA +4.5% (1.3x a typical day)",
-  "qty": 47,
-  "entry": 0.43,
-  "ordered_ts": "2026-12-14T10:05",
-  "entry_ts": "2026-12-14T10:25",
-  "cost": 2051.55,
-  "mark": 0.41000000000000003
- },
+ "cash": 2962.8,
+ "position": null,
  "pending": null,
  "trades": [
   {
@@ -358,16 +344,35 @@
    "exit_ts": "2026-12-11T15:05",
    "why": "stop",
    "pnl": -1689.0
+  },
+  {
+   "contract_id": 954061673,
+   "label": "TSLA 2026-12-14 372.5C",
+   "underlying": "TSLA",
+   "right": "C",
+   "strike": 372.5,
+   "expiry": "2026-12-14",
+   "reason": "TSLA +4.5% (1.3x a typical day)",
+   "qty": 47,
+   "entry": 0.43,
+   "ordered_ts": "2026-12-14T10:05",
+   "entry_ts": "2026-12-14T10:25",
+   "cost": 2051.55,
+   "mark": 0.41000000000000003,
+   "exit": 0.2,
+   "exit_ts": "2026-12-14T11:05",
+   "why": "stop",
+   "pnl": -1142.1
   }
  ],
  "day": {
   "date": "2026-12-14",
   "entries": 1,
-  "stopped": false
+  "stopped": true
  },
  "status": "live",
- "last_ts": "2026-12-14T10:25",
+ "last_ts": "2026-12-14T11:05",
  "inception": "2026-11-23T10:13",
  "spy_start": 721.9,
- "bench_last": 984.06
+ "bench_last": 981.58
 }

@@ -1,20 +1,18 @@
 # Y7 Mover sprint: US$1,000 to US$200,000
 
-As of 2026-12-14T10:25 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
+As of 2026-12-14T11:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
 
 | | Value |
 |---|---:|
-| Equity | **US$3,980.35** |
+| Equity | **US$2,962.80** |
 | Status | live |
-| Progress to US$200,000 | 1.99% |
-| US$1,000 in SPY | US$984.06 |
-| Closed trades | 18 (9 wins) |
+| Progress to US$200,000 | 1.48% |
+| US$1,000 in SPY | US$981.58 |
+| Closed trades | 19 (9 wins) |
 
 ## Last check
 
-- buy TSLA 2026-12-14 372.5C x47 at 0.43 (US$2051.55); ordered 10:05: TSLA +4.5% (1.3x a typical day)
-
-Open: TSLA 2026-12-14 372.5C x47, entry 0.43 at 2026-12-14T10:25, last bid 0.41.
+- sell TSLA 2026-12-14 372.5C x47 at 0.20 (stop): P&L -1142.10
 
 ## Trades
 
@@ -38,3 +36,4 @@ Open: TSLA 2026-12-14 372.5C x47, entry 0.43 at 2026-12-14T10:25, last bid 0.41.
 | SPY 2026-12-10 707P | 10 | SPY -1.9% (1.9x a typical day) | 12-10T12:24 | 0.86 | 12-10T14:05 | 2.36 | take profit | +1,487.00 |
 | META 2026-12-11 680C | 8 | META +3.2% (1.4x a typical day) | 12-11T10:24 | 1.94 | 12-11T12:05 | 5.15 | take profit | +2,557.60 |
 | META 2026-12-11 692.5C | 30 | META +5.1% (2.2x a typical day) | 12-11T12:24 | 0.95 | 12-11T15:05 | 0.40 | stop | -1,689.00 |
+| TSLA 2026-12-14 372.5C | 47 | TSLA +4.5% (1.3x a typical day) | 12-14T10:25 | 0.43 | 12-14T11:05 | 0.20 | stop | -1,142.10 |
