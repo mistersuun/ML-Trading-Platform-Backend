@@ -1,18 +1,18 @@
 # Y7 Mover sprint: US$1,000 to US$200,000
 
-As of 2026-12-14T11:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
+As of 2026-12-14T12:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
 
 | | Value |
 |---|---:|
 | Equity | **US$2,962.80** |
 | Status | live |
 | Progress to US$200,000 | 1.48% |
-| US$1,000 in SPY | US$981.58 |
+| US$1,000 in SPY | US$974.36 |
 | Closed trades | 19 (9 wins) |
 
 ## Last check
 
-- sell TSLA 2026-12-14 372.5C x47 at 0.20 (stop): P&L -1142.10
+- nothing to do
 
 ## Trades
 
