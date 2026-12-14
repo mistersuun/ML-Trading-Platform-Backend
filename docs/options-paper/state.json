@@ -1,6 +1,6 @@
 {
   "inception": "2026-10-14",
-  "last_asof": "2026-12-11",
+  "last_asof": "2026-12-14",
   "bench_start": {
     "L": 728.95,
     "P": 769.6,
@@ -60,7 +60,7 @@
           "side": "short",
           "entry_price": 6.1,
           "entry_date": "2026-12-11",
-          "last_mid": 6.16
+          "last_mid": 7.32
         }
       ],
       "closed": [
@@ -116,8 +116,21 @@
     },
     "M": {
       "start": 1000.0,
-      "cash": 162.49999999999997,
-      "positions": [],
+      "cash": 85.84999999999997,
+      "positions": [
+        {
+          "contract_id": 866613581,
+          "underlying": "XOM",
+          "right": "C",
+          "strike": 185.0,
+          "expiry": "2027-03-19",
+          "qty": 1,
+          "side": "long",
+          "entry_price": 0.76,
+          "entry_date": "2026-12-14",
+          "last_mid": 0.725
+        }
+      ],
       "closed": [
         {
           "contract_id": 852747638,

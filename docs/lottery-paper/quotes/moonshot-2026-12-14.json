@@ -1,0 +1,1 @@
+{"asof": "2026-12-14", "source": "IBKR get_price_snapshot (bid_ask, delayed closing quote) 2026-12-14", "quotes": [{"contract_id": 951918213, "underlying": "PLTR", "right": "C", "strike": 182.5, "expiry": "2026-12-18", "bid": 2.13, "ask": 3.2, "delta": 0.31270303870703886}]}

@@ -71,7 +71,22 @@
    "unspent": 700.0,
    "proceeds": 700.0,
    "multiple": 1.0
+  },
+  {
+   "week_of": "2026-12-14",
+   "label": "PLTR 2026-12-18 182.5C",
+   "symbol": "PLTR",
+   "ret5": -0.0094,
+   "spot": 175.89,
+   "strike": 182.5,
+   "expiry": "2026-12-18",
+   "contract_id": 951918213,
+   "qty": 2,
+   "entry": 3.2,
+   "cost": 641.3,
+   "unspent": 58.7,
+   "settled": false
   }
  ],
- "last_asof": "2026-12-11"
+ "last_asof": "2026-12-14"
 }

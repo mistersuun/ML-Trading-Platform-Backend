@@ -1,6 +1,6 @@
 {
  "inception": "2026-11-13",
- "last_asof": "2026-12-11",
+ "last_asof": "2026-12-14",
  "bench": {
   "spy_start": 754.37
  },
@@ -109,19 +109,19 @@
    "busted": false
   },
   "Y2": {
-   "cash": 2126.499999999998,
+   "cash": 2221.550000000003,
    "positions": [
     {
-     "contract_id": 951923556,
-     "label": "SPY 2026-12-14 703P",
+     "contract_id": 951151378,
+     "label": "SPY 2026-12-15 695P",
      "right": "P",
-     "strike": 703.0,
-     "expiry": "2026-12-14",
-     "qty": 1,
-     "entry": 2.6,
-     "entry_date": "2026-12-11",
-     "spy_entry": 705.29,
-     "cost": 260.65
+     "strike": 695.0,
+     "expiry": "2026-12-15",
+     "qty": 2,
+     "entry": 2.3000000000000003,
+     "entry_date": "2026-12-14",
+     "spy_entry": 697.43,
+     "cost": 461.3
     }
    ],
    "trades": [
@@ -380,6 +380,22 @@
      "settle": 0.0,
      "spy_close": 705.29,
      "pnl": -359.65
+    },
+    {
+     "contract_id": 951923556,
+     "label": "SPY 2026-12-14 703P",
+     "right": "P",
+     "strike": 703.0,
+     "expiry": "2026-12-14",
+     "qty": 1,
+     "entry": 2.6,
+     "entry_date": "2026-12-11",
+     "spy_entry": 705.29,
+     "cost": 260.65,
+     "exit_date": "2026-12-14",
+     "settle": 5.57,
+     "spy_close": 697.43,
+     "pnl": 295.7
     }
    ],
    "busted": false

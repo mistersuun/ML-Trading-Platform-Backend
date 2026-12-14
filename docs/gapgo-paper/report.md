@@ -1,4 +1,4 @@
-# Gap-and-go day-trading paper account (as of 2026-12-11)
+# Gap-and-go day-trading paper account (as of 2026-12-14)
 
 Paper only, US$5,000 start, rules in `PREREG.md` (frozen 2026-10-16). Forward record from 2026-10-16. Equity **US$5,141.89** (+2.84%).
 
@@ -34,6 +34,7 @@ Paper only, US$5,000 start, rules in `PREREG.md` (frozen 2026-10-16). Forward re
 
 ## Session log (latest first)
 
+- **2026-12-14** P&L +0.00. no gap candidates
 - **2026-12-11** P&L +94.24. UAL +5.6% (trade), BIDU +4.3% (trade), DAL +4.2% (daily trade limit reached)
 - **2026-12-10** P&L +0.00. no gap candidates
 - **2026-12-09** P&L +63.78. CHWY +20.1% (trade), MSTR +5.0% (trade), COIN +4.9% (daily trade limit reached)
@@ -48,6 +49,5 @@ Paper only, US$5,000 start, rules in `PREREG.md` (frozen 2026-10-16). Forward re
 - **2026-11-25** P&L +0.00. no gap candidates
 - **2026-11-24** P&L +0.00. no gap candidates
 - **2026-11-23** P&L -32.80. DELL +35.4% (first 5-minute bar not green), NVDA +33.1% (first 5-minute bar not green), CRWV +29.0% (first 5-minute bar not green), ZS +22.2% (first 5-minute bar not green), SMCI +21.3% (first 5-minute bar not green), TSM +20.9% (first 5-minute bar not green), STX +20.6% (first 5-minute bar not green), ARM +20.4% (first 5-minute bar not green), MRVL +19.4% (first 5-minute bar not green), LRCX +18.5% (first 5-minute bar not green), KLAC +18.3% (first 5-minute bar not green), ASTS +17.4% (first 5-minute bar not green), MSTR +17.2% (first 5-minute bar not green), IONQ +16.5% (first 5-minute bar not green), AMAT +16.5% (first 5-minute bar not green), MU +16.2% (first 5-minute bar not green), WDC +16.2% (first 5-minute bar not green), MARA +15.6% (5-minute bars missing), ORCL +15.4% (no breakout above the first bar's high by 10:30), CBRS +15.2% (opening volume 374,526 below 5% of average daily volume), INTC +15.2% (first 5-minute bar not green), RKLB +14.8% (first 5-minute bar not green), RBLX +14.5% (first 5-minute bar not green), RIOT +13.7% (opening volume 869,352 below 5% of average daily volume), HOOD +12.9% (first 5-minute bar not green), AMD +12.6% (first 5-minute bar not green), OKLO +10.9% (opening volume 356,620 below 5% of average daily volume), ANET +10.7% (first 5-minute bar not green), QCOM +10.0% (first 5-minute bar not green), SOFI +9.9% (first 5-minute bar not green), PLTR +9.6% (opening volume 590,409 below 5% of average daily volume), SHOP +9.5% (first 5-minute bar not green), DDOG +9.3% (first 5-minute bar not green), ENPH +9.3% (opening volume 211,101 below 5% of average daily volume), UPST +9.3% (first 5-minute bar not green), ON +9.2% (first 5-minute bar not green), SNOW +9.1% (first 5-minute bar not green), MDB +8.8% (first 5-minute bar not green), NET +8.8% (first 5-minute bar not green), APP +8.4% (first 5-minute bar not green), TSLA +8.4% (trade), BABA +8.4% (first 5-minute bar not green), AFRM +7.7% (trade), FSLR +7.6% (daily trade limit reached), BIDU +7.5% (5-minute bars missing), COIN +7.4% (5-minute bars missing), GOOGL +7.2% (5-minute bars missing), GOOG +7.0% (5-minute bars missing), HIMS +6.5% (5-minute bars missing), CSCO +6.3% (5-minute bars missing), RIVN +6.3% (5-minute bars missing), CVNA +6.1% (5-minute bars missing), UAL +5.7% (5-minute bars missing), DASH +5.6% (5-minute bars missing), META +5.5% (5-minute bars missing), AMZN +5.5% (5-minute bars missing), AVGO +5.5% (5-minute bars missing), PANW +5.4% (5-minute bars missing), MRNA +5.3% (5-minute bars missing), XYZ +5.3% (5-minute bars missing), GS +5.1% (5-minute bars missing), CCL +4.9% (5-minute bars missing), MSFT +4.4% (5-minute bars missing), TTD +4.4% (5-minute bars missing), DAL +4.3% (5-minute bars missing), ELF +4.2% (5-minute bars missing), WAT +4.1% (5-minute bars missing), CELH +4.0% (5-minute bars missing)
-- **2026-11-20** P&L +0.00. no gap candidates
 
 Costs: 10 bp slippage per side, US$0.005 per share (US$1 minimum). The scan uses a fixed universe of about 130 liquid US stocks, not a full-market scanner, so it misses small-cap gappers.
