@@ -101,3 +101,4 @@
 {"ts": "2026-12-14T10:25", "kind": "fill", "events": ["buy TSLA 2026-12-14 372.5C x47 at 0.43 (US$2051.55); ordered 10:05: TSLA +4.5% (1.3x a typical day)"], "equity": 3980.35, "cash": 2053.35, "status": "live", "pending": false}
 {"ts": "2026-12-14T11:05", "kind": "regular", "events": ["sell TSLA 2026-12-14 372.5C x47 at 0.20 (stop): P&L -1142.10"], "equity": 2962.8, "cash": 2962.8, "status": "live", "pending": false, "bench_value": 981.58}
 {"ts": "2026-12-14T12:05", "kind": "regular", "events": ["nothing to do"], "equity": 2962.8, "cash": 2962.8, "status": "live", "pending": false, "bench_value": 974.36}
+{"ts": "2026-12-14T13:05", "kind": "regular", "events": ["nothing to do"], "equity": 2962.8, "cash": 2962.8, "status": "live", "pending": false, "bench_value": 970.0}
