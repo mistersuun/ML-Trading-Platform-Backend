@@ -1,0 +1,17 @@
+{
+ "ts": "2026-12-14T10:25",
+ "kind": "fill",
+ "source": "IBKR get_price_snapshot (bid_ask, 15 minutes delayed) of the ordered TSLA 372.5 call, requested about 20 minutes after the order.",
+ "quotes": [
+  {
+   "contract_id": 954061673,
+   "underlying": "TSLA",
+   "right": "C",
+   "strike": 372.5,
+   "expiry": "2026-12-14",
+   "bid": 0.41000000000000003,
+   "ask": 0.43,
+   "delta": null
+  }
+ ]
+}

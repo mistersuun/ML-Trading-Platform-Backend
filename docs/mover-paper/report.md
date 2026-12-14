@@ -1,20 +1,20 @@
 # Y7 Mover sprint: US$1,000 to US$200,000
 
-As of 2026-12-14T10:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
+As of 2026-12-14T10:25 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
 
 | | Value |
 |---|---:|
-| Equity | **US$4,104.90** |
+| Equity | **US$3,980.35** |
 | Status | live |
-| Progress to US$200,000 | 2.05% |
+| Progress to US$200,000 | 1.99% |
 | US$1,000 in SPY | US$984.06 |
 | Closed trades | 18 (9 wins) |
 
 ## Last check
 
-- order: buy TSLA 2026-12-14 372.5C (delayed ask 1.38); TSLA +4.5% (1.3x a typical day); movers TSLA +4.5% (1.3x), AMD +3.9% (1.1x)
+- buy TSLA 2026-12-14 372.5C x47 at 0.43 (US$2051.55); ordered 10:05: TSLA +4.5% (1.3x a typical day)
 
-Order waiting for its fill: TSLA 2026-12-14 372.5C, placed 2026-12-14T10:05.
+Open: TSLA 2026-12-14 372.5C x47, entry 0.43 at 2026-12-14T10:25, last bid 0.41.
 
 ## Trades
 
