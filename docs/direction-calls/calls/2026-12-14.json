@@ -1,0 +1,67 @@
+{
+ "asof": "2026-12-14",
+ "target": "2026-12-15",
+ "made_at": "2026-12-14T22:54:00Z",
+ "calls": [
+  {
+   "symbol": "SPY",
+   "direction": "up",
+   "confidence": 0.53,
+   "reason": "-1.11% to 697.43, closed at 1% of the day's range (5d -3.3%). 54% up after days of this size (n=350), 58% with a similar close (n=111). Oracle beat after the close (revenue 22.09B vs ~21.3B, FY27 guide >90B; stock +4-6% after hours), a possible AI-trade relief; PPI 8:30 tomorrow (consensus about -0.1% to -0.2% m/m) is the two-sided risk with January hike odds ~71-77%."
+  },
+  {
+   "symbol": "QQQ",
+   "direction": "up",
+   "confidence": 0.53,
+   "reason": "-1.37% to 631.80, closed at the day's low (5d -1.9%). 54% up after days of this size (n=379) and with a similar close (n=98). Oracle's beat and +4-6% after-hours move support AI names into tomorrow; PPI at 8:30 can override."
+  },
+  {
+   "symbol": "NVDA",
+   "direction": "up",
+   "confidence": 0.53,
+   "reason": "-3.07% to 123.62, a new 20-day low at the close (5d -5.5%). Base rates are a coin flip (49-50% up, n=441/109), but Oracle's OCI +146%, $42B new contracts and FY27 guide >$90B are a direct AI-capex read-through; after-hours reaction of NVDA not found. In-episode bounces have failed before, so confidence stays low."
+  },
+  {
+   "symbol": "AAPL",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "-1.77% to 332.67, 20-day low, z -1.45 (5d -4.8%). 51-52% up after similar days (n=138/110). No catalyst of its own; drifts with the index into PPI."
+  },
+  {
+   "symbol": "MSFT",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "-2.66% to 428.19, new 60-day low at 2% of the range (5d -6.6%). 54% up after days of this size and close (n=170/99). Oracle's cloud strength (+80% total cloud) is a mild positive read for Azure; trend is still clearly down."
+  },
+  {
+   "symbol": "AMZN",
+   "direction": "down",
+   "confidence": 0.51,
+   "reason": "+0.35% to 253.28 on a down day, mid-range close (5d -0.8%). 49-50% up after similar days (n=499/235). Relative strength today is not a signal; slight lean down with the index risk from PPI."
+  },
+  {
+   "symbol": "META",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "-4.10% to 659.14, giving back Friday's +5.9% with no catalyst found either way; close at 5% of range. 48-50% up after similar days (n=125/84). Oracle named META among its new contract customers, a weak positive; essentially a coin flip."
+  },
+  {
+   "symbol": "TSLA",
+   "direction": "down",
+   "confidence": 0.51,
+   "reason": "+3.84% to 362.57 on China FSD expansion headlines while the market fell, mid-range close. Base rates lean up (54-58%, n=314/95), but Stifel cut its target and one-day news pops into a weak tape have tended to fade (Y7's TSLA calls failed today as the move stalled). Low-confidence down."
+  },
+  {
+   "symbol": "GOOGL",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "-0.84% to 266.59, closed at the 20-day low (5d -7.4%). 54-57% up after similar days (n=468/111). Oracle named Google among new contracts; oversold relative to the group."
+  },
+  {
+   "symbol": "AMD",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "-2.80% to 408.50, at the 20-day low (5d -4.7%). Base rates 48-49% (n=473/138), but Oracle's AI-infrastructure beat is a direct read-through for accelerator demand. Low confidence: in-episode bounces have failed and PPI comes first."
+  }
+ ]
+}
