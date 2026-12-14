@@ -103,3 +103,4 @@
 {"ts": "2026-12-14T12:05", "kind": "regular", "events": ["nothing to do"], "equity": 2962.8, "cash": 2962.8, "status": "live", "pending": false, "bench_value": 974.36}
 {"ts": "2026-12-14T13:05", "kind": "regular", "events": ["nothing to do"], "equity": 2962.8, "cash": 2962.8, "status": "live", "pending": false, "bench_value": 970.0}
 {"ts": "2026-12-14T14:05", "kind": "regular", "events": ["nothing to do"], "equity": 2962.8, "cash": 2962.8, "status": "live", "pending": false, "bench_value": 973.61}
+{"ts": "2026-12-14T15:05", "kind": "regular", "events": ["nothing to do"], "equity": 2962.8, "cash": 2962.8, "status": "live", "pending": false, "bench_value": 972.07}
