@@ -97,3 +97,4 @@
 {"ts": "2026-12-11T12:24", "kind": "fill", "events": ["buy META 2026-12-11 692.5C x30 at 0.95 (US$2869.50); ordered 12:05: META +5.1% (2.2x a typical day)"], "equity": 5654.4, "cash": 2924.4, "status": "live", "pending": false}
 {"ts": "2026-12-11T15:05", "kind": "regular", "events": ["sell META 2026-12-11 692.5C x30 at 0.40 (stop): P&L -1689.00"], "equity": 4104.9, "cash": 4104.9, "status": "live", "pending": false, "bench_value": 978.56}
 {"ts": "2026-12-11T15:50", "kind": "final", "events": ["nothing to do"], "equity": 4104.9, "cash": 4104.9, "status": "live", "pending": false, "bench_value": 978.14}
+{"ts": "2026-12-14T10:05", "kind": "regular", "events": ["order: buy TSLA 2026-12-14 372.5C (delayed ask 1.38); TSLA +4.5% (1.3x a typical day); movers TSLA +4.5% (1.3x), AMD +3.9% (1.1x)"], "equity": 4104.9, "cash": 4104.9, "status": "live", "pending": true, "bench_value": 984.06}

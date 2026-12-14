@@ -1,7 +1,17 @@
 {
  "cash": 4104.9,
  "position": null,
- "pending": null,
+ "pending": {
+  "ts": "2026-12-14T10:05",
+  "contract_id": 954061673,
+  "label": "TSLA 2026-12-14 372.5C",
+  "underlying": "TSLA",
+  "right": "C",
+  "strike": 372.5,
+  "expiry": "2026-12-14",
+  "reason": "TSLA +4.5% (1.3x a typical day)",
+  "seen_ask": 1.3800000000000001
+ },
  "trades": [
   {
    "contract_id": 943826160,
@@ -347,13 +357,13 @@
   }
  ],
  "day": {
-  "date": "2026-12-11",
-  "entries": 2,
-  "stopped": true
+  "date": "2026-12-14",
+  "entries": 0,
+  "stopped": false
  },
  "status": "live",
- "last_ts": "2026-12-11T15:50",
+ "last_ts": "2026-12-14T10:05",
  "inception": "2026-11-23T10:13",
  "spy_start": 721.9,
- "bench_last": 978.14
+ "bench_last": 984.06
 }
