@@ -1,6 +1,6 @@
 {
   "inception": "2026-10-14",
-  "last_asof": "2026-12-14",
+  "last_asof": "2026-12-15",
   "bench_start": {
     "L": 728.95,
     "P": 769.6,
@@ -60,7 +60,7 @@
           "side": "short",
           "entry_price": 6.1,
           "entry_date": "2026-12-11",
-          "last_mid": 7.32
+          "last_mid": 9.41
         }
       ],
       "closed": [
@@ -128,7 +128,7 @@
           "side": "long",
           "entry_price": 0.76,
           "entry_date": "2026-12-14",
-          "last_mid": 0.725
+          "last_mid": 0.465
         }
       ],
       "closed": [

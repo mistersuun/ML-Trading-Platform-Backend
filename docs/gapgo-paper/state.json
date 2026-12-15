@@ -1,7 +1,7 @@
 {
   "inception": "2026-10-16",
-  "last_date": "2026-12-14",
-  "equity": 5141.89,
+  "last_date": "2026-12-15",
+  "equity": 5135.17,
   "trades": [
     {
       "date": "2026-10-26",
@@ -685,6 +685,28 @@
       ],
       "r": 0.126,
       "pnl": 6.36,
+      "fees": 2.0
+    },
+    {
+      "date": "2026-12-15",
+      "symbol": "ORCL",
+      "gap": 0.0449,
+      "trade": true,
+      "shares": 6,
+      "entry": 109.0289,
+      "entry_time": "09:35",
+      "stop": 101.58,
+      "target": 123.9268,
+      "exits": [
+        {
+          "shares": 6,
+          "price": 108.2416,
+          "why": "close",
+          "time": "15:55"
+        }
+      ],
+      "r": -0.131,
+      "pnl": -6.72,
       "fees": 2.0
     }
   ]
