@@ -108,3 +108,4 @@
 {"ts": "2026-12-15T10:05", "kind": "regular", "events": ["no order: no name has moved a typical day beyond both its open and its prior close"], "equity": 2962.8, "cash": 2962.8, "status": "live", "pending": false, "bench_value": 965.84}
 {"ts": "2026-12-15T11:05", "kind": "regular", "events": ["no order: no name has moved a typical day beyond both its open and its prior close"], "equity": 2962.8, "cash": 2962.8, "status": "live", "pending": false, "bench_value": 961.96}
 {"ts": "2026-12-15T12:05", "kind": "regular", "events": ["no order: no name has moved a typical day beyond both its open and its prior close"], "equity": 2962.8, "cash": 2962.8, "status": "live", "pending": false, "bench_value": 961.7}
+{"ts": "2026-12-15T13:05", "kind": "regular", "events": ["no order: no name has moved a typical day beyond both its open and its prior close"], "equity": 2962.8, "cash": 2962.8, "status": "live", "pending": false, "bench_value": 961.93}
