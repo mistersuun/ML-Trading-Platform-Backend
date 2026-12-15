@@ -1,18 +1,18 @@
 # Y7 Mover sprint: US$1,000 to US$200,000
 
-As of 2026-12-15T14:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
+As of 2026-12-15T15:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
 
 | | Value |
 |---|---:|
 | Equity | **US$2,962.80** |
 | Status | live |
 | Progress to US$200,000 | 1.48% |
-| US$1,000 in SPY | US$958.33 |
+| US$1,000 in SPY | US$961.06 |
 | Closed trades | 19 (9 wins) |
 
 ## Last check
 
-- no order: no name has moved a typical day beyond both its open and its prior close
+- nothing to do
 
 ## Trades
 
