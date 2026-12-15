@@ -1,0 +1,67 @@
+{
+ "asof": "2026-12-15",
+ "target": "2026-12-16",
+ "made_at": "2026-12-15T22:54:22Z",
+ "calls": [
+  {
+   "symbol": "SPY",
+   "direction": "up",
+   "confidence": 0.53,
+   "reason": "-1.27% to 688.57, closed at 1% of the day's range after fading from 701 (5d -4.9%, new 20-day low). 53% up after days of this size (n=317), 56% with a similar close (n=117). Hot core PPI (+0.4% m/m vs 0.2%) pushed January-hike odds to ~80%; retail sales at 8:30 tomorrow (consensus about flat, previews split) is the two-sided risk."
+  },
+  {
+   "symbol": "QQQ",
+   "direction": "up",
+   "confidence": 0.53,
+   "reason": "-0.83% to 626.53, closed at 1% of the range (5d -3.6%). 53% up after days of this size (n=449), 60% with a similar close (n=91). Oracle's pop faded and NVDA's China halt weighs; retail sales tomorrow can override."
+  },
+  {
+   "symbol": "NVDA",
+   "direction": "down",
+   "confidence": 0.51,
+   "reason": "-3.56% to 119.22, third straight drop and a new 20-day low at the close (5d -8.2%). Base rates are a coin flip (49-51% up, n=431/124). Reports that Nvidia halted shipments of its China-compliant chips plus a BofA target cut are fresh negatives that may not be fully priced; in-episode bounces have failed repeatedly."
+  },
+  {
+   "symbol": "AAPL",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "-1.50% to 327.68, a new 20-day low, z -1.20 (5d -7.4%). 50-52% up after similar days (n=201/117). No catalyst of its own; drifts with the index into retail sales."
+  },
+  {
+   "symbol": "MSFT",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "-1.38% to 422.28, a new 60-day low (5d -11.4%). 52-53% up after similar days (n=362/141). Deeply oversold but no catalyst found; low confidence."
+  },
+  {
+   "symbol": "AMZN",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "-0.95% to 250.87, closed at 1% of the range (5d -3.3%). 50-51% up after similar days (n=487/109). Retail sales tomorrow is a direct read-through for AMZN either way."
+  },
+  {
+   "symbol": "META",
+   "direction": "up",
+   "confidence": 0.53,
+   "reason": "-0.22% to 657.72 but closed at the day's low (5d -0.4%). 55% up after days of this size (n=500), 61% with a similar close (n=109). No company news found."
+  },
+  {
+   "symbol": "TSLA",
+   "direction": "down",
+   "confidence": 0.52,
+   "reason": "+1.00% to 366.18 but closed at 4% of the range, giving back an intraday gain (5d +0.4%). After up days that close this weak only 40% were followed by an up day (n=62), 47% for the size alone (n=500)."
+  },
+  {
+   "symbol": "GOOGL",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "-1.51% to 262.57, a new 20-day low (5d -7.7%). 53% up after similar days (n=422/148). No catalyst of its own."
+  },
+  {
+   "symbol": "AMD",
+   "direction": "down",
+   "confidence": 0.51,
+   "reason": "+1.78% to 415.79, mid-range close (54%), after an unexplained +3-4% intraday rally (5d -0.8%). 51% up after days of this size (n=498) but 47% with a similar close (n=217); no news found behind the move, and NVDA's China halt is a sector headwind."
+  }
+ ]
+}
