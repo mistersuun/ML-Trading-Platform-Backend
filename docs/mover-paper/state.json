@@ -1,8 +1,6 @@
 {
- "cash": 4328.400000000001,
- "position": null,
- "pending": {
-  "ts": "2026-12-17T14:05",
+ "cash": 2219.3000000000006,
+ "position": {
   "contract_id": 683280152,
   "label": "NVDA 2026-12-18 140C",
   "underlying": "NVDA",
@@ -10,8 +8,14 @@
   "strike": 140.0,
   "expiry": "2026-12-18",
   "reason": "NVDA +11.8% (4.0x a typical day)",
-  "seen_ask": 1.5
+  "qty": 14,
+  "entry": 1.5,
+  "ordered_ts": "2026-12-17T14:05",
+  "entry_ts": "2026-12-17T14:25",
+  "cost": 2109.1,
+  "mark": 1.49
  },
+ "pending": null,
  "trades": [
   {
    "contract_id": 943826160,
@@ -396,11 +400,11 @@
  ],
  "day": {
   "date": "2026-12-17",
-  "entries": 1,
+  "entries": 2,
   "stopped": false
  },
  "status": "live",
- "last_ts": "2026-12-17T14:05",
+ "last_ts": "2026-12-17T14:25",
  "inception": "2026-11-23T10:13",
  "spy_start": 721.9,
  "bench_last": 992.51
