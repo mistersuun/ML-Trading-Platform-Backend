@@ -115,3 +115,4 @@
 {"ts": "2026-12-17T10:06", "kind": "regular", "events": ["order: buy NVDA 2026-12-18 136C (delayed ask 2.01); NVDA +8.6% (2.9x a typical day); movers NVDA +8.6% (2.9x), QQQ +3.0% (2.4x), SPY +2.2% (2.2x)"], "equity": 2962.8, "cash": 2962.8, "status": "live", "pending": true, "bench_value": 985.64}
 {"ts": "2026-12-17T10:26", "kind": "fill", "events": ["buy NVDA 2026-12-18 136C x8 at 1.68 (US$1349.20); ordered 10:06: NVDA +8.6% (2.9x a typical day)"], "equity": 2933.6, "cash": 1613.6, "status": "live", "pending": false}
 {"ts": "2026-12-17T11:05", "kind": "regular", "events": ["hold NVDA 2026-12-18 136C x8: bid 1.81 vs entry 1.68"], "equity": 3061.6, "cash": 1613.6, "status": "live", "pending": false, "bench_value": 987.27}
+{"ts": "2026-12-17T12:05", "kind": "regular", "events": ["hold NVDA 2026-12-18 136C x8: bid 2.65 vs entry 1.68"], "equity": 3733.6, "cash": 1613.6, "status": "live", "pending": false, "bench_value": 992.34}
