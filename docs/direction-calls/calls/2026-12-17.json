@@ -1,0 +1,67 @@
+{
+ "asof": "2026-12-17",
+ "target": "2026-12-18",
+ "made_at": "2026-12-17T22:50:08Z",
+ "calls": [
+  {
+   "symbol": "SPY",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "+3.30% to 719.14, closed at 99% of the day's range (two days +4.4%). Base rates are a coin flip: 52% up after days of this size (n=96), 51% with a similar close (n=68); 2.5%+ SPY days had a +0.8% median 3-day follow-through (n=19, mostly 2022). Risks for Friday's open: Micron fell ~5% after hours on a priced-in beat, and it is quad-witching expiry."
+  },
+  {
+   "symbol": "QQQ",
+   "direction": "down",
+   "confidence": 0.51,
+   "reason": "+4.45% to 667.39 at 98% of the range (5d +5.5%). 56% up after days of this size (n=131), 53% with a similar close (n=108), but Micron's -5% after-hours reaction to a beat-and-raise points to a softer chip open, and the China-export headline was walked back by a US official."
+  },
+  {
+   "symbol": "NVDA",
+   "direction": "down",
+   "confidence": 0.53,
+   "reason": "+11.75% to 137.77 (best day since 11-23), still 22% below its 50-day average. Raw base rates lean up (53-55%), but after 9%+ days NVDA's 5-day median was -3.1% with 3 of 11 higher. Drivers were a Xinhua account of chip exports (denied by a US official to CNBC) and an unsigned Anthropic financing report; Micron -5% after hours."
+  },
+  {
+   "symbol": "AAPL",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "+0.66% to 328.73, lagged the rally and sits 1.7% above its 60-day low. 51% up after days of this size (n=465) and with a similar close (n=289). Low realized vol (~20); a reported Micron-Apple supply deal is a mild positive."
+  },
+  {
+   "symbol": "MSFT",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "+4.00% to 439.20 off a 60-day low (20d -13.6%). 53% up after days of this size (n=78), 56% with a similar close (n=52). Software is less exposed to Micron's after-hours drop than chips."
+  },
+  {
+   "symbol": "AMZN",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "+3.65% to 259.43 at 86% of the range, above its 20- and 50-day averages. 50% up after days of this size (n=152), 54% with a similar close (n=123)."
+  },
+  {
+   "symbol": "META",
+   "direction": "down",
+   "confidence": 0.52,
+   "reason": "+3.82% to 703.80 but closed at 65% of the range, 1.2% under the 712 20-day high and 10% above its 20-day average (5d +8.4%). 49% up after days of this size (n=205), 45% with a similar close (n=91)."
+  },
+  {
+   "symbol": "TSLA",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "+3.43% to 376.03, mid-range close (5d +8.1%). 52% up after days of this size (n=332), 55% with a similar close (n=121). No company catalyst before Friday's open."
+  },
+  {
+   "symbol": "GOOGL",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "+5.23% to 279.92 at 91% of the range, still 6% below its 50-day average. 52% up after days of this size (n=89), 49% with a similar close (n=71); a coin flip leaning with the index."
+  },
+  {
+   "symbol": "AMD",
+   "direction": "down",
+   "confidence": 0.52,
+   "reason": "+11.60% to 507.18 (5d +24.5%, 15% above its 20-day average, after +9.3% on 12-16). 50% up after days of this size (n=102), 53% with a similar close (n=74). Stretched, and Micron's -5% after-hours drop on a beat hits memory/AI chips first at Friday's open."
+  }
+ ]
+}
