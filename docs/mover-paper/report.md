@@ -1,20 +1,18 @@
 # Y7 Mover sprint: US$1,000 to US$200,000
 
-As of 2026-12-17T15:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
+As of 2026-12-17T15:50 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
 
 | | Value |
 |---|---:|
-| Equity | **US$4,305.30** |
+| Equity | **US$4,282.20** |
 | Status | live |
-| Progress to US$200,000 | 2.15% |
-| US$1,000 in SPY | US$995.30 |
-| Closed trades | 20 (10 wins) |
+| Progress to US$200,000 | 2.14% |
+| US$1,000 in SPY | US$992.87 |
+| Closed trades | 21 (10 wins) |
 
 ## Last check
 
-- hold NVDA 2026-12-18 140C x14: bid 1.49 vs entry 1.50
-
-Open: NVDA 2026-12-18 140C x14, entry 1.50 at 2026-12-17T14:25, last bid 1.49.
+- sell NVDA 2026-12-18 140C x14 at 1.48 (final check): P&L -46.20
 
 ## Trades
 
@@ -40,3 +38,4 @@ Open: NVDA 2026-12-18 140C x14, entry 1.50 at 2026-12-17T14:25, last bid 1.49.
 | META 2026-12-11 692.5C | 30 | META +5.1% (2.2x a typical day) | 12-11T12:24 | 0.95 | 12-11T15:05 | 0.40 | stop | -1,689.00 |
 | TSLA 2026-12-14 372.5C | 47 | TSLA +4.5% (1.3x a typical day) | 12-14T10:25 | 0.43 | 12-14T11:05 | 0.20 | stop | -1,142.10 |
 | NVDA 2026-12-18 136C | 8 | NVDA +8.6% (2.9x a typical day) | 12-17T10:26 | 1.68 | 12-17T14:05 | 3.40 | take profit | +1,365.60 |
+| NVDA 2026-12-18 140C | 14 | NVDA +11.8% (4.0x a typical day) | 12-17T14:25 | 1.50 | 12-17T15:50 | 1.48 | final check | -46.20 |

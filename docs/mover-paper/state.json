@@ -1,20 +1,6 @@
 {
- "cash": 2219.3000000000006,
- "position": {
-  "contract_id": 683280152,
-  "label": "NVDA 2026-12-18 140C",
-  "underlying": "NVDA",
-  "right": "C",
-  "strike": 140.0,
-  "expiry": "2026-12-18",
-  "reason": "NVDA +11.8% (4.0x a typical day)",
-  "qty": 14,
-  "entry": 1.5,
-  "ordered_ts": "2026-12-17T14:05",
-  "entry_ts": "2026-12-17T14:25",
-  "cost": 2109.1,
-  "mark": 1.49
- },
+ "cash": 4282.200000000001,
+ "position": null,
  "pending": null,
  "trades": [
   {
@@ -396,6 +382,25 @@
    "exit_ts": "2026-12-17T14:05",
    "why": "take profit",
    "pnl": 1365.6
+  },
+  {
+   "contract_id": 683280152,
+   "label": "NVDA 2026-12-18 140C",
+   "underlying": "NVDA",
+   "right": "C",
+   "strike": 140.0,
+   "expiry": "2026-12-18",
+   "reason": "NVDA +11.8% (4.0x a typical day)",
+   "qty": 14,
+   "entry": 1.5,
+   "ordered_ts": "2026-12-17T14:05",
+   "entry_ts": "2026-12-17T14:25",
+   "cost": 2109.1,
+   "mark": 1.49,
+   "exit": 1.48,
+   "exit_ts": "2026-12-17T15:50",
+   "why": "final check",
+   "pnl": -46.2
   }
  ],
  "day": {
@@ -404,8 +409,8 @@
   "stopped": false
  },
  "status": "live",
- "last_ts": "2026-12-17T15:05",
+ "last_ts": "2026-12-17T15:50",
  "inception": "2026-11-23T10:13",
  "spy_start": 721.9,
- "bench_last": 995.3
+ "bench_last": 992.87
 }
