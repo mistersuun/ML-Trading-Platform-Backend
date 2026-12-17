@@ -1,0 +1,17 @@
+{
+ "ts": "2026-12-17T10:26",
+ "kind": "fill",
+ "source": "IBKR get_price_snapshot (bid_ask, 15 minutes delayed) of the ordered NVDA 136 call, requested about 20 minutes after the order.",
+ "quotes": [
+  {
+   "contract_id": 682469348,
+   "underlying": "NVDA",
+   "right": "C",
+   "strike": 136.0,
+   "expiry": "2026-12-18",
+   "bid": 1.6500000000000001,
+   "ask": 1.68,
+   "delta": null
+  }
+ ]
+}
