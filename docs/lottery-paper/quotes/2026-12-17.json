@@ -1,0 +1,1 @@
+{"asof": "2026-12-17", "source": "IBKR get_price_snapshot after the close (bid/ask; option quotes 15 minutes delayed)", "quotes": [{"contract_id": 927883029, "underlying": "SPY", "right": "C", "strike": 722.0, "expiry": "2026-12-18", "bid": 1.05, "ask": 1.08, "delta": null}]}

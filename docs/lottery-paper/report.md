@@ -1,19 +1,19 @@
 # Short-dated SPY option accounts (Y1-Y3)
 
-As of 2026-12-15. Paper only; rules frozen in `PREREG.md`. US$1,000 each from 2026-11-13. SPY bought with US$1,000 at the same close: **US$912.77**.
+As of 2026-12-17. Paper only; rules frozen in `PREREG.md`. US$1,000 each from 2026-11-13. SPY bought with US$1,000 at the same close: **US$953.30**.
 
 | Account | Equity | Trades | Wins | Best trade | Open | Status |
 |---|---:|---:|---:|---:|---:|---|
-| Y1 calls every day | US$399.80 | 6 | 1 | +173.70 | 0 | live |
-| Y2 follow the trend | US$3,504.95 | 18 | 7 | +1,947.70 | 1 | live |
+| Y1 calls every day | US$399.15 | 6 | 1 | +173.70 | 1 | live |
+| Y2 follow the trend | US$2,963.70 | 19 | 7 | +1,947.70 | 1 | live |
 | Y3 YOLO roll | US$45.10 | 4 | 2 | +3,098.80 | 0 | BUSTED |
 
 Open contracts are carried at their entry cost until they settle at the next close.
 
 ## Tonight
 
-- **Y1**: no trade: SPY 2026-12-16 691C at 3.23 does not fit US$79.96
-- **Y2**: settle SPY 2026-12-15 695P x2 at 6.43 (SPY 688.57): P&L +823.40; buy SPY 2026-12-16 686P x2 at 2.69 (cost US$539.30)
+- **Y1**: buy SPY 2026-12-18 722C x1 at 1.08 (cost US$108.65)
+- **Y2**: settle SPY 2026-12-16 686P x2 at 0.00 (SPY 696.15): P&L -539.30; buy SPY 2026-12-18 722C x5 at 1.08 (cost US$543.25)
 - **Y3**: nothing
 
 ## Closed trades
@@ -44,6 +44,7 @@ Open contracts are carried at their entry cost until they settle at the next clo
 | Y2 | SPY 2026-12-11 701P | 1 | 3.59 | 0.00 | 705.29 | -359.65 |
 | Y2 | SPY 2026-12-14 703P | 1 | 2.60 | 5.57 | 697.43 | +295.70 |
 | Y2 | SPY 2026-12-15 695P | 2 | 2.30 | 6.43 | 688.57 | +823.40 |
+| Y2 | SPY 2026-12-16 686P | 2 | 2.69 | 0.00 | 696.15 | -539.30 |
 | Y3 | SPY 2026-11-16 750P | 4 | 2.29 | 10.05 | 739.95 | +3,098.80 |
 | Y3 | SPY 2026-11-17 736P | 18 | 2.24 | 3.56 | 732.44 | +2,352.60 |
 | Y3 | SPY 2026-11-18 728P | 21 | 2.96 | 0.00 | 730.20 | -6,229.65 |

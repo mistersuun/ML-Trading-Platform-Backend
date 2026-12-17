@@ -1,7 +1,7 @@
 {
   "inception": "2026-10-16",
-  "last_date": "2026-12-15",
-  "equity": 5135.17,
+  "last_date": "2026-12-17",
+  "equity": 5198.69,
   "trades": [
     {
       "date": "2026-10-26",
@@ -707,6 +707,94 @@
       ],
       "r": -0.131,
       "pnl": -6.72,
+      "fees": 2.0
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "CBRS",
+      "gap": 0.0849,
+      "trade": true,
+      "shares": 11,
+      "entry": 122.2321,
+      "entry_time": "09:35",
+      "stop": 117.91,
+      "target": 130.8763,
+      "exits": [
+        {
+          "shares": 11,
+          "price": 127.3425,
+          "why": "close",
+          "time": "15:55"
+        }
+      ],
+      "r": 1.056,
+      "pnl": 54.21,
+      "fees": 2.0
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "ARM",
+      "gap": 0.0787,
+      "trade": true,
+      "shares": 12,
+      "entry": 170.9107,
+      "entry_time": "09:35",
+      "stop": 166.89,
+      "target": 178.9522,
+      "exits": [
+        {
+          "shares": 12,
+          "price": 166.7231,
+          "why": "stop",
+          "time": "09:45"
+        }
+      ],
+      "r": -1.018,
+      "pnl": -52.25,
+      "fees": 2.0
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "STX",
+      "gap": 0.0668,
+      "trade": true,
+      "shares": 3,
+      "entry": 619.4989,
+      "entry_time": "09:35",
+      "stop": 604.37,
+      "target": 649.7566,
+      "exits": [
+        {
+          "shares": 3,
+          "price": 630.7586,
+          "why": "close",
+          "time": "15:55"
+        }
+      ],
+      "r": 0.619,
+      "pnl": 31.78,
+      "fees": 2.0
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "ARM",
+      "gap": 0.0651,
+      "trade": true,
+      "shares": 7,
+      "entry": 187.8977,
+      "entry_time": "09:35",
+      "stop": 181.22,
+      "target": 201.2531,
+      "exits": [
+        {
+          "shares": 7,
+          "price": 192.4374,
+          "why": "close",
+          "time": "15:55"
+        }
+      ],
+      "r": 0.58,
+      "pnl": 29.78,
       "fees": 2.0
     }
   ]

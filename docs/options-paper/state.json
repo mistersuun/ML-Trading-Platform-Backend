@@ -1,6 +1,6 @@
 {
   "inception": "2026-10-14",
-  "last_asof": "2026-12-15",
+  "last_asof": "2026-12-17",
   "bench_start": {
     "L": 728.95,
     "P": 769.6,
@@ -48,19 +48,19 @@
     },
     "P": {
       "start": 100000.0,
-      "cash": 100470.45000000004,
+      "cash": 100701.15000000005,
       "positions": [
         {
-          "contract_id": 730443935,
+          "contract_id": 952375850,
           "underlying": "SPY",
           "right": "P",
-          "strike": 665.0,
-          "expiry": "2027-01-15",
+          "strike": 680.0,
+          "expiry": "2027-01-22",
           "qty": 1,
           "side": "short",
-          "entry_price": 6.1,
-          "entry_date": "2026-12-11",
-          "last_mid": 9.41
+          "entry_price": 5.23,
+          "entry_date": "2026-12-17",
+          "last_mid": 5.28
         }
       ],
       "closed": [
@@ -111,12 +111,28 @@
           "exit_date": "2026-12-11",
           "reason": "time exit (7d left)",
           "pnl": -850.3
+        },
+        {
+          "contract_id": 730443935,
+          "underlying": "SPY",
+          "right": "P",
+          "strike": 665.0,
+          "expiry": "2027-01-15",
+          "qty": 1,
+          "side": "short",
+          "entry_price": 6.1,
+          "entry_date": "2026-12-11",
+          "last_mid": 2.865,
+          "exit_price": 2.91,
+          "exit_date": "2026-12-17",
+          "reason": "take profit (50% of credit)",
+          "pnl": 317.7
         }
       ]
     },
     "M": {
       "start": 1000.0,
-      "cash": 85.84999999999997,
+      "cash": 32.54999999999997,
       "positions": [
         {
           "contract_id": 866613581,
@@ -128,7 +144,19 @@
           "side": "long",
           "entry_price": 0.76,
           "entry_date": "2026-12-14",
-          "last_mid": 0.465
+          "last_mid": 0.495
+        },
+        {
+          "contract_id": 856787004,
+          "underlying": "KO",
+          "right": "C",
+          "strike": 110.0,
+          "expiry": "2027-03-19",
+          "qty": 2,
+          "side": "long",
+          "entry_price": 0.26,
+          "entry_date": "2026-12-17",
+          "last_mid": 0.24
         }
       ],
       "closed": [
