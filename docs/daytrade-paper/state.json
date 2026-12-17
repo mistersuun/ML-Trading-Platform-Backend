@@ -1,9 +1,9 @@
 {
   "inception": "2026-10-15",
-  "last_asof": "2026-12-15",
+  "last_asof": "2026-12-17",
   "books": {
     "QQQ": {
-      "equity": 24799.36,
+      "equity": 25779.9,
       "bench_start": 718.55,
       "trades": [
         {
@@ -635,11 +635,41 @@
           "r": 5.319,
           "pnl": 1252.38,
           "fees": 2.0
+        },
+        {
+          "date": "2026-12-16",
+          "trade": true,
+          "side": "long",
+          "shares": 138,
+          "entry": 635.8436,
+          "stop": 634.05,
+          "target": 653.7794,
+          "exit": 633.9866,
+          "exit_time": "09:40",
+          "reason": "stop",
+          "r": -1.041,
+          "pnl": -258.26,
+          "fees": 2.0
+        },
+        {
+          "date": "2026-12-17",
+          "trade": true,
+          "side": "long",
+          "shares": 86,
+          "entry": 653.0153,
+          "stop": 650.19,
+          "target": 681.2682,
+          "exit": 667.4432,
+          "exit_time": "15:55",
+          "reason": "end of day",
+          "r": 5.048,
+          "pnl": 1238.8,
+          "fees": 2.0
         }
       ]
     },
     "SPY": {
-      "equity": 28548.77,
+      "equity": 30242.53,
       "bench_start": 766.24,
       "trades": [
         {
@@ -1270,6 +1300,36 @@
           "reason": "target (10R)",
           "r": 6.655,
           "pnl": 1781.25,
+          "fees": 2.0
+        },
+        {
+          "date": "2026-12-16",
+          "trade": true,
+          "side": "short",
+          "shares": 165,
+          "entry": 691.7808,
+          "stop": 692.28,
+          "target": 686.789,
+          "exit": 692.3492,
+          "exit_time": "09:40",
+          "reason": "stop",
+          "r": -0.336,
+          "pnl": -95.79,
+          "fees": 2.0
+        },
+        {
+          "date": "2026-12-17",
+          "trade": true,
+          "side": "long",
+          "shares": 147,
+          "entry": 706.7907,
+          "stop": 704.86,
+          "target": 726.0974,
+          "exit": 718.9781,
+          "exit_time": "15:55",
+          "reason": "end of day",
+          "r": 6.29,
+          "pnl": 1789.55,
           "fees": 2.0
         }
       ]
