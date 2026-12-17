@@ -385,8 +385,8 @@
   "stopped": false
  },
  "status": "live",
- "last_ts": "2026-12-17T12:05",
+ "last_ts": "2026-12-17T13:05",
  "inception": "2026-11-23T10:13",
  "spy_start": 721.9,
- "bench_last": 992.34
+ "bench_last": 993.54
 }
