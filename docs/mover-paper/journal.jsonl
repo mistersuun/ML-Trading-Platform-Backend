@@ -121,3 +121,4 @@
 {"ts": "2026-12-17T14:25", "kind": "fill", "events": ["buy NVDA 2026-12-18 140C x14 at 1.50 (US$2109.10); ordered 14:05: NVDA +11.8% (4.0x a typical day)"], "equity": 4305.3, "cash": 2219.3, "status": "live", "pending": false}
 {"ts": "2026-12-17T15:05", "kind": "regular", "events": ["hold NVDA 2026-12-18 140C x14: bid 1.49 vs entry 1.50"], "equity": 4305.3, "cash": 2219.3, "status": "live", "pending": false, "bench_value": 995.3}
 {"ts": "2026-12-17T15:50", "kind": "final", "events": ["sell NVDA 2026-12-18 140C x14 at 1.48 (final check): P&L -46.20"], "equity": 4282.2, "cash": 4282.2, "status": "live", "pending": false, "bench_value": 992.87}
+{"ts": "2026-12-18T10:05", "kind": "regular", "events": ["no order: no name has moved a typical day beyond both its open and its prior close"], "equity": 4282.2, "cash": 4282.2, "status": "live", "pending": false, "bench_value": 994.17}
