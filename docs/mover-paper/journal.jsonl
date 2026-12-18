@@ -128,3 +128,4 @@
 {"ts": "2026-12-18T13:05", "kind": "regular", "events": ["sell MSFT 2026-12-18 455C x51 at 0.16 (stop): P&L -1341.30"], "equity": 2940.9, "cash": 2940.9, "status": "live", "pending": false, "bench_value": 1005.43}
 {"ts": "2026-12-18T14:05", "kind": "regular", "events": ["nothing to do"], "equity": 2940.9, "cash": 2940.9, "status": "live", "pending": false, "bench_value": 1006.5}
 {"ts": "2026-12-18T15:05", "kind": "regular", "events": ["nothing to do"], "equity": 2940.9, "cash": 2940.9, "status": "live", "pending": false, "bench_value": 1007.04}
+{"ts": "2026-12-18T15:50", "kind": "final", "events": ["nothing to do"], "equity": 2940.9, "cash": 2940.9, "status": "live", "pending": false, "bench_value": 1006.4}
