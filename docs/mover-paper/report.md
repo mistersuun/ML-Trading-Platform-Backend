@@ -1,18 +1,18 @@
 # Y7 Mover sprint: US$1,000 to US$200,000
 
-As of 2026-12-18T13:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
+As of 2026-12-18T14:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
 
 | | Value |
 |---|---:|
 | Equity | **US$2,940.90** |
 | Status | live |
 | Progress to US$200,000 | 1.47% |
-| US$1,000 in SPY | US$1,005.43 |
+| US$1,000 in SPY | US$1,006.50 |
 | Closed trades | 22 (10 wins) |
 
 ## Last check
 
-- sell MSFT 2026-12-18 455C x51 at 0.16 (stop): P&L -1341.30
+- nothing to do
 
 ## Trades
 
