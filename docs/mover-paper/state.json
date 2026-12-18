@@ -1,20 +1,6 @@
 {
- "cash": 2158.0500000000006,
- "position": {
-  "contract_id": 676441690,
-  "label": "MSFT 2026-12-18 455C",
-  "underlying": "MSFT",
-  "right": "C",
-  "strike": 455.0,
-  "expiry": "2026-12-18",
-  "reason": "MSFT +2.4% (1.4x a typical day)",
-  "qty": 51,
-  "entry": 0.41000000000000003,
-  "ordered_ts": "2026-12-18T11:05",
-  "entry_ts": "2026-12-18T11:24",
-  "cost": 2124.15,
-  "mark": 0.31
- },
+ "cash": 2940.9000000000005,
+ "position": null,
  "pending": null,
  "trades": [
   {
@@ -415,16 +401,35 @@
    "exit_ts": "2026-12-17T15:50",
    "why": "final check",
    "pnl": -46.2
+  },
+  {
+   "contract_id": 676441690,
+   "label": "MSFT 2026-12-18 455C",
+   "underlying": "MSFT",
+   "right": "C",
+   "strike": 455.0,
+   "expiry": "2026-12-18",
+   "reason": "MSFT +2.4% (1.4x a typical day)",
+   "qty": 51,
+   "entry": 0.41000000000000003,
+   "ordered_ts": "2026-12-18T11:05",
+   "entry_ts": "2026-12-18T11:24",
+   "cost": 2124.15,
+   "mark": 0.31,
+   "exit": 0.16,
+   "exit_ts": "2026-12-18T13:05",
+   "why": "stop",
+   "pnl": -1341.3
   }
  ],
  "day": {
   "date": "2026-12-18",
   "entries": 1,
-  "stopped": false
+  "stopped": true
  },
  "status": "live",
- "last_ts": "2026-12-18T12:05",
+ "last_ts": "2026-12-18T13:05",
  "inception": "2026-11-23T10:13",
  "spy_start": 721.9,
- "bench_last": 1008.13
+ "bench_last": 1005.43
 }
