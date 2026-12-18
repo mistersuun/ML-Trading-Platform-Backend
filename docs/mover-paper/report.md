@@ -1,20 +1,20 @@
 # Y7 Mover sprint: US$1,000 to US$200,000
 
-As of 2026-12-18T11:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
+As of 2026-12-18T11:24 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
 
 | | Value |
 |---|---:|
-| Equity | **US$4,282.20** |
+| Equity | **US$4,096.05** |
 | Status | live |
-| Progress to US$200,000 | 2.14% |
+| Progress to US$200,000 | 2.05% |
 | US$1,000 in SPY | US$1,003.93 |
 | Closed trades | 21 (10 wins) |
 
 ## Last check
 
-- order: buy MSFT 2026-12-18 455C (delayed ask 0.30); MSFT +2.4% (1.4x a typical day); movers MSFT +2.4% (1.4x), AAPL +2.0% (1.2x), SPY +1.1% (1.1x)
+- buy MSFT 2026-12-18 455C x51 at 0.41 (US$2124.15); ordered 11:05: MSFT +2.4% (1.4x a typical day)
 
-Order waiting for its fill: MSFT 2026-12-18 455C, placed 2026-12-18T11:05.
+Open: MSFT 2026-12-18 455C x51, entry 0.41 at 2026-12-18T11:24, last bid 0.38.
 
 ## Trades
 
