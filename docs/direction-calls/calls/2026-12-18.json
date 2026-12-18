@@ -1,0 +1,67 @@
+{
+ "asof": "2026-12-18",
+ "target": "2026-12-21",
+ "made_at": "2026-12-18T23:03:23Z",
+ "calls": [
+  {
+   "symbol": "SPY",
+   "direction": "up",
+   "confidence": 0.53,
+   "reason": "+1.15% to 727.39 after +3.3% on 12-17 (two days +4.5%), closed at 92% of range; out of correction. Base rates mildly positive: 55% up after days of this size (n=410) and with a similar close (n=258). Pre-Christmas week seasonality favours up; risk is PCE on 12-23 with the 10-year near 4.99% and ~80% odds of a January hike."
+  },
+  {
+   "symbol": "QQQ",
+   "direction": "up",
+   "confidence": 0.53,
+   "reason": "+1.57% to 677.90, closed at the high (99% of range), 5-day +5.8%, at the top of its 20-day range. Base rates 54-56% up (n=438/192). Momentum into a holiday week; the risk is a rate-driven tech fade before PCE."
+  },
+  {
+   "symbol": "NVDA",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "+2.5% to 141.22 after +11% on 12-17, recovered from a Micron-led premarket drop of ~2%, closed at 93% of range. Base rates 53-56% up. Still 15% below its 20-day high, so room to retrace further; export-control headlines are the risk."
+  },
+  {
+   "symbol": "AAPL",
+   "direction": "up",
+   "confidence": 0.53,
+   "reason": "+2.75% to 337.76 (z +2.1), closed at 92% of range, catching up after lagging on 12-17; tied to the $8.5B US memory-chip commitment story. Base rates after big up days 53-57% (n=49/42)."
+  },
+  {
+   "symbol": "MSFT",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "+2.95% to 452.15, close at 87% of range; still about 9% below its 20-day high, so a rebound leg has room. Base rates are a coin flip (52%, n=195/160)."
+  },
+  {
+   "symbol": "AMZN",
+   "direction": "up",
+   "confidence": 0.5,
+   "reason": "+1.9% to 264.38, a new 20-day high, but closed at only 70% of the range. Base rates 50-51% (n=338/200): no edge; consumer discretionary led on 12-18."
+  },
+  {
+   "symbol": "META",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "+1.2% to 712.46, at its 20-day high, close at 60% of range. Base rates 53-55% up (n=453/210)."
+  },
+  {
+   "symbol": "TSLA",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "+4.6% to 393.33, closed at 97% of range, 5-day +12.6%. Base rates 55% up (n=275/163); stretched but momentum is strong."
+  },
+  {
+   "symbol": "GOOGL",
+   "direction": "up",
+   "confidence": 0.53,
+   "reason": "+0.9% to 282.49, close at 89% of range, 5-day +5.1%. Base rates 54-55% up (n=524/226)."
+  },
+  {
+   "symbol": "AMD",
+   "direction": "down",
+   "confidence": 0.52,
+   "reason": "+1.1% to 512.84 but +22% over 5 days and at its 20-day high; on 12-18 it lagged other megacaps as Micron fell 6% on export-control and China warnings and the SOX finished flat. Base rates 49-50% up (n=521/181) - the only name without a positive tilt; fading the most stretched chip name."
+  }
+ ]
+}
