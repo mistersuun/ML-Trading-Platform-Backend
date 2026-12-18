@@ -42,3 +42,4 @@
 {"asof": "2026-12-15", "accounts": {"lev_trend": {"equity": 687.41, "holdings": {"SGOV": 6.8352}, "trades": 7, "costs": 5.08}, "top1_mom": {"equity": 759.16, "holdings": {"AMD": 1.8258}, "trades": 1, "costs": 0.85}}, "spy_return": -0.109546}
 {"asof": "2026-12-16", "accounts": {"lev_trend": {"equity": 687.48, "holdings": {"SGOV": 6.8352}, "trades": 7, "costs": 5.08}, "top1_mom": {"equity": 829.75, "holdings": {"AMD": 1.8258}, "trades": 1, "costs": 0.85}}, "spy_return": -0.099744}
 {"asof": "2026-12-17", "accounts": {"lev_trend": {"equity": 687.48, "holdings": {"SGOV": 6.8352}, "trades": 7, "costs": 5.08}, "top1_mom": {"equity": 926.03, "holdings": {"AMD": 1.8258}, "trades": 1, "costs": 0.85}}, "spy_return": -0.070013}
+{"asof": "2026-12-18", "accounts": {"lev_trend": {"equity": 685.5, "holdings": {"SGOV": 6.8352}, "trades": 7, "costs": 5.08}, "top1_mom": {"equity": 936.36, "holdings": {"AMD": 1.8258}, "trades": 1, "costs": 0.85}}, "spy_return": -0.059345}

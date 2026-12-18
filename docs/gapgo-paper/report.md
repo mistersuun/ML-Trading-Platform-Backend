@@ -1,4 +1,4 @@
-# Gap-and-go day-trading paper account (as of 2026-12-17)
+# Gap-and-go day-trading paper account (as of 2026-12-18)
 
 Paper only, US$5,000 start, rules in `PREREG.md` (frozen 2026-10-16). Forward record from 2026-10-16. Equity **US$5,198.69** (+3.97%).
 
@@ -34,6 +34,7 @@ Paper only, US$5,000 start, rules in `PREREG.md` (frozen 2026-10-16). Forward re
 
 ## Session log (latest first)
 
+- **2026-12-18** P&L +0.00. no gap candidates
 - **2026-12-17** P&L +61.56. MRNA +18.7% (first 5-minute bar not green), STX +6.7% (trade), ARM +6.5% (trade), CRWV +6.0% (5-minute bars missing), RIOT +5.9% (5-minute bars missing), ASTS +5.9% (5-minute bars missing), NVDA +5.8% (5-minute bars missing), LRCX +5.7% (5-minute bars missing), MSTR +5.7% (5-minute bars missing), WDC +5.4% (5-minute bars missing), KLAC +5.4% (5-minute bars missing), AMAT +5.2% (5-minute bars missing), OKLO +4.6% (5-minute bars missing), DELL +4.6% (5-minute bars missing), HOOD +4.4% (5-minute bars missing), AMD +4.1% (5-minute bars missing)
 - **2026-12-16** P&L +1.96. CBRS +8.5% (trade), ARM +7.9% (trade), STX +7.2% (daily trade limit reached), AMD +7.1% (5-minute bars missing), KLAC +6.4% (5-minute bars missing), MU +6.1% (5-minute bars missing), CRWV +6.0% (5-minute bars missing), LRCX +5.8% (5-minute bars missing), WDC +5.7% (5-minute bars missing), MRVL +5.7% (5-minute bars missing), ON +5.6% (5-minute bars missing), AMAT +5.5% (5-minute bars missing), INTC +5.3% (5-minute bars missing), DELL +4.5% (5-minute bars missing), APP +4.1% (5-minute bars missing)
 - **2026-12-15** P&L -6.72. NET +6.0% (first 5-minute bar not green), ORCL +4.5% (trade)
@@ -48,6 +49,5 @@ Paper only, US$5,000 start, rules in `PREREG.md` (frozen 2026-10-16). Forward re
 - **2026-12-02** P&L +0.00. no gap candidates
 - **2026-12-01** P&L -74.29. CBRS +16.0% (trade), COIN +7.0% (trade), MSTR +6.9% (daily trade limit reached), HOOD +5.9% (daily trade limit reached), MARA +4.5% (daily trade limit reached)
 - **2026-11-30** P&L +10.26. WDC +6.6% (trade), STX +6.6% (opening volume 118,317 below 5% of average daily volume), MRNA +4.5% (no breakout above the first bar's high by 10:30), NET +4.3% (first 5-minute bar not green), MU +4.3% (trade)
-- **2026-11-27** P&L +0.00. MRVL +6.5% (5-minute bars missing), ARM +6.0% (5-minute bars missing), MSTR +5.6% (5-minute bars missing), CBRS +5.6% (5-minute bars missing), APP +5.3% (5-minute bars missing), RKLB +5.3% (5-minute bars missing), IONQ +5.1% (5-minute bars missing), HOOD +4.9% (5-minute bars missing), OKLO +4.9% (5-minute bars missing), MU +4.8% (5-minute bars missing), MARA +4.8% (5-minute bars missing), COIN +4.6% (5-minute bars missing), WDC +4.6% (5-minute bars missing), ENPH +4.5% (5-minute bars missing), LRCX +4.4% (5-minute bars missing), AMAT +4.4% (5-minute bars missing), BABA +4.3% (5-minute bars missing), SHOP +4.2% (5-minute bars missing)
 
 Costs: 10 bp slippage per side, US$0.005 per share (US$1 minimum). The scan uses a fixed universe of about 130 liquid US stocks, not a full-market scanner, so it misses small-cap gappers.

@@ -1,19 +1,19 @@
 # Short-dated SPY option accounts (Y1-Y3)
 
-As of 2026-12-17. Paper only; rules frozen in `PREREG.md`. US$1,000 each from 2026-11-13. SPY bought with US$1,000 at the same close: **US$953.30**.
+As of 2026-12-18. Paper only; rules frozen in `PREREG.md`. US$1,000 each from 2026-11-13. SPY bought with US$1,000 at the same close: **US$964.24**.
 
 | Account | Equity | Trades | Wins | Best trade | Open | Status |
 |---|---:|---:|---:|---:|---:|---|
-| Y1 calls every day | US$399.15 | 6 | 1 | +173.70 | 1 | live |
-| Y2 follow the trend | US$2,963.70 | 19 | 7 | +1,947.70 | 1 | live |
+| Y1 calls every day | US$828.85 | 7 | 2 | +429.70 | 1 | live |
+| Y2 follow the trend | US$5,110.25 | 20 | 8 | +2,148.50 | 1 | live |
 | Y3 YOLO roll | US$45.10 | 4 | 2 | +3,098.80 | 0 | BUSTED |
 
 Open contracts are carried at their entry cost until they settle at the next close.
 
 ## Tonight
 
-- **Y1**: buy SPY 2026-12-18 722C x1 at 1.08 (cost US$108.65)
-- **Y2**: settle SPY 2026-12-16 686P x2 at 0.00 (SPY 696.15): P&L -539.30; buy SPY 2026-12-18 722C x5 at 1.08 (cost US$543.25)
+- **Y1**: settle SPY 2026-12-18 722C x1 at 5.39 (SPY 727.39): P&L +429.70; buy SPY 2026-12-21 730C x1 at 1.24 (cost US$124.65)
+- **Y2**: settle SPY 2026-12-18 722C x5 at 5.39 (SPY 727.39): P&L +2148.50; buy SPY 2026-12-21 730C x8 at 1.24 (cost US$997.20)
 - **Y3**: nothing
 
 ## Closed trades
@@ -26,6 +26,7 @@ Open contracts are carried at their entry cost until they settle at the next clo
 | Y1 | SPY 2026-12-02 742C | 1 | 1.16 | 0.00 | 738.86 | -116.65 |
 | Y1 | SPY 2026-12-04 742C | 1 | 1.45 | 0.00 | 728.08 | -145.65 |
 | Y1 | SPY 2026-12-08 724C | 1 | 1.74 | 0.36 | 724.36 | -139.30 |
+| Y1 | SPY 2026-12-18 722C | 1 | 1.08 | 5.39 | 727.39 | +429.70 |
 | Y2 | SPY 2026-11-16 752P | 1 | 2.99 | 12.05 | 739.95 | +904.70 |
 | Y2 | SPY 2026-11-17 737P | 1 | 2.56 | 4.56 | 732.44 | +198.70 |
 | Y2 | SPY 2026-11-18 730P | 1 | 3.67 | 0.00 | 730.20 | -367.65 |
@@ -45,6 +46,7 @@ Open contracts are carried at their entry cost until they settle at the next clo
 | Y2 | SPY 2026-12-14 703P | 1 | 2.60 | 5.57 | 697.43 | +295.70 |
 | Y2 | SPY 2026-12-15 695P | 2 | 2.30 | 6.43 | 688.57 | +823.40 |
 | Y2 | SPY 2026-12-16 686P | 2 | 2.69 | 0.00 | 696.15 | -539.30 |
+| Y2 | SPY 2026-12-18 722C | 5 | 1.08 | 5.39 | 727.39 | +2,148.50 |
 | Y3 | SPY 2026-11-16 750P | 4 | 2.29 | 10.05 | 739.95 | +3,098.80 |
 | Y3 | SPY 2026-11-17 736P | 18 | 2.24 | 3.56 | 732.44 | +2,352.60 |
 | Y3 | SPY 2026-11-18 728P | 21 | 2.96 | 0.00 | 730.20 | -6,229.65 |

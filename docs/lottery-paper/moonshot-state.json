@@ -85,8 +85,12 @@
    "entry": 3.2,
    "cost": 641.3,
    "unspent": 58.7,
-   "settled": false
+   "settled": true,
+   "settle": 21.76,
+   "underlying_close": 204.26,
+   "proceeds": 4409.4,
+   "multiple": 6.2991
   }
  ],
- "last_asof": "2026-12-17"
+ "last_asof": "2026-12-18"
 }
