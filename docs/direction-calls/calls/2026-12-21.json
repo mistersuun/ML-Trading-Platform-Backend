@@ -1,0 +1,67 @@
+{
+ "asof": "2026-12-21",
+ "target": "2026-12-22",
+ "made_at": "2026-12-21T22:53:23Z",
+ "calls": [
+  {
+   "symbol": "SPY",
+   "direction": "up",
+   "confidence": 0.53,
+   "reason": "Fourth straight up day (+0.56%, close at 61% of range), 5d +4.9%; size+close base rate 50% (n=227). Pre-Christmas window (12-22..12-24) has been up each of the last 5 years; no scheduled macro before the target except 10:00 consumer confidence (PCE is 12-23)."
+  },
+  {
+   "symbol": "QQQ",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "Flat day, close at 58% of range; base rate 47% (n=243) offsets the holiday seasonality; 10-year back near 5% is a headwind. Pre-Christmas window (12-22..12-24) has been up each of the last 5 years; no scheduled macro before the target except 10:00 consumer confidence (PCE is 12-23)."
+  },
+  {
+   "symbol": "NVDA",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "Flat (+0.16%) with a weak close (22% of range) after the House passed the China chip-export package; base rate 53% (n=190); CES into early January is a mild pull."
+  },
+  {
+   "symbol": "AAPL",
+   "direction": "up",
+   "confidence": 0.53,
+   "reason": "+1.26% with a strong close (91% of range), lagging catch-up; base rate 54% (n=201); IV at the 3rd percentile, no catalyst before the target."
+  },
+  {
+   "symbol": "MSFT",
+   "direction": "down",
+   "confidence": 0.52,
+   "reason": "+1.46% but closed at 6% of the day's range (faded from ~465 to 459); size+close base rate 41% (n=37)."
+  },
+  {
+   "symbol": "AMZN",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "+1.98% to a 20-day closing high, close at 82% of range; base rate 47% (n=235) vs momentum and holiday seasonality - near coin flip."
+  },
+  {
+   "symbol": "META",
+   "direction": "up",
+   "confidence": 0.53,
+   "reason": "+1.41%, closed at the 20-day high but at 7% of the day's range; size+close base rate 65% (n=48); AI-compute optimism."
+  },
+  {
+   "symbol": "TSLA",
+   "direction": "down",
+   "confidence": 0.52,
+   "reason": "-0.46% closing at 2% of range after +8% in 5 days; base rate 42% (n=103); deliveries (~1-2) still ahead."
+  },
+  {
+   "symbol": "GOOGL",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "+2.72% on Gemini Helium praise, close at 20% of range; base rate 64% (n=36, small)."
+  },
+  {
+   "symbol": "AMD",
+   "direction": "down",
+   "confidence": 0.52,
+   "reason": "-1.54% after +23.6% in 5 days; House passed the China chip-export package (headline risk if signed); base rate 51%."
+  }
+ ]
+}
