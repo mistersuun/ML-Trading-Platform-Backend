@@ -1,0 +1,17 @@
+{
+ "ts": "2026-12-21T10:25",
+ "kind": "fill",
+ "source": "IBKR delayed option quote (top_status DELAYED), fill check",
+ "quotes": [
+  {
+   "contract_id": 953258238,
+   "underlying": "MSFT",
+   "right": "C",
+   "strike": 467.5,
+   "expiry": "20261221",
+   "bid": 0.5,
+   "ask": 0.5700000000000001,
+   "delta": null
+  }
+ ]
+}
