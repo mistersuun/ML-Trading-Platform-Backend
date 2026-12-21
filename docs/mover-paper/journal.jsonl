@@ -134,3 +134,4 @@
 {"ts": "2026-12-21T11:05", "kind": "regular", "events": ["hold MSFT 20261221 467.5C x25: bid 0.42 vs entry 0.57"], "equity": 2549.65, "cash": 1499.65, "status": "live", "pending": false, "bench_value": 1014.66}
 {"ts": "2026-12-21T12:05", "kind": "regular", "events": ["sell MSFT 20261221 467.5C x25 at 0.11 (stop): P&L -1182.50"], "equity": 1758.4, "cash": 1758.4, "status": "live", "pending": false, "bench_value": 1010.31}
 {"ts": "2026-12-21T13:05", "kind": "regular", "events": ["nothing to do"], "equity": 1758.4, "cash": 1758.4, "status": "live", "pending": false, "bench_value": 1012.11}
+{"ts": "2026-12-21T14:05", "kind": "regular", "events": ["nothing to do"], "equity": 1758.4, "cash": 1758.4, "status": "live", "pending": false, "bench_value": 1011.5}
