@@ -1,7 +1,17 @@
 {
  "cash": 2940.9000000000005,
  "position": null,
- "pending": null,
+ "pending": {
+  "ts": "2026-12-21T10:05",
+  "contract_id": 953258238,
+  "label": "MSFT 20261221 467.5C",
+  "underlying": "MSFT",
+  "right": "C",
+  "strike": 467.5,
+  "expiry": "20261221",
+  "reason": "MSFT +2.3% (1.4x a typical day)",
+  "seen_ask": 0.32
+ },
  "trades": [
   {
    "contract_id": 943826160,
@@ -423,13 +433,13 @@
   }
  ],
  "day": {
-  "date": "2026-12-18",
-  "entries": 1,
-  "stopped": true
+  "date": "2026-12-21",
+  "entries": 0,
+  "stopped": false
  },
  "status": "live",
- "last_ts": "2026-12-18T15:50",
+ "last_ts": "2026-12-21T10:05",
  "inception": "2026-11-23T10:13",
  "spy_start": 721.9,
- "bench_last": 1006.4
+ "bench_last": 1010.47
 }

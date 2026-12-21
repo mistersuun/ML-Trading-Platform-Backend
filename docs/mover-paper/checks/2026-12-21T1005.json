@@ -1,0 +1,99 @@
+{
+ "ts": "2026-12-21T10:05",
+ "kind": "regular",
+ "source": "IBKR real-time snapshots (last, open, change; prior close = last minus change); option quotes 15 minutes delayed (top_status DELAYED).",
+ "prices": {
+  "SPY": {
+   "last": 729.46,
+   "open": 731.3100000000001,
+   "prior_close": 727.39
+  },
+  "GOOGL": {
+   "last": 293.47,
+   "open": 294.34000000000003,
+   "prior_close": 282.49
+  },
+  "AMZN": {
+   "last": 268.19,
+   "open": 268.0,
+   "prior_close": 264.38
+  },
+  "QQQ": {
+   "last": 674.08,
+   "open": 679.72,
+   "prior_close": 676.72
+  },
+  "AAPL": {
+   "last": 340.1,
+   "open": 336.28000000000003,
+   "prior_close": 337.76
+  },
+  "MSFT": {
+   "last": 462.67,
+   "open": 460.0,
+   "prior_close": 452.15
+  },
+  "META": {
+   "last": 732.78,
+   "open": 725.0,
+   "prior_close": 712.46
+  },
+  "NVDA": {
+   "last": 141.64000000000001,
+   "open": 144.97,
+   "prior_close": 141.22
+  },
+  "TSLA": {
+   "last": 395.95,
+   "open": 402.38,
+   "prior_close": 393.33
+  },
+  "AMD": {
+   "last": 499.3,
+   "open": 506.86,
+   "prior_close": 512.84
+  }
+ },
+ "quotes": [
+  {
+   "contract_id": 952882329,
+   "underlying": "MSFT",
+   "right": "C",
+   "strike": 475.0,
+   "expiry": "20261221",
+   "bid": 0.02,
+   "ask": 0.03,
+   "delta": null
+  },
+  {
+   "contract_id": 953258280,
+   "underlying": "MSFT",
+   "right": "C",
+   "strike": 472.5,
+   "expiry": "20261221",
+   "bid": 0.04,
+   "ask": 0.07,
+   "delta": null
+  },
+  {
+   "contract_id": 953258238,
+   "underlying": "MSFT",
+   "right": "C",
+   "strike": 467.5,
+   "expiry": "20261221",
+   "bid": 0.28,
+   "ask": 0.32,
+   "delta": null
+  },
+  {
+   "contract_id": 952882323,
+   "underlying": "MSFT",
+   "right": "C",
+   "strike": 470.0,
+   "expiry": "20261221",
+   "bid": 0.11,
+   "ask": 0.16,
+   "delta": null
+  }
+ ]
+}
