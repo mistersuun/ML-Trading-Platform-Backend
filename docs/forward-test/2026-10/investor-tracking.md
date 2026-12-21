@@ -1,24 +1,24 @@
-# Investor shadow portfolios vs SPY (as of 2026-12-18)
+# Investor shadow portfolios vs SPY (as of 2026-12-21)
 
 Inception 2026-10-06: close of 2026-10-06. Start value $10,000 each, buy-and-hold, price return only. Paper tracking, not advice. Weights are secondary-source 13F data, unverified against SEC.
 
 | Portfolio | Value | Since inception | vs SPY | 1d | 1M | 1Y | Missing |
 |---|---:|---:|---:|---:|---:|---:|---|
-| Berkshire 13F clone (top 5) | $9,709.95 | -2.90% | +3.74% | +1.60% | -3.78% | +17.96% (61% cov.) | - |
-| TCI (Hohn) 13F clone | $10,813.17 | +8.13% | +14.77% | +1.63% | +2.21% | +23.76% (23% cov.) | - |
-| Himalaya (Li Lu) 13F clone | $9,426.66 | -5.73% | +0.90% | +1.22% | +2.03% | -8.28% (25% cov.) | - |
-| Pershing Square 13F clone | $9,618.65 | -3.81% | +2.82% | +1.42% | -3.72% (84% cov.) | +5.15% (41% cov.) | BN |
-| Appaloosa (Tepper) 13F clone | $8,537.59 | -14.62% | -7.99% | -0.71% | +1.35% | +16.59% (27% cov.) | - |
-| Consensus best ideas | $10,103.22 | +1.03% | +7.67% | +1.28% | -0.05% | +20.17% (50% cov.) | - |
-| Listed vehicles (USD) | $10,420.94 | +4.21% | +10.85% | +1.03% | -2.83% | n/a | - |
-| Fairfax Financial (FFH.TO, CAD) | $13,114.06 | +31.14% | +37.78% | +3.15% | +7.70% | n/a | - |
-| ETF basket (NANC, GURU, GVIP) | $9,205.79 | -7.94% | -1.31% | +1.24% | +2.47% | n/a | - |
-| SPY (control) | $9,336.41 | -6.64% | +0.00% | +1.15% | -0.38% | +7.53% | - |
-| QQQ (control) | $8,923.73 | -10.76% | -4.13% | +1.57% | +2.79% | +11.29% | - |
-| Altimeter (Gerstner) top-5 clone | $8,004.11 | -19.96% | -13.32% | +1.71% | +16.18% | -11.16% (48% cov.) | - |
-| Punch Card clone | $11,301.96 | +13.02% | +19.66% | +1.14% | -1.99% | n/a | - |
-| Sequoia Fund (SEQUX NAV, then the SEQ ETF from 2026-10-19) | $10,143.40 | +1.43% | +8.07% | +0.58% | -0.91% | n/a | - |
-| Fundsmith top-10 (quality control, partial) | $10,347.76 | +3.48% | +10.11% | +0.64% | -4.06% | +23.76% (20% cov.) | - |
+| Berkshire 13F clone (top 5) | $9,756.38 | -2.44% | +3.67% | +0.48% | +0.32% | +18.14% (61% cov.) | - |
+| TCI (Hohn) 13F clone | $11,026.65 | +10.27% | +16.38% | +1.97% | +8.91% | +23.89% (23% cov.) | - |
+| Himalaya (Li Lu) 13F clone | $9,549.82 | -4.50% | +1.61% | +1.31% | +5.19% | -7.37% (25% cov.) | - |
+| Pershing Square 13F clone | $9,716.85 | -2.83% | +3.28% | +1.02% | +4.08% (84% cov.) | +6.90% (41% cov.) | BN |
+| Appaloosa (Tepper) 13F clone | $8,633.29 | -13.67% | -7.56% | +1.12% | +14.65% | +18.59% (27% cov.) | - |
+| Consensus best ideas | $10,283.27 | +2.83% | +8.94% | +1.78% | +7.23% | +21.24% (50% cov.) | - |
+| Listed vehicles (USD) | $10,491.04 | +4.91% | +11.02% | +0.68% | -1.08% | n/a | - |
+| Fairfax Financial (FFH.TO, CAD) | $13,244.29 | +32.44% | +38.55% | +0.95% | +11.45% | n/a | - |
+| ETF basket (NANC, GURU, GVIP) | $9,263.29 | -7.37% | -1.26% | +0.65% | +10.72% | n/a | - |
+| SPY (control) | $9,388.90 | -6.11% | +0.00% | +0.56% | +6.04% | +7.48% | - |
+| QQQ (control) | $8,924.91 | -10.75% | -4.64% | +0.01% | +11.43% | +9.88% | - |
+| Altimeter (Gerstner) top-5 clone | $8,004.18 | -19.96% | -13.85% | +0.00% | +34.41% | -12.51% (48% cov.) | - |
+| Punch Card clone | $11,309.03 | +13.09% | +19.20% | +0.06% | -0.28% | n/a | - |
+| Sequoia Fund (SEQUX NAV, then the SEQ ETF from 2026-10-19) | $10,271.70 | +2.72% | +8.83% | +1.26% | +4.86% | n/a | - |
+| Fundsmith top-10 (quality control, partial) | $10,402.34 | +4.02% | +10.13% | +0.53% | +1.22% | +23.89% (20% cov.) | - |
 
 1M and 1Y are trailing static-weight returns to the as-of date for context; where a ticker has no history that far back it is left out, the rest renormalised, and the weight coverage is shown.
 
@@ -78,25 +78,26 @@ Inception 2026-10-06: close of 2026-10-06. Start value $10,000 each, buy-and-hol
 | 2026-12-15 | 9,371.99 | 10,431.64 | 9,024.88 | 9,170.33 | 7,963.08 | 9,664.50 | 10,196.48 | 12,514.91 | 8,711.08 | 8,838.13 | 8,247.51 | 6,618.85 | 10,997.91 | 9,900.41 | 10,118.72 |
 | 2026-12-16 | 9,381.21 | 10,396.28 | 9,075.66 | 9,193.53 | 8,192.89 | 9,744.68 | 10,189.84 | 12,474.22 | 8,841.18 | 8,935.42 | 8,410.87 | 7,205.78 | 11,064.53 | 9,927.63 | 10,210.72 |
 | 2026-12-17 | 9,557.43 | 10,639.65 | 9,312.74 | 9,484.43 | 8,598.68 | 9,975.50 | 10,314.55 | 12,713.00 | 9,093.45 | 9,230.51 | 8,785.38 | 7,869.45 | 11,174.71 | 10,085.09 | 10,282.36 |
-| 2026-12-18 | 9,709.95 | 10,813.17 | 9,426.66 | 9,618.65 | 8,537.59 | 10,103.22 | 10,420.94 | 13,114.06 | 9,205.79 | 9,336.41 | 8,923.73 | 8,004.11 | 11,301.96 | 10,143.40 | 10,347.76 |
+| 2026-12-18 | 9,709.95 | 10,813.17 | 9,426.66 | 9,618.65 | 8,537.59 | 10,103.22 | 10,420.44 | 13,119.21 | 9,203.30 | 9,336.41 | 8,923.73 | 8,004.11 | 11,301.96 | 10,143.40 | 10,347.76 |
+| 2026-12-21 | 9,756.38 | 11,026.65 | 9,549.82 | 9,716.85 | 8,633.29 | 10,283.27 | 10,491.04 | 13,244.29 | 9,263.29 | 9,388.90 | 8,924.91 | 8,004.18 | 11,309.03 | 10,271.70 | 10,402.34 |
 
 ## Portfolios with their own inception and benchmarks (price return since own inception)
 
 | Portfolio | Inception | Since inception | Benchmarks |
 |---|---|---:|---|
-| Berkshire 13F clone (top 5) | 2026-10-06 | -2.90% | RSP +1.28%, SPY -6.64%, VTV +0.47% |
-| TCI (Hohn) 13F clone | 2026-10-06 | +8.13% | RSP +1.28%, SPY -6.64%, VTV +0.47% |
-| Himalaya (Li Lu) 13F clone | 2026-10-06 | -5.73% | RSP +1.28%, SPY -6.64%, VTV +0.47% |
-| Pershing Square 13F clone | 2026-10-06 | -3.81% | RSP +1.28%, SPY -6.64%, VTV +0.47% |
-| Appaloosa (Tepper) 13F clone | 2026-10-06 | -14.62% | QQQ -10.76%, SMH -25.60%, SPY -6.64% |
-| Consensus best ideas | 2026-10-06 | +1.03% | RSP +1.28%, SPY -6.64%, VTV +0.47% |
-| Listed vehicles (USD) | 2026-10-06 | +4.21% | RSP +1.28%, SPY -6.64%, VTV +0.47% |
-| Fairfax Financial (FFH.TO, CAD) | 2026-10-06 | +31.14% | RSP +1.28%, SPY -6.64%, VTV +0.47% |
-| ETF basket (NANC, GURU, GVIP) | 2026-10-06 | -7.94% | QQQ -10.76%, RSP +1.28%, SPY -6.64% |
-| Altimeter (Gerstner) top-5 clone | 2026-10-12 | -19.96% | QQQ -9.13%, SMH -20.37%, SPY -6.52% |
-| Punch Card clone | 2026-10-12 | +13.02% | RSP +0.87%, SPY -6.52%, VTV -0.62% |
-| Sequoia Fund (SEQUX NAV, then the SEQ ETF from 2026-10-19) | 2026-10-12 | +1.43% | RSP +0.87%, SPY -6.52%, VTV -0.62% |
-| Fundsmith top-10 (quality control, partial) | 2026-10-12 | +3.48% | QUAL -5.60%, RSP +0.87%, SPY -6.52% |
+| Berkshire 13F clone (top 5) | 2026-10-06 | -2.44% | RSP +1.16%, SPY -6.11%, VTV +0.78% |
+| TCI (Hohn) 13F clone | 2026-10-06 | +10.27% | RSP +1.16%, SPY -6.11%, VTV +0.78% |
+| Himalaya (Li Lu) 13F clone | 2026-10-06 | -4.50% | RSP +1.16%, SPY -6.11%, VTV +0.78% |
+| Pershing Square 13F clone | 2026-10-06 | -2.83% | RSP +1.16%, SPY -6.11%, VTV +0.78% |
+| Appaloosa (Tepper) 13F clone | 2026-10-06 | -13.67% | QQQ -10.75%, SMH -26.34%, SPY -6.11% |
+| Consensus best ideas | 2026-10-06 | +2.83% | RSP +1.16%, SPY -6.11%, VTV +0.78% |
+| Listed vehicles (USD) | 2026-10-06 | +4.91% | RSP +1.16%, SPY -6.11%, VTV +0.78% |
+| Fairfax Financial (FFH.TO, CAD) | 2026-10-06 | +32.44% | RSP +1.16%, SPY -6.11%, VTV +0.78% |
+| ETF basket (NANC, GURU, GVIP) | 2026-10-06 | -7.37% | QQQ -10.75%, RSP +1.16%, SPY -6.11% |
+| Altimeter (Gerstner) top-5 clone | 2026-10-12 | -19.96% | QQQ -9.12%, SMH -21.16%, SPY -5.99% |
+| Punch Card clone | 2026-10-12 | +13.09% | RSP +0.75%, SPY -5.99%, VTV -0.33% |
+| Sequoia Fund (SEQUX NAV, then the SEQ ETF from 2026-10-19) | 2026-10-12 | +2.72% | RSP +0.75%, SPY -5.99%, VTV -0.33% |
+| Fundsmith top-10 (quality control, partial) | 2026-10-12 | +4.02% | QUAL -5.41%, RSP +0.75%, SPY -5.99% |
 
 ## Notes
 

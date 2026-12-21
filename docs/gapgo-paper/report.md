@@ -1,11 +1,13 @@
-# Gap-and-go day-trading paper account (as of 2026-12-18)
+# Gap-and-go day-trading paper account (as of 2026-12-21)
 
-Paper only, US$5,000 start, rules in `PREREG.md` (frozen 2026-10-16). Forward record from 2026-10-16. Equity **US$5,198.69** (+3.97%).
+Paper only, US$5,000 start, rules in `PREREG.md` (frozen 2026-10-16). Forward record from 2026-10-16. Equity **US$5,092.46** (+1.85%).
 
-35 trades, win rate 54%, mean +0.12R (t = 0.76), total P&L +198.69, max drawdown -5.6%
+37 trades, win rate 51%, mean +0.05R (t = 0.36), total P&L +92.46, max drawdown -5.6%
 
 | Date | Stock | Gap | Entry | Exits | R | P&L |
 |---|---|---:|---:|---|---:|---:|
+| 2026-12-21 | OKLO | +4.4% | 38 @ 23.96 09:35 | 38 @ 22.61 stop 10:05 | -1.03 | -53.55 |
+| 2026-12-21 | ASTS | +15.5% | 19 @ 35.05 09:35 | 19 @ 32.38 stop 12:30 | -1.01 | -52.68 |
 | 2026-12-17 | ARM | +6.5% | 7 @ 187.90 09:35 | 7 @ 192.44 close 15:55 | +0.58 | +29.78 |
 | 2026-12-17 | STX | +6.7% | 3 @ 619.50 09:35 | 3 @ 630.76 close 15:55 | +0.62 | +31.78 |
 | 2026-12-16 | ARM | +7.9% | 12 @ 170.91 09:35 | 12 @ 166.72 stop 09:45 | -1.02 | -52.25 |
@@ -29,11 +31,10 @@ Paper only, US$5,000 start, rules in `PREREG.md` (frozen 2026-10-16). Forward re
 | 2026-11-17 | NKE | +5.1% | 58 @ 40.54 09:35 | 58 @ 39.61 stop 09:35 | -1.07 | -55.95 |
 | 2026-11-11 | ORCL | +5.3% | 20 @ 125.92 09:35 | 20 @ 124.03 stop 09:50 | -0.76 | -39.80 |
 | 2026-11-11 | DELL | +7.8% | 5 @ 368.73 10:05 | 5 @ 373.36 close 15:55 | +0.40 | +21.14 |
-| 2026-11-09 | UAL | +4.6% | 19 @ 120.09 09:35 | 19 @ 120.31 close 15:55 | +0.04 | +2.17 |
-| 2026-11-09 | TTD | +7.0% | 116 @ 14.19 09:35 | 58 @ 15.07 half at 2R 12:40; 58 @ 14.95 close 15:55 | +1.77 | +91.20 |
 
 ## Session log (latest first)
 
+- **2026-12-21** P&L -106.23. ASTS +15.5% (trade), RKLB +4.7% (no breakout above the first bar's high by 10:30), OKLO +4.4% (trade), GOOGL +4.3% (daily trade limit reached), GOOG +4.1% (daily trade limit reached)
 - **2026-12-18** P&L +0.00. no gap candidates
 - **2026-12-17** P&L +61.56. MRNA +18.7% (first 5-minute bar not green), STX +6.7% (trade), ARM +6.5% (trade), CRWV +6.0% (5-minute bars missing), RIOT +5.9% (5-minute bars missing), ASTS +5.9% (5-minute bars missing), NVDA +5.8% (5-minute bars missing), LRCX +5.7% (5-minute bars missing), MSTR +5.7% (5-minute bars missing), WDC +5.4% (5-minute bars missing), KLAC +5.4% (5-minute bars missing), AMAT +5.2% (5-minute bars missing), OKLO +4.6% (5-minute bars missing), DELL +4.6% (5-minute bars missing), HOOD +4.4% (5-minute bars missing), AMD +4.1% (5-minute bars missing)
 - **2026-12-16** P&L +1.96. CBRS +8.5% (trade), ARM +7.9% (trade), STX +7.2% (daily trade limit reached), AMD +7.1% (5-minute bars missing), KLAC +6.4% (5-minute bars missing), MU +6.1% (5-minute bars missing), CRWV +6.0% (5-minute bars missing), LRCX +5.8% (5-minute bars missing), WDC +5.7% (5-minute bars missing), MRVL +5.7% (5-minute bars missing), ON +5.6% (5-minute bars missing), AMAT +5.5% (5-minute bars missing), INTC +5.3% (5-minute bars missing), DELL +4.5% (5-minute bars missing), APP +4.1% (5-minute bars missing)
@@ -48,6 +49,5 @@ Paper only, US$5,000 start, rules in `PREREG.md` (frozen 2026-10-16). Forward re
 - **2026-12-03** P&L -3.72. NET +11.4% (no breakout above the first bar's high by 10:30), PANW +10.3% (trade), ZS +9.2% (trade), CRWD +9.0% (daily trade limit reached), IONQ +7.3% (daily trade limit reached), CSCO +4.9% (daily trade limit reached)
 - **2026-12-02** P&L +0.00. no gap candidates
 - **2026-12-01** P&L -74.29. CBRS +16.0% (trade), COIN +7.0% (trade), MSTR +6.9% (daily trade limit reached), HOOD +5.9% (daily trade limit reached), MARA +4.5% (daily trade limit reached)
-- **2026-11-30** P&L +10.26. WDC +6.6% (trade), STX +6.6% (opening volume 118,317 below 5% of average daily volume), MRNA +4.5% (no breakout above the first bar's high by 10:30), NET +4.3% (first 5-minute bar not green), MU +4.3% (trade)
 
 Costs: 10 bp slippage per side, US$0.005 per share (US$1 minimum). The scan uses a fixed universe of about 130 liquid US stocks, not a full-market scanner, so it misses small-cap gappers.

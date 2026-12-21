@@ -90,7 +90,22 @@
    "underlying_close": 204.26,
    "proceeds": 4409.4,
    "multiple": 6.2991
+  },
+  {
+   "week_of": "2026-12-21",
+   "label": "SMCI 2026-12-24 28C",
+   "symbol": "SMCI",
+   "ret5": 0.2476,
+   "spot": 26.45,
+   "strike": 28.0,
+   "expiry": "2026-12-24",
+   "contract_id": 942288749,
+   "qty": 42,
+   "entry": 0.16,
+   "cost": 699.3,
+   "unspent": 0.7,
+   "settled": false
   }
  ],
- "last_asof": "2026-12-18"
+ "last_asof": "2026-12-21"
 }

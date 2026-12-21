@@ -1,7 +1,7 @@
 {
   "inception": "2026-10-16",
-  "last_date": "2026-12-18",
-  "equity": 5198.69,
+  "last_date": "2026-12-21",
+  "equity": 5092.46,
   "trades": [
     {
       "date": "2026-10-26",
@@ -795,6 +795,50 @@
       ],
       "r": 0.58,
       "pnl": 29.78,
+      "fees": 2.0
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "ASTS",
+      "gap": 0.155,
+      "trade": true,
+      "shares": 19,
+      "entry": 35.045,
+      "entry_time": "09:35",
+      "stop": 32.41,
+      "target": 40.315,
+      "exits": [
+        {
+          "shares": 19,
+          "price": 32.3776,
+          "why": "stop",
+          "time": "12:30"
+        }
+      ],
+      "r": -1.013,
+      "pnl": -52.68,
+      "fees": 2.0
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "OKLO",
+      "gap": 0.0439,
+      "trade": true,
+      "shares": 38,
+      "entry": 23.9639,
+      "entry_time": "09:35",
+      "stop": 22.63,
+      "target": 26.6318,
+      "exits": [
+        {
+          "shares": 38,
+          "price": 22.6074,
+          "why": "stop",
+          "time": "10:05"
+        }
+      ],
+      "r": -1.03,
+      "pnl": -53.55,
       "fees": 2.0
     }
   ]

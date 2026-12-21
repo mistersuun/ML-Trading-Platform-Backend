@@ -6,3 +6,4 @@
 {"asof": "2026-12-07", "events": ["settle NVDA 2026-12-04 157.5C x2 at 0.00 (NVDA 138.81): US$700 -> US$8.70 (0.01x)", "no ticket this week: AMD 2026-12-11 442.5C at 15.25 costs more than US$700"]}
 {"asof": "2026-12-14", "events": ["buy PLTR 2026-12-18 182.5C x2 at 3.20 (US$641.30; US$58.70 unspent)"]}
 {"asof": "2026-12-18", "events": ["settle PLTR 2026-12-18 182.5C x2 at 21.76 (PLTR 204.26): US$700 -> US$4,409.40 (6.30x)"]}
+{"asof": "2026-12-21", "events": ["buy SMCI 2026-12-24 28C x42 at 0.16 (US$699.30; US$0.70 unspent)"]}
