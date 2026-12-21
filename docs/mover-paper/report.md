@@ -1,20 +1,18 @@
 # Y7 Mover sprint: US$1,000 to US$200,000
 
-As of 2026-12-21T11:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
+As of 2026-12-21T12:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
 
 | | Value |
 |---|---:|
-| Equity | **US$2,549.65** |
+| Equity | **US$1,758.40** |
 | Status | live |
-| Progress to US$200,000 | 1.27% |
-| US$1,000 in SPY | US$1,014.66 |
-| Closed trades | 22 (10 wins) |
+| Progress to US$200,000 | 0.88% |
+| US$1,000 in SPY | US$1,010.31 |
+| Closed trades | 23 (10 wins) |
 
 ## Last check
 
-- hold MSFT 20261221 467.5C x25: bid 0.42 vs entry 0.57
-
-Open: MSFT 20261221 467.5C x25, entry 0.57 at 2026-12-21T10:25, last bid 0.42.
+- sell MSFT 20261221 467.5C x25 at 0.11 (stop): P&L -1182.50
 
 ## Trades
 
@@ -42,3 +40,4 @@ Open: MSFT 20261221 467.5C x25, entry 0.57 at 2026-12-21T10:25, last bid 0.42.
 | NVDA 2026-12-18 136C | 8 | NVDA +8.6% (2.9x a typical day) | 12-17T10:26 | 1.68 | 12-17T14:05 | 3.40 | take profit | +1,365.60 |
 | NVDA 2026-12-18 140C | 14 | NVDA +11.8% (4.0x a typical day) | 12-17T14:25 | 1.50 | 12-17T15:50 | 1.48 | final check | -46.20 |
 | MSFT 2026-12-18 455C | 51 | MSFT +2.4% (1.4x a typical day) | 12-18T11:24 | 0.41 | 12-18T13:05 | 0.16 | stop | -1,341.30 |
+| MSFT 20261221 467.5C | 25 | MSFT +2.3% (1.4x a typical day) | 12-21T10:25 | 0.57 | 12-21T12:05 | 0.11 | stop | -1,182.50 |
