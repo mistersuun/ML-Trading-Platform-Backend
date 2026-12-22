@@ -1,0 +1,67 @@
+{
+ "asof": "2026-12-22",
+ "target": "2026-12-23",
+ "made_at": "2026-12-22T22:51:43Z",
+ "calls": [
+  {
+   "symbol": "SPY",
+   "direction": "up",
+   "confidence": 0.53,
+   "reason": "-0.38% but closed at 92% of range, near the day's high after a gap down; size+close base rate 56% (n=101); pre-Christmas seasonality mild positive. PCE prints at 08:30 before the target session's open (consensus core +0.2% m/m, nowcast 0.25%), so the gap is a near coin flip."
+  },
+  {
+   "symbol": "QQQ",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "-1.30% on the chip selloff, close at 84% of range; base rate 54% (n=67); export-bill signing and yields near 5% are headwinds. PCE prints at 08:30 before the target session's open (consensus core +0.2% m/m, nowcast 0.25%), so the gap is a near coin flip."
+  },
+  {
+   "symbol": "NVDA",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "-4.60% on the export-control bill and S&P downgrade to AA-; closed mid-range (41%); base rate 52% (n=205); signing risk vs oversold bounce - coin flip."
+  },
+  {
+   "symbol": "AAPL",
+   "direction": "up",
+   "confidence": 0.53,
+   "reason": "-0.14%, close at 17% of range (faded from 345); base rate 58% (n=184); no chip-bill exposure, low IV. PCE prints at 08:30 before the target session's open (consensus core +0.2% m/m, nowcast 0.25%), so the gap is a near coin flip."
+  },
+  {
+   "symbol": "MSFT",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "Flat (+0.03%) at mid-range, held up while chips fell; base rate 54% (n=234)."
+  },
+  {
+   "symbol": "AMZN",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "+1.19% to a new 20-day closing high, close at 94% of range; rotation into internet megacaps vs a 43% base rate (n=201) - near coin flip."
+  },
+  {
+   "symbol": "META",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "+1.32% to a 20-day closing high, close at 65% of range; base rate 53% (n=213); rotation out of chips."
+  },
+  {
+   "symbol": "TSLA",
+   "direction": "down",
+   "confidence": 0.51,
+   "reason": "+0.16%, close at 91% of range; base rate 50% (n=137), 47% by size; delivery estimates being cut ahead of ~1-2 - coin flip."
+  },
+  {
+   "symbol": "GOOGL",
+   "direction": "up",
+   "confidence": 0.53,
+   "reason": "-0.08% after a gap down, close at 93% of range; base rate 57% (n=141); 5d +10.4%."
+  },
+  {
+   "symbol": "AMD",
+   "direction": "down",
+   "confidence": 0.52,
+   "reason": "-5.80% on the export bill; base rate 38% (n=29, small), 47% by size (n=281); signing risk."
+  }
+ ]
+}
