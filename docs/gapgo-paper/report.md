@@ -1,4 +1,4 @@
-# Gap-and-go day-trading paper account (as of 2026-12-21)
+# Gap-and-go day-trading paper account (as of 2026-12-22)
 
 Paper only, US$5,000 start, rules in `PREREG.md` (frozen 2026-10-16). Forward record from 2026-10-16. Equity **US$5,092.46** (+1.85%).
 
@@ -34,6 +34,7 @@ Paper only, US$5,000 start, rules in `PREREG.md` (frozen 2026-10-16). Forward re
 
 ## Session log (latest first)
 
+- **2026-12-22** P&L +0.00. no gap candidates
 - **2026-12-21** P&L -106.23. ASTS +15.5% (trade), RKLB +4.7% (no breakout above the first bar's high by 10:30), OKLO +4.4% (trade), GOOGL +4.3% (daily trade limit reached), GOOG +4.1% (daily trade limit reached)
 - **2026-12-18** P&L +0.00. no gap candidates
 - **2026-12-17** P&L +61.56. MRNA +18.7% (first 5-minute bar not green), STX +6.7% (trade), ARM +6.5% (trade), CRWV +6.0% (5-minute bars missing), RIOT +5.9% (5-minute bars missing), ASTS +5.9% (5-minute bars missing), NVDA +5.8% (5-minute bars missing), LRCX +5.7% (5-minute bars missing), MSTR +5.7% (5-minute bars missing), WDC +5.4% (5-minute bars missing), KLAC +5.4% (5-minute bars missing), AMAT +5.2% (5-minute bars missing), OKLO +4.6% (5-minute bars missing), DELL +4.6% (5-minute bars missing), HOOD +4.4% (5-minute bars missing), AMD +4.1% (5-minute bars missing)
@@ -48,6 +49,5 @@ Paper only, US$5,000 start, rules in `PREREG.md` (frozen 2026-10-16). Forward re
 - **2026-12-04** P&L +0.00. TTD +10.0% (first 5-minute bar not green)
 - **2026-12-03** P&L -3.72. NET +11.4% (no breakout above the first bar's high by 10:30), PANW +10.3% (trade), ZS +9.2% (trade), CRWD +9.0% (daily trade limit reached), IONQ +7.3% (daily trade limit reached), CSCO +4.9% (daily trade limit reached)
 - **2026-12-02** P&L +0.00. no gap candidates
-- **2026-12-01** P&L -74.29. CBRS +16.0% (trade), COIN +7.0% (trade), MSTR +6.9% (daily trade limit reached), HOOD +5.9% (daily trade limit reached), MARA +4.5% (daily trade limit reached)
 
 Costs: 10 bp slippage per side, US$0.005 per share (US$1 minimum). The scan uses a fixed universe of about 130 liquid US stocks, not a full-market scanner, so it misses small-cap gappers.
