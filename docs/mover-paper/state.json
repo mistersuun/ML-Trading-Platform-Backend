@@ -1,20 +1,6 @@
 {
- "cash": 1057.1000000000004,
- "position": {
-  "contract_id": 953567862,
-  "label": "AMD 20261223 457.5P",
-  "underlying": "AMD",
-  "right": "P",
-  "strike": 457.5,
-  "expiry": "20261223",
-  "reason": "AMD -7.3% (2.1x a typical day)",
-  "qty": 2,
-  "entry": 3.5,
-  "ordered_ts": "2026-12-22T12:05",
-  "entry_ts": "2026-12-22T12:24",
-  "cost": 701.3,
-  "mark": 1.95
- },
+ "cash": 1453.8000000000004,
+ "position": null,
  "pending": null,
  "trades": [
   {
@@ -453,6 +439,25 @@
    "exit_ts": "2026-12-21T12:05",
    "why": "stop",
    "pnl": -1182.5
+  },
+  {
+   "contract_id": 953567862,
+   "label": "AMD 20261223 457.5P",
+   "underlying": "AMD",
+   "right": "P",
+   "strike": 457.5,
+   "expiry": "20261223",
+   "reason": "AMD -7.3% (2.1x a typical day)",
+   "qty": 2,
+   "entry": 3.5,
+   "ordered_ts": "2026-12-22T12:05",
+   "entry_ts": "2026-12-22T12:24",
+   "cost": 701.3,
+   "mark": 1.95,
+   "exit": 1.99,
+   "exit_ts": "2026-12-22T15:50",
+   "why": "final check",
+   "pnl": -304.6
   }
  ],
  "day": {
@@ -461,8 +466,8 @@
   "stopped": false
  },
  "status": "live",
- "last_ts": "2026-12-22T15:05",
+ "last_ts": "2026-12-22T15:50",
  "inception": "2026-11-23T10:13",
  "spy_start": 721.9,
- "bench_last": 1007.3
+ "bench_last": 1008.74
 }
