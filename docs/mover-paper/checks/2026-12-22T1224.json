@@ -1,0 +1,17 @@
+{
+ "ts": "2026-12-22T12:24",
+ "kind": "fill",
+ "source": "IBKR get_price_snapshot (bid_ask, 15 minutes delayed) of the ordered AMD 2026-12-23 457.5 put, requested about 19 minutes after the order.",
+ "quotes": [
+  {
+   "contract_id": 953567862,
+   "underlying": "AMD",
+   "right": "P",
+   "strike": 457.5,
+   "expiry": "20261223",
+   "bid": 3.3000000000000003,
+   "ask": 3.5,
+   "delta": null
+  }
+ ]
+}
