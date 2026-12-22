@@ -141,3 +141,4 @@
 {"ts": "2026-12-22T12:24", "kind": "fill", "events": ["buy AMD 20261223 457.5P x2 at 3.50 (US$701.30); ordered 12:05: AMD -7.3% (2.1x a typical day)"], "equity": 1717.1, "cash": 1057.1, "status": "live", "pending": false}
 {"ts": "2026-12-22T13:05", "kind": "regular", "events": ["hold AMD 20261223 457.5P x2: bid 3.10 vs entry 3.50"], "equity": 1677.1, "cash": 1057.1, "status": "live", "pending": false, "bench_value": 1005.96}
 {"ts": "2026-12-22T14:05", "kind": "regular", "events": ["hold AMD 20261223 457.5P x2: bid 1.86 vs entry 3.50"], "equity": 1429.1, "cash": 1057.1, "status": "live", "pending": false, "bench_value": 1008.42}
+{"ts": "2026-12-22T15:05", "kind": "regular", "events": ["hold AMD 20261223 457.5P x2: bid 1.95 vs entry 3.50"], "equity": 1447.1, "cash": 1057.1, "status": "live", "pending": false, "bench_value": 1007.3}
