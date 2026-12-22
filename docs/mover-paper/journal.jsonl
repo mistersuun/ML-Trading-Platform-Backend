@@ -137,3 +137,4 @@
 {"ts": "2026-12-21T14:05", "kind": "regular", "events": ["nothing to do"], "equity": 1758.4, "cash": 1758.4, "status": "live", "pending": false, "bench_value": 1011.5}
 {"ts": "2026-12-21T15:05", "kind": "regular", "events": ["nothing to do"], "equity": 1758.4, "cash": 1758.4, "status": "live", "pending": false, "bench_value": 1012.08}
 {"ts": "2026-12-21T15:50", "kind": "final", "events": ["nothing to do"], "equity": 1758.4, "cash": 1758.4, "status": "live", "pending": false, "bench_value": 1012.63}
+{"ts": "2026-12-22T12:05", "kind": "regular", "events": ["order: buy AMD 20261223 457.5P (delayed ask 2.40); AMD -7.3% (2.1x a typical day); movers AMD -7.3% (2.1x), NVDA -4.9% (1.6x), QQQ -2.0% (1.5x)"], "equity": 1758.4, "cash": 1758.4, "status": "live", "pending": true, "bench_value": 1005.15}
