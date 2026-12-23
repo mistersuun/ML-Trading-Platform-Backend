@@ -147,3 +147,4 @@
 {"ts": "2026-12-23T11:05", "kind": "regular", "events": ["no order: no name has moved a typical day beyond both its open and its prior close"], "equity": 1453.8, "cash": 1453.8, "status": "live", "pending": false, "bench_value": 1010.08}
 {"ts": "2026-12-23T12:05", "kind": "regular", "events": ["no order: no name has moved a typical day beyond both its open and its prior close"], "equity": 1453.8, "cash": 1453.8, "status": "live", "pending": false, "bench_value": 1011.5}
 {"ts": "2026-12-23T13:05", "kind": "regular", "events": ["order: buy NVDA 20261223 142C (delayed ask 0.05); NVDA +3.2% (1.1x a typical day); movers NVDA +3.2% (1.1x)"], "equity": 1453.8, "cash": 1453.8, "status": "live", "pending": true, "bench_value": 1013.33}
+{"ts": "2026-12-23T13:24", "kind": "fill", "events": ["buy NVDA 20261223 142C x62 at 0.11 (US$722.30); ordered 13:05: NVDA +3.2% (1.1x a typical day)"], "equity": 1351.5, "cash": 731.5, "status": "live", "pending": false}
