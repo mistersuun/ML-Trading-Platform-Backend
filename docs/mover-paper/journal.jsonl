@@ -145,3 +145,4 @@
 {"ts": "2026-12-22T15:50", "kind": "final", "events": ["sell AMD 20261223 457.5P x2 at 1.99 (final check): P&L -304.60"], "equity": 1453.8, "cash": 1453.8, "status": "live", "pending": false, "bench_value": 1008.74}
 {"ts": "2026-12-23T10:05", "kind": "regular", "events": ["no order: no name has moved a typical day beyond both its open and its prior close"], "equity": 1453.8, "cash": 1453.8, "status": "live", "pending": false, "bench_value": 1011.65}
 {"ts": "2026-12-23T11:05", "kind": "regular", "events": ["no order: no name has moved a typical day beyond both its open and its prior close"], "equity": 1453.8, "cash": 1453.8, "status": "live", "pending": false, "bench_value": 1010.08}
+{"ts": "2026-12-23T12:05", "kind": "regular", "events": ["no order: no name has moved a typical day beyond both its open and its prior close"], "equity": 1453.8, "cash": 1453.8, "status": "live", "pending": false, "bench_value": 1011.5}
