@@ -1,18 +1,18 @@
 # Y7 Mover sprint: US$1,000 to US$200,000
 
-As of 2026-12-22T15:50 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
+As of 2026-12-23T10:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
 
 | | Value |
 |---|---:|
 | Equity | **US$1,453.80** |
 | Status | live |
 | Progress to US$200,000 | 0.73% |
-| US$1,000 in SPY | US$1,008.74 |
+| US$1,000 in SPY | US$1,011.65 |
 | Closed trades | 24 (10 wins) |
 
 ## Last check
 
-- sell AMD 20261223 457.5P x2 at 1.99 (final check): P&L -304.60
+- no order: no name has moved a typical day beyond both its open and its prior close
 
 ## Trades
 

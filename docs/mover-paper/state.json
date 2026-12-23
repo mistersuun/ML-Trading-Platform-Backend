@@ -461,13 +461,13 @@
   }
  ],
  "day": {
-  "date": "2026-12-22",
-  "entries": 1,
+  "date": "2026-12-23",
+  "entries": 0,
   "stopped": false
  },
  "status": "live",
- "last_ts": "2026-12-22T15:50",
+ "last_ts": "2026-12-23T10:05",
  "inception": "2026-11-23T10:13",
  "spy_start": 721.9,
- "bench_last": 1008.74
+ "bench_last": 1011.65
 }
