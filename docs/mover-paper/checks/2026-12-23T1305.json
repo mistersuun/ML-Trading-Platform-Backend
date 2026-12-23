@@ -1,0 +1,99 @@
+{
+ "ts": "2026-12-23T13:05",
+ "kind": "regular",
+ "source": "IBKR real-time snapshots (last, open, change; prior close = last minus change); option quotes 15 minutes delayed (top_status DELAYED).",
+ "prices": {
+  "SPY": {
+   "last": 731.52,
+   "open": 728.4300000000001,
+   "prior_close": 728.7
+  },
+  "GOOGL": {
+   "last": 288.65000000000003,
+   "open": 289.71,
+   "prior_close": 289.92
+  },
+  "AMZN": {
+   "last": 271.59000000000003,
+   "open": 272.96,
+   "prior_close": 272.83
+  },
+  "QQQ": {
+   "last": 674.0500000000001,
+   "open": 668.22,
+   "prior_close": 669.19
+  },
+  "AAPL": {
+   "last": 341.87,
+   "open": 342.76,
+   "prior_close": 341.54
+  },
+  "MSFT": {
+   "last": 458.25,
+   "open": 457.87,
+   "prior_close": 458.91
+  },
+  "META": {
+   "last": 731.0600000000001,
+   "open": 735.11,
+   "prior_close": 732.04
+  },
+  "NVDA": {
+   "last": 139.26,
+   "open": 134.02,
+   "prior_close": 134.93
+  },
+  "TSLA": {
+   "last": 394.27,
+   "open": 391.39,
+   "prior_close": 392.16
+  },
+  "AMD": {
+   "last": 477.53000000000003,
+   "open": 470.0,
+   "prior_close": 475.64
+  }
+ },
+ "quotes": [
+  {
+   "contract_id": 953562531,
+   "underlying": "NVDA",
+   "right": "C",
+   "strike": 143.0,
+   "expiry": "20261223",
+   "bid": 0.02,
+   "ask": 0.03,
+   "delta": null
+  },
+  {
+   "contract_id": 953252646,
+   "underlying": "NVDA",
+   "right": "C",
+   "strike": 145.0,
+   "expiry": "20261223",
+   "bid": null,
+   "ask": 0.01,
+   "delta": null
+  },
+  {
+   "contract_id": 953562479,
+   "underlying": "NVDA",
+   "right": "C",
+   "strike": 142.0,
+   "expiry": "20261223",
+   "bid": 0.04,
+   "ask": 0.05,
+   "delta": null
+  },
+  {
+   "contract_id": 953562575,
+   "underlying": "NVDA",
+   "right": "C",
+   "strike": 144.0,
+   "expiry": "20261223",
+   "bid": 0.01,
+   "ask": 0.02,
+   "delta": null
+  }
+ ]
+}
