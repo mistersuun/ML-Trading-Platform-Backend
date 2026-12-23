@@ -1,18 +1,18 @@
 # Y7 Mover sprint: US$1,000 to US$200,000
 
-As of 2026-12-23T14:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
+As of 2026-12-23T15:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
 
 | | Value |
 |---|---:|
 | Equity | **US$939.20** |
 | Status | live |
 | Progress to US$200,000 | 0.47% |
-| US$1,000 in SPY | US$1,015.18 |
+| US$1,000 in SPY | US$1,015.22 |
 | Closed trades | 25 (10 wins) |
 
 ## Last check
 
-- sell NVDA 20261223 142C x62 at 0.04 (stop): P&L -514.60
+- nothing to do
 
 ## Trades
 
