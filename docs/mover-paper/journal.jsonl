@@ -150,3 +150,4 @@
 {"ts": "2026-12-23T13:24", "kind": "fill", "events": ["buy NVDA 20261223 142C x62 at 0.11 (US$722.30); ordered 13:05: NVDA +3.2% (1.1x a typical day)"], "equity": 1351.5, "cash": 731.5, "status": "live", "pending": false}
 {"ts": "2026-12-23T14:05", "kind": "regular", "events": ["sell NVDA 20261223 142C x62 at 0.04 (stop): P&L -514.60"], "equity": 939.2, "cash": 939.2, "status": "live", "pending": false, "bench_value": 1015.18}
 {"ts": "2026-12-23T15:05", "kind": "regular", "events": ["nothing to do"], "equity": 939.2, "cash": 939.2, "status": "live", "pending": false, "bench_value": 1015.22}
+{"ts": "2026-12-23T15:50", "kind": "final", "events": ["nothing to do"], "equity": 939.2, "cash": 939.2, "status": "live", "pending": false, "bench_value": 1016.17}
