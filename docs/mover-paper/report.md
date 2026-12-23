@@ -1,20 +1,18 @@
 # Y7 Mover sprint: US$1,000 to US$200,000
 
-As of 2026-12-23T13:24 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
+As of 2026-12-23T14:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
 
 | | Value |
 |---|---:|
-| Equity | **US$1,351.50** |
+| Equity | **US$939.20** |
 | Status | live |
-| Progress to US$200,000 | 0.68% |
-| US$1,000 in SPY | US$1,013.33 |
-| Closed trades | 24 (10 wins) |
+| Progress to US$200,000 | 0.47% |
+| US$1,000 in SPY | US$1,015.18 |
+| Closed trades | 25 (10 wins) |
 
 ## Last check
 
-- buy NVDA 20261223 142C x62 at 0.11 (US$722.30); ordered 13:05: NVDA +3.2% (1.1x a typical day)
-
-Open: NVDA 20261223 142C x62, entry 0.11 at 2026-12-23T13:24, last bid 0.10.
+- sell NVDA 20261223 142C x62 at 0.04 (stop): P&L -514.60
 
 ## Trades
 
@@ -44,3 +42,4 @@ Open: NVDA 20261223 142C x62, entry 0.11 at 2026-12-23T13:24, last bid 0.10.
 | MSFT 2026-12-18 455C | 51 | MSFT +2.4% (1.4x a typical day) | 12-18T11:24 | 0.41 | 12-18T13:05 | 0.16 | stop | -1,341.30 |
 | MSFT 20261221 467.5C | 25 | MSFT +2.3% (1.4x a typical day) | 12-21T10:25 | 0.57 | 12-21T12:05 | 0.11 | stop | -1,182.50 |
 | AMD 20261223 457.5P | 2 | AMD -7.3% (2.1x a typical day) | 12-22T12:24 | 3.50 | 12-22T15:50 | 1.99 | final check | -304.60 |
+| NVDA 20261223 142C | 62 | NVDA +3.2% (1.1x a typical day) | 12-23T13:24 | 0.11 | 12-23T14:05 | 0.04 | stop | -514.60 |
