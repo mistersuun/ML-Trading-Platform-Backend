@@ -1,0 +1,67 @@
+{
+ "asof": "2026-12-23",
+ "target": "2026-12-24",
+ "made_at": "2026-12-23T22:50:09Z",
+ "calls": [
+  {
+   "symbol": "SPY",
+   "direction": "up",
+   "confidence": 0.56,
+   "reason": "+0.79%, close at 95% of range on the China truce extension despite hot PCE (core 3.4% y/y); size+close base rate 56% (n=230). Target is the Christmas Eve half day (thin, historically mildly positive)."
+  },
+  {
+   "symbol": "QQQ",
+   "direction": "up",
+   "confidence": 0.55,
+   "reason": "+1.21%, close at 96% of range as chips rebounded; base rate 57% (n=227). Target is the Christmas Eve half day (thin, historically mildly positive)."
+  },
+  {
+   "symbol": "NVDA",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "+4.36%, close at 93% of range on the truce extension to July 10; base rate 52% (n=197); export bill still unsigned (deadline about 1-1)."
+  },
+  {
+   "symbol": "AAPL",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "+0.26%, close at 75% of range; base rate 52% (n=267). Target is the Christmas Eve half day (thin, historically mildly positive)."
+  },
+  {
+   "symbol": "MSFT",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "+0.28%, close at 98% of range; base rate 52% (n=139). Target is the Christmas Eve half day (thin, historically mildly positive)."
+  },
+  {
+   "symbol": "AMZN",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "+0.15% to another 20-day closing high, close at 93% of range; base rate 46-49% vs strong market tape - coin flip."
+  },
+  {
+   "symbol": "META",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "-0.25% after +7.7% in five days, mid-range close; base rate 50-55%."
+  },
+  {
+   "symbol": "TSLA",
+   "direction": "down",
+   "confidence": 0.51,
+   "reason": "+0.47%; base rate 48-49% (n=158); deliveries due about 1-2 - coin flip."
+  },
+  {
+   "symbol": "GOOGL",
+   "direction": "up",
+   "confidence": 0.54,
+   "reason": "-0.17%, close at 75% of range; base rate 57% (n=220). Target is the Christmas Eve half day (thin, historically mildly positive)."
+  },
+  {
+   "symbol": "AMD",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "+2.52%, close at 89% of range; base rate 47-51%; truce helps chips, export bill unsigned - coin flip."
+  }
+ ]
+}
