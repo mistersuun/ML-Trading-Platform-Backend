@@ -1,0 +1,58 @@
+{
+ "ts": "2026-12-24T11:05",
+ "kind": "regular",
+ "source": "IBKR real-time snapshots (last, open, change; prior close = last minus change); option quotes 15 minutes delayed (top_status DELAYED).",
+ "prices": {
+  "SPY": {
+   "last": 739.61,
+   "open": 736.64,
+   "prior_close": 734.44
+  },
+  "GOOGL": {
+   "last": 292.09000000000003,
+   "open": 291.44,
+   "prior_close": 289.42
+  },
+  "AMZN": {
+   "last": 273.93,
+   "open": 275.0,
+   "prior_close": 273.24
+  },
+  "QQQ": {
+   "last": 682.73,
+   "open": 679.14,
+   "prior_close": 677.26
+  },
+  "AAPL": {
+   "last": 344.59000000000003,
+   "open": 343.61,
+   "prior_close": 342.43
+  },
+  "MSFT": {
+   "last": 463.83,
+   "open": 465.27,
+   "prior_close": 460.21
+  },
+  "META": {
+   "last": 738.5,
+   "open": 732.15,
+   "prior_close": 730.22
+  },
+  "NVDA": {
+   "last": 143.01,
+   "open": 140.0,
+   "prior_close": 140.81
+  },
+  "TSLA": {
+   "last": 394.61,
+   "open": 399.0,
+   "prior_close": 394.02
+  },
+  "AMD": {
+   "last": 489.99,
+   "open": 485.05,
+   "prior_close": 487.62
+  }
+ },
+ "quotes": []
+}
