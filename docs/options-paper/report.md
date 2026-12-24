@@ -1,12 +1,12 @@
-# Options paper test (as of 2026-12-22)
+# Options paper test (as of 2026-12-23)
 
 Paper only, rules in `PREREG.md` (frozen 2026-10-15). Inception 2026-10-14. Fills at ask/bid plus US$0.65 per contract; positions marked at mid. Not advice.
 
 | Book | Start | Equity | Return | Benchmark | Bench value | Open | Closed |
 |---|---:|---:|---:|---|---:|---:|---:|
-| Book L: $500 lottery (buys calls/puts on QQQ/SPY) | $500 | $267.75 | -46.45% | QQQ buy-and-hold | $459.01 | 1 | 2 |
-| Book P: SPY cash-secured put writer | $100,000 | $100,426.35 | +0.43% | SPY buy-and-hold | $94,685.55 | 1 | 5 |
-| Book M: $1,000 momentum calls (aggressive group, from 2026-10-16) | $1,000 | $204.55 | -79.55% | QQQ buy-and-hold | $942.79 | 2 | 5 |
+| Book L: $500 lottery (buys calls/puts on QQQ/SPY) | $500 | $275.25 | -44.95% | QQQ buy-and-hold | $464.54 | 1 | 2 |
+| Book P: SPY cash-secured put writer | $100,000 | $100,590.35 | +0.59% | SPY buy-and-hold | $95,431.39 | 1 | 5 |
+| Book M: $1,000 momentum calls (aggressive group, from 2026-10-16) | $1,000 | $181.55 | -81.84% | QQQ buy-and-hold | $954.16 | 2 | 5 |
 
 ## Book L: $500 lottery (buys calls/puts on QQQ/SPY)
 
@@ -14,7 +14,7 @@ Open:
 
 | Contract | Qty | Side | Entry | Entry date | Mark |
 |---|---:|---|---:|---|---:|
-| QQQ 2027-01-22 735C | 1 | long | 0.72 | 2026-12-21 | 0.39 |
+| QQQ 2027-01-22 735C | 1 | long | 0.72 | 2026-12-21 | 0.47 |
 
 Closed trades: 2, win rate 0%, total P&L -198.60, average loss -99.30
 
@@ -29,7 +29,7 @@ Open:
 
 | Contract | Qty | Side | Entry | Entry date | Mark |
 |---|---:|---|---:|---|---:|
-| SPY 2027-01-29 700P | 1 | short | 4.96 | 2026-12-21 | 5.45 |
+| SPY 2027-01-29 700P | 1 | short | 4.96 | 2026-12-21 | 3.81 |
 
 Closed trades: 5, win rate 80%, total P&L +475.50, average win +331.45, average loss -850.30
 
@@ -47,8 +47,8 @@ Open:
 
 | Contract | Qty | Side | Entry | Entry date | Mark |
 |---|---:|---|---:|---|---:|
-| XOM 2027-03-19 185C | 1 | long | 0.76 | 2026-12-14 | 1.29 |
-| KO 2027-03-19 110C | 2 | long | 0.26 | 2026-12-17 | 0.21 |
+| XOM 2027-03-19 185C | 1 | long | 0.76 | 2026-12-14 | 1.10 |
+| KO 2027-03-19 110C | 2 | long | 0.26 | 2026-12-17 | 0.20 |
 
 Closed trades: 5, win rate 0%, total P&L -837.50, average loss -167.50
 
@@ -62,6 +62,7 @@ Closed trades: 5, win rate 0%, total P&L -837.50, average loss -167.50
 
 ## Session log
 
+- **2026-12-23** L $275.25, P $100,590.35, M $181.55. no action
 - **2026-12-22** L $267.75, P $100,426.35, M $204.55. no action
 - **2026-12-21** L $299.25, P $100,472.35, M $160.05. L: buy QQQ 2027-01-22 735C x1 at 0.72 (delta 0.05207545942528777); P: close SPY 2027-01-22 680P x1 at 2.25 (take profit (50% of credit)), P&L +296.70; P: sell SPY 2027-01-29 700P x1 at 4.96 (delta -0.19943727130887604)
 - **2026-12-18** L $301.40, P $100,413.15, M $178.05. no action
@@ -76,6 +77,5 @@ Closed trades: 5, win rate 0%, total P&L -837.50, average loss -167.50
 - **2026-12-01** L $301.40, P $100,910.25, M $162.50. M: no affordable call on AMD, XOM, CVX, MRK, CSCO within US$81.25
 - **2026-11-30** L $301.40, P $100,609.25, M $162.50. M: no affordable call on AMD, XOM, CVX, CSCO, MRK within US$81.25
 - **2026-11-27** L $301.40, P $100,312.25, M $162.50. M: no affordable call on AMD, XOM, CVX, CSCO, MRK within US$81.25
-- **2026-11-25** L $301.40, P $99,651.75, M $162.50. M: close XOM 2027-02-19 195C x1 at 0.28 (stop (-60%)), P&L -59.30; M: no affordable call on AMD, XOM, CVX, CSCO, MRK within US$81.25
 
 Caveats: closing quotes are used for both decision and fill; Book P's collateral earns nothing here (a real account would earn about the T-bill rate); no early assignment or dividends are modelled. Fewer than 30 closed trades per book is an illustration, not evidence.

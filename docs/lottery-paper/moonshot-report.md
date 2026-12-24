@@ -1,6 +1,6 @@
 # Y4 weekly US$700 moonshot ticket
 
-As of 2026-12-22. Paper only; rules frozen in `MOONSHOT.md`. A fresh US$700 every week, all-in on one short-dated call. The question: how often does US$700 become US$1,000,000 (1,429x) in a week?
+As of 2026-12-23. Paper only; rules frozen in `MOONSHOT.md`. A fresh US$700 every week, all-in on one short-dated call. The question: how often does US$700 become US$1,000,000 (1,429x) in a week?
 
 Tickets: 6 (US$4,200 staked); settled 5, returning US$5,696.80. Weeks at 2x or more: 1; 10x or more: 0; US$1M (1,429x): 0.
 
