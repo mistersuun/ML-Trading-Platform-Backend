@@ -1,0 +1,13 @@
+{
+ "asof": "2026-12-24",
+ "made_at": "2026-12-24T22:54:14Z",
+ "decision": "No new trade. Candidates: QQQ 1-8 700C 1.52/1.58, SPY 1-8 725P 2.20/2.27, TSLA 1-8 365P 2.09/2.33. Both analysts advise waiting: any order fills at Monday 12-28's open after a long weekend of export-bill and China headlines, neutral-case EV is about -0.29 to -0.36 per $1 on all three, and the only positive red-team estimate (QQQ call, about +0.10) is smaller than its own error. Plan: reconsider the QQQ 1-8 700C only after a QQQ close above 683.5 with China's response still verbal and an ask of 1.60 or less; the SPY put only after concrete Chinese curbs and a close below 734.8; AMZN only after a close above 275.3 with a tighter spread.",
+ "research": {
+  "news_scout": "Truce extension and AI optimism lifted stocks; the president told NBC about 20 minutes before the close that they will not veto the chip export bill and will sign it, and chips faded. China promises 'resolute countermeasures'; rare-earth curbs under consideration. 10-year about 5.03%, January hike odds 85-86%. Minutes 12-30, ISM ~1-4, CES 1-5, jobs 1-8, CPI 1-13. Waiting called reasonable.",
+  "price_scout": "SPY after a new 20-day closing high with a 0.5%+ gain (n=51 spaced): 1d median -0.03%, 5d +0.35% (73% up), 10d +1.04% (+0.50% on all signals). TSLA after a bottom-10% close on a strong SPY day (n=12-13): 5d median -3.09%, 33% up. Pre-Christmas close to 1-8 (2021-2025): SPY median -0.13%, QQQ -0.84% (1 of 5 up). No strong reason to buy before Monday.",
+  "options_scout": "Implied below 30-day realized on all ten, but realized is inflated by a few big days; SPY IV 5th percentile, TSLA 1st, NVDA 76th. Straddles to 1-8: SPY 1.7%, QQQ 2.5%, TSLA 5.5%. QQQ 700C the only tight quote within the limit.",
+  "best_case": "Take none. Simulated EV per $1, assumed-favourable / neutral: QQQ call +0.15 / -0.36, SPY put +0.11 / -0.29, TSLA put +0.05 / -0.36.",
+  "red_team": "No trade: wait. QQQ call survives narrowly on price (POP 17%, EV about +0.10, seasonality 0 of 5); SPY put refuted (POP 12%, EV about -0.30); TSLA put narrowly refuted (POP 15%, EV about -0.05, 10% spread)."
+ },
+ "actions": []
+}
