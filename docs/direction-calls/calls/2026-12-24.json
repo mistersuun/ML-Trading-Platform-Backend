@@ -1,0 +1,67 @@
+{
+ "asof": "2026-12-24",
+ "target": "2026-12-28",
+ "made_at": "2026-12-24T22:49:51Z",
+ "calls": [
+  {
+   "symbol": "SPY",
+   "direction": "up",
+   "confidence": 0.56,
+   "reason": "+0.79% to a new 20-day closing high, close at 94% of a half-day range; size+close base rate 56% (n=248); Santa-rally window. Target is Monday 12-28 after the long Christmas weekend."
+  },
+  {
+   "symbol": "QQQ",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "+0.53% but faded to 46% of range as chips slipped after the president said they will sign the chip export bill; base rate 49-53%. Target is Monday 12-28 after the long Christmas weekend."
+  },
+  {
+   "symbol": "NVDA",
+   "direction": "down",
+   "confidence": 0.51,
+   "reason": "+0.72%, mid-range close; base rate 53-55% up, offset by the president saying they will sign the export bill (China retaliation risk) - coin flip."
+  },
+  {
+   "symbol": "AAPL",
+   "direction": "up",
+   "confidence": 0.53,
+   "reason": "+0.95%, close at 95% of range; base rate 53% (n=191). Target is Monday 12-28 after the long Christmas weekend."
+  },
+  {
+   "symbol": "MSFT",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "+1.40%, close at 94% of range; base rate 51% (n=211); rotation from chips to software."
+  },
+  {
+   "symbol": "AMZN",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "+0.35% to another 20-day closing high but mid-range close below 275.3; base rate 51% (n=215)."
+  },
+  {
+   "symbol": "META",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "+0.91% to a 20-day closing high, mid-range close; base rate 53% (n=193)."
+  },
+  {
+   "symbol": "TSLA",
+   "direction": "down",
+   "confidence": 0.54,
+   "reason": "-0.13%, close at 8% of range after opening near 399; base rate 40% up (n=130), 46% by size; deliveries due about 1-2."
+  },
+  {
+   "symbol": "GOOGL",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "+1.21%, close at 77% of range; base rate 52% (n=296)."
+  },
+  {
+   "symbol": "AMD",
+   "direction": "down",
+   "confidence": 0.52,
+   "reason": "-1.34% against a rising market, close at 22% of range; base rate 49% (n=250); export bill to be signed."
+  }
+ ]
+}
