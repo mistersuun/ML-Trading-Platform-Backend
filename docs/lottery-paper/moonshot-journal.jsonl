@@ -7,3 +7,5 @@
 {"asof": "2026-12-14", "events": ["buy PLTR 2026-12-18 182.5C x2 at 3.20 (US$641.30; US$58.70 unspent)"]}
 {"asof": "2026-12-18", "events": ["settle PLTR 2026-12-18 182.5C x2 at 21.76 (PLTR 204.26): US$700 -> US$4,409.40 (6.30x)"]}
 {"asof": "2026-12-21", "events": ["buy SMCI 2026-12-24 28C x42 at 0.16 (US$699.30; US$0.70 unspent)"]}
+{"asof": "2026-12-24", "events": ["cannot settle SMCI 2026-12-24 28C: no close for 2026-12-24"]}
+{"asof": "2026-12-24", "events": ["settle SMCI 2026-12-24 28C x42 at 0.00 (SMCI 27.68): US$700 -> US$0.70 (0.00x)"]}
