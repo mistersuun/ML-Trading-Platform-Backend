@@ -1,0 +1,13 @@
+{
+ "asof": "2026-12-23",
+ "made_at": "2026-12-24T15:06:06Z",
+ "decision": "No new trade, by default rather than by judgment. The three scouts reported on Wednesday evening and three candidates were drafted (SPY 1-15 755C 1.86/1.90, NVDA 1-8 150C 2.00/2.35, SPY 1-8 715P 2.05/2.11), but both analysts stopped at a usage limit before writing their memos and no decision was made before Thursday 12-24's 09:30 open. This record was written after that open, so no order is entered (never back-fill).",
+ "research": {
+  "news_scout": "Core PCE 3.4% y/y (3.3% expected), +0.2% m/m; stocks rallied anyway and the US-China truce was extended to 7-10-2027. Export bill presented 12-21, deadline about 1-1, prediction markets lean to a veto on thin volume. 10-year about 5.03%, January hike odds 83-85%. Minutes 12-30, CES 1-5, jobs 1-8, CPI 1-13. Passing called defensible.",
+  "price_scout": "No statistical edge: SPY after similar strong closes (n=65 spaced) 5d median -0.11%, 48% up; NVDA after a 4%+ rise following a 4%+ fall (n=12) 5d median -1.59%, 33% up. SPY realized vol fell over the holidays in 4 of 5 years. AMZN 273.24, still below the 275.3 trigger.",
+  "options_scout": "Implied below 30-day realized on all ten; SPY IV 12.1% (11th percentile), NVDA 79th. Best value SPY 1-15 755C at 1.90 (break-even +3.06%); AMZN and NVDA spreads wide.",
+  "best_case": "Not completed (usage limit).",
+  "red_team": "Not completed (usage limit)."
+ },
+ "actions": []
+}
