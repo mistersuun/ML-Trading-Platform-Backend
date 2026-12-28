@@ -1,12 +1,12 @@
-# Options paper test (as of 2026-12-24)
+# Options paper test (as of 2026-12-28)
 
 Paper only, rules in `PREREG.md` (frozen 2026-10-15). Inception 2026-10-14. Fills at ask/bid plus US$0.65 per contract; positions marked at mid. Not advice.
 
 | Book | Start | Equity | Return | Benchmark | Bench value | Open | Closed |
 |---|---:|---:|---:|---|---:|---:|---:|
-| Book L: $500 lottery (buys calls/puts on QQQ/SPY) | $500 | $263.10 | -47.38% | QQQ buy-and-hold | $467.00 | 2 | 2 |
-| Book P: SPY cash-secured put writer | $100,000 | $100,671.35 | +0.67% | SPY buy-and-hold | $96,183.73 | 1 | 5 |
-| Book M: $1,000 momentum calls (aggressive group, from 2026-10-16) | $1,000 | $200.55 | -79.94% | QQQ buy-and-hold | $959.20 | 2 | 5 |
+| Book L: $500 lottery (buys calls/puts on QQQ/SPY) | $500 | $225.45 | -54.91% | QQQ buy-and-hold | $465.51 | 1 | 3 |
+| Book P: SPY cash-secured put writer | $100,000 | $100,708.85 | +0.71% | SPY buy-and-hold | $95,969.33 | 1 | 5 |
+| Book M: $1,000 momentum calls (aggressive group, from 2026-10-16) | $1,000 | $212.05 | -78.79% | QQQ buy-and-hold | $956.14 | 2 | 5 |
 
 ## Book L: $500 lottery (buys calls/puts on QQQ/SPY)
 
@@ -14,15 +14,15 @@ Open:
 
 | Contract | Qty | Side | Entry | Entry date | Mark |
 |---|---:|---|---:|---|---:|
-| QQQ 2027-01-22 735C | 1 | long | 0.72 | 2026-12-21 | 0.37 |
-| SPY 2027-01-22 771C | 1 | long | 0.77 | 2026-12-24 | 0.75 |
+| SPY 2027-01-22 771C | 1 | long | 0.77 | 2026-12-24 | 0.51 |
 
-Closed trades: 2, win rate 0%, total P&L -198.60, average loss -99.30
+Closed trades: 3, win rate 0%, total P&L -247.90, average loss -82.63
 
 | Contract | Qty | Entry | Exit | Dates | Reason | P&L |
 |---|---:|---:|---:|---|---|---:|
 | QQQ 2026-11-20 570P | 1 | 1.35 | 0.43 | 2026-10-22 to 2026-10-28 | stop (-60%) | -93.30 |
 | SPY 2026-11-20 665P | 1 | 1.36 | 0.32 | 2026-10-23 to 2026-11-04 | stop (-60%) | -105.30 |
+| QQQ 2027-01-22 735C | 1 | 0.72 | 0.24 | 2026-12-21 to 2026-12-28 | stop (-60%) | -49.30 |
 
 ## Book P: SPY cash-secured put writer
 
@@ -30,7 +30,7 @@ Open:
 
 | Contract | Qty | Side | Entry | Entry date | Mark |
 |---|---:|---|---:|---|---:|
-| SPY 2027-01-29 700P | 1 | short | 4.96 | 2026-12-21 | 3.00 |
+| SPY 2027-01-29 700P | 1 | short | 4.96 | 2026-12-21 | 2.62 |
 
 Closed trades: 5, win rate 80%, total P&L +475.50, average win +331.45, average loss -850.30
 
@@ -48,8 +48,8 @@ Open:
 
 | Contract | Qty | Side | Entry | Entry date | Mark |
 |---|---:|---|---:|---|---:|
-| XOM 2027-03-19 185C | 1 | long | 0.76 | 2026-12-14 | 1.25 |
-| KO 2027-03-19 110C | 2 | long | 0.26 | 2026-12-17 | 0.21 |
+| XOM 2027-03-19 185C | 1 | long | 0.76 | 2026-12-14 | 1.32 |
+| KO 2027-03-19 110C | 2 | long | 0.26 | 2026-12-17 | 0.23 |
 
 Closed trades: 5, win rate 0%, total P&L -837.50, average loss -167.50
 
@@ -63,6 +63,7 @@ Closed trades: 5, win rate 0%, total P&L -837.50, average loss -167.50
 
 ## Session log
 
+- **2026-12-28** L $225.45, P $100,708.85, M $212.05. L: close QQQ 2027-01-22 735C x1 at 0.24 (stop (-60%)), P&L -49.30
 - **2026-12-24** L $263.10, P $100,671.35, M $200.55. L: buy SPY 2027-01-22 771C x1 at 0.77 (delta 0.0822988307926328)
 - **2026-12-23** L $275.25, P $100,590.35, M $181.55. no action
 - **2026-12-22** L $267.75, P $100,426.35, M $204.55. no action
@@ -77,6 +78,5 @@ Closed trades: 5, win rate 0%, total P&L -837.50, average loss -167.50
 - **2026-12-08** L $301.40, P $100,601.75, M $162.50. M: no affordable call on AMD, MRK, XOM, CVX, JNJ within US$81.25
 - **2026-12-03** L $301.40, P $100,982.75, M $162.50. M: no affordable call on AMD, XOM, CVX, MRK, LLY within US$81.25
 - **2026-12-01** L $301.40, P $100,910.25, M $162.50. M: no affordable call on AMD, XOM, CVX, MRK, CSCO within US$81.25
-- **2026-11-30** L $301.40, P $100,609.25, M $162.50. M: no affordable call on AMD, XOM, CVX, CSCO, MRK within US$81.25
 
 Caveats: closing quotes are used for both decision and fill; Book P's collateral earns nothing here (a real account would earn about the T-bill rate); no early assignment or dividends are modelled. Fewer than 30 closed trades per book is an illustration, not evidence.

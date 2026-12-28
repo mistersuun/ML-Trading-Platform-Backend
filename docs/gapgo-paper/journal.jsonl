@@ -47,3 +47,4 @@
 {"date": "2026-12-22", "candidates": [], "pnl": 0}
 {"date": "2026-12-23", "candidates": [], "pnl": 0}
 {"date": "2026-12-24", "candidates": [{"symbol": "HOOD", "gap": 0.0449, "prev_close": 75.76, "adv_shares": 12610644.4, "adv_dollar": 890997625, "result": {"trade": false, "reason": "5-minute bars missing"}}], "pnl": 0}
+{"date": "2026-12-28", "candidates": [], "pnl": 0}

@@ -1,6 +1,6 @@
 {
   "inception": "2026-10-14",
-  "last_asof": "2026-12-24",
+  "last_asof": "2026-12-28",
   "bench_start": {
     "L": 728.95,
     "P": 769.6,
@@ -9,20 +9,8 @@
   "books": {
     "L": {
       "start": 500.0,
-      "cash": 151.10000000000002,
+      "cash": 174.45000000000002,
       "positions": [
-        {
-          "contract_id": 952358610,
-          "underlying": "QQQ",
-          "right": "C",
-          "strike": 735.0,
-          "expiry": "2027-01-22",
-          "qty": 1,
-          "side": "long",
-          "entry_price": 0.72,
-          "entry_date": "2026-12-21",
-          "last_mid": 0.37
-        },
         {
           "contract_id": 952374095,
           "underlying": "SPY",
@@ -33,7 +21,7 @@
           "side": "long",
           "entry_price": 0.77,
           "entry_date": "2026-12-24",
-          "last_mid": 0.75
+          "last_mid": 0.51
         }
       ],
       "closed": [
@@ -68,6 +56,22 @@
           "exit_date": "2026-11-04",
           "reason": "stop (-60%)",
           "pnl": -105.3
+        },
+        {
+          "contract_id": 952358610,
+          "underlying": "QQQ",
+          "right": "C",
+          "strike": 735.0,
+          "expiry": "2027-01-22",
+          "qty": 1,
+          "side": "long",
+          "entry_price": 0.72,
+          "entry_date": "2026-12-21",
+          "last_mid": 0.245,
+          "exit_price": 0.24,
+          "exit_date": "2026-12-28",
+          "reason": "stop (-60%)",
+          "pnl": -49.3
         }
       ]
     },
@@ -85,7 +89,7 @@
           "side": "short",
           "entry_price": 4.96,
           "entry_date": "2026-12-21",
-          "last_mid": 2.995
+          "last_mid": 2.62
         }
       ],
       "closed": [
@@ -185,7 +189,7 @@
           "side": "long",
           "entry_price": 0.76,
           "entry_date": "2026-12-14",
-          "last_mid": 1.25
+          "last_mid": 1.325
         },
         {
           "contract_id": 856787004,
@@ -197,7 +201,7 @@
           "side": "long",
           "entry_price": 0.26,
           "entry_date": "2026-12-17",
-          "last_mid": 0.215
+          "last_mid": 0.235
         }
       ],
       "closed": [

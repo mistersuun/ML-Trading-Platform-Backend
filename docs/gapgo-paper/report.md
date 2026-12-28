@@ -1,4 +1,4 @@
-# Gap-and-go day-trading paper account (as of 2026-12-24)
+# Gap-and-go day-trading paper account (as of 2026-12-28)
 
 Paper only, US$5,000 start, rules in `PREREG.md` (frozen 2026-10-16). Forward record from 2026-10-16. Equity **US$5,092.46** (+1.85%).
 
@@ -34,6 +34,7 @@ Paper only, US$5,000 start, rules in `PREREG.md` (frozen 2026-10-16). Forward re
 
 ## Session log (latest first)
 
+- **2026-12-28** P&L +0.00. no gap candidates
 - **2026-12-24** P&L +0.00. HOOD +4.5% (5-minute bars missing)
 - **2026-12-23** P&L +0.00. no gap candidates
 - **2026-12-22** P&L +0.00. no gap candidates
@@ -48,6 +49,5 @@ Paper only, US$5,000 start, rules in `PREREG.md` (frozen 2026-10-16). Forward re
 - **2026-12-09** P&L +63.78. CHWY +20.1% (trade), MSTR +5.0% (trade), COIN +4.9% (daily trade limit reached)
 - **2026-12-08** P&L +0.00. no gap candidates
 - **2026-12-07** P&L -53.82. RBLX +10.5% (no breakout above the first bar's high by 10:30), SHOP +5.2% (trade)
-- **2026-12-04** P&L +0.00. TTD +10.0% (first 5-minute bar not green)
 
 Costs: 10 bp slippage per side, US$0.005 per share (US$1 minimum). The scan uses a fixed universe of about 130 liquid US stocks, not a full-market scanner, so it misses small-cap gappers.

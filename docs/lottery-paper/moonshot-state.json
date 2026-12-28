@@ -109,7 +109,22 @@
    "underlying_close": 27.68,
    "proceeds": 0.7,
    "multiple": 0.001
+  },
+  {
+   "week_of": "2026-12-28",
+   "label": "MSTR 2026-12-31 66C",
+   "symbol": "MSTR",
+   "ret5": 0.0752,
+   "spot": 63.6,
+   "strike": 66.0,
+   "expiry": "2026-12-31",
+   "contract_id": 954691288,
+   "qty": 5,
+   "entry": 1.19,
+   "cost": 598.25,
+   "unspent": 101.75,
+   "settled": false
   }
  ],
- "last_asof": "2026-12-24"
+ "last_asof": "2026-12-28"
 }

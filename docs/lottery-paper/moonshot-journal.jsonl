@@ -9,3 +9,4 @@
 {"asof": "2026-12-21", "events": ["buy SMCI 2026-12-24 28C x42 at 0.16 (US$699.30; US$0.70 unspent)"]}
 {"asof": "2026-12-24", "events": ["cannot settle SMCI 2026-12-24 28C: no close for 2026-12-24"]}
 {"asof": "2026-12-24", "events": ["settle SMCI 2026-12-24 28C x42 at 0.00 (SMCI 27.68): US$700 -> US$0.70 (0.00x)"]}
+{"asof": "2026-12-28", "events": ["buy MSTR 2026-12-31 66C x5 at 1.19 (US$598.25; US$101.75 unspent)"]}

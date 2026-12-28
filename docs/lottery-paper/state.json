@@ -1,24 +1,24 @@
 {
  "inception": "2026-11-13",
- "last_asof": "2026-12-24",
+ "last_asof": "2026-12-28",
  "bench": {
   "spy_start": 754.37
  },
  "accounts": {
   "Y1": {
-   "cash": 1193.4000000000067,
+   "cash": 1012.1000000000067,
    "positions": [
     {
-     "contract_id": 955256862,
-     "label": "SPY 2026-12-28 743C",
+     "contract_id": 955603413,
+     "label": "SPY 2026-12-29 741C",
      "right": "C",
-     "strike": 743.0,
-     "expiry": "2026-12-28",
-     "qty": 5,
-     "entry": 0.55,
-     "entry_date": "2026-12-24",
-     "spy_entry": 740.23,
-     "cost": 278.25
+     "strike": 741.0,
+     "expiry": "2026-12-29",
+     "qty": 2,
+     "entry": 0.9,
+     "entry_date": "2026-12-28",
+     "spy_entry": 738.58,
+     "cost": 181.3
     }
    ],
    "trades": [
@@ -197,24 +197,40 @@
      "settle": 3.23,
      "spy_close": 740.23,
      "pnl": 503.4
-    }
-   ],
-   "busted": false
-  },
-  "Y2": {
-   "cash": 7509.800000000061,
-   "positions": [
+    },
     {
      "contract_id": 955256862,
      "label": "SPY 2026-12-28 743C",
      "right": "C",
      "strike": 743.0,
      "expiry": "2026-12-28",
-     "qty": 33,
+     "qty": 5,
      "entry": 0.55,
      "entry_date": "2026-12-24",
      "spy_entry": 740.23,
-     "cost": 1836.45
+     "cost": 278.25,
+     "exit_date": "2026-12-28",
+     "settle": 0.0,
+     "spy_close": 738.58,
+     "pnl": -278.25
+    }
+   ],
+   "busted": false
+  },
+  "Y2": {
+   "cash": 6059.4000000000615,
+   "positions": [
+    {
+     "contract_id": 955603413,
+     "label": "SPY 2026-12-29 741C",
+     "right": "C",
+     "strike": 741.0,
+     "expiry": "2026-12-29",
+     "qty": 16,
+     "entry": 0.9,
+     "entry_date": "2026-12-28",
+     "spy_entry": 738.58,
+     "cost": 1450.4
     }
    ],
    "trades": [
@@ -601,6 +617,22 @@
      "settle": 3.23,
      "spy_close": 740.23,
      "pnl": 3775.5
+    },
+    {
+     "contract_id": 955256862,
+     "label": "SPY 2026-12-28 743C",
+     "right": "C",
+     "strike": 743.0,
+     "expiry": "2026-12-28",
+     "qty": 33,
+     "entry": 0.55,
+     "entry_date": "2026-12-24",
+     "spy_entry": 740.23,
+     "cost": 1836.45,
+     "exit_date": "2026-12-28",
+     "settle": 0.0,
+     "spy_close": 738.58,
+     "pnl": -1836.45
     }
    ],
    "busted": false
