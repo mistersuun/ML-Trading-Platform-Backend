@@ -1,0 +1,13 @@
+{
+ "asof": "2026-12-28",
+ "made_at": "2026-12-28T22:57:59Z",
+ "decision": "No new trade. Candidates: SPY 1-8 725P 1.86/1.91, QQQ 1-8 696C 1.57/1.66, AMZN 1-8 282.5C 1.57/1.91. None met the desk's own entry condition, so no red team was run; the best-case analyst also says take none (at market volatility all three lose, EV -0.09 to -0.20 per $1). Plan unchanged: QQQ 1-8 700C (now 0.95/1.00) only after a QQQ close above 683.5 with China's response still verbal; the SPY put only after concrete Chinese curbs and a close below 734.8; AMZN only after a close above 275.3 with a tighter spread.",
+ "research": {
+  "news_scout": "Modest fall on US strikes on Cuba and the export bill, which is now to become law unsigned about 1-1; chips recovered from early losses. No concrete Chinese measure found. Minutes 12-30, TSLA deliveries ~1-2, ISM ~1-4, jobs 1-8, China's rare-earth pause ends 1-10 unless extended, CPI 1-13. No trade justified on the news alone.",
+  "price_scout": "SPY after a 0.4%+ gap down closing in the top 20% of its range (n=41 spaced): 1d median +0.12%, 5d +1.06% (61% up; raw +0.50%), no 10d edge. Third-last session to 1-8 (5 years): SPY -0.40%, QQQ -1.40%, TSLA -5.45%. AMZN cleanest trend but not broken out.",
+  "options_scout": "IV percentiles (52w): SPY 12, QQQ 8, AMZN 6, TSLA 37, NVDA 92. Straddles to 1-8: SPY 1.6%, QQQ 2.3%, AMZN 3.6%, TSLA 5.2%. TSLA, AMD and GOOGL cheap strikes have wide spreads.",
+  "best_case": "Take none. Simulated EV per $1, best case / market case: SPY put +0.11 / -0.09, QQQ call +0.22 / -0.12 (rests on a drift the year-end history disputes), AMZN call +0.06 / -0.20.",
+  "red_team": "Not run: no candidate survived its own entry test."
+ },
+ "actions": []
+}
