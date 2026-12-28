@@ -1,0 +1,67 @@
+{
+ "asof": "2026-12-28",
+ "target": "2026-12-29",
+ "made_at": "2026-12-28T22:49:32Z",
+ "calls": [
+  {
+   "symbol": "SPY",
+   "direction": "up",
+   "confidence": 0.55,
+   "reason": "-0.22% but recovered from the opening gap to close at 88% of range; size+close base rate 57% (n=141); year-end window."
+  },
+  {
+   "symbol": "QQQ",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "-0.32%, close at 90% of range after a gap down; base rate 48-51%, a coin flip; chips recovered late."
+  },
+  {
+   "symbol": "NVDA",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "Flat after opening 2.3% lower, close at 90% of range; base rate 53% (n=144); export bill now set to become law without a signature, known news."
+  },
+  {
+   "symbol": "AAPL",
+   "direction": "up",
+   "confidence": 0.53,
+   "reason": "-0.55%, close at 20% of range; base rate 55% (n=233)."
+  },
+  {
+   "symbol": "MSFT",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "-0.62%, close at 39% of range; base rate 51% (n=262), a coin flip."
+  },
+  {
+   "symbol": "AMZN",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "-0.06%, held near its 20-day high, close at 70% of range; still below 275.3; base rate 50% (n=201)."
+  },
+  {
+   "symbol": "META",
+   "direction": "down",
+   "confidence": 0.53,
+   "reason": "-1.06%, stretched after a strong month; base rate 45% up (n=129)."
+  },
+  {
+   "symbol": "TSLA",
+   "direction": "down",
+   "confidence": 0.52,
+   "reason": "-1.95%, second weak day; deliveries due about 1-2 with a high bar; base rate 49-51%."
+  },
+  {
+   "symbol": "GOOGL",
+   "direction": "up",
+   "confidence": 0.54,
+   "reason": "-0.94% but close at 76% of range; base rate 56% (n=135)."
+  },
+  {
+   "symbol": "AMD",
+   "direction": "down",
+   "confidence": 0.52,
+   "reason": "+0.63%, close at 87% of range; base rate 46% up (n=185); China retaliation risk."
+  }
+ ]
+}
