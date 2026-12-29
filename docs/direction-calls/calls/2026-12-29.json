@@ -1,0 +1,67 @@
+{
+ "asof": "2026-12-29",
+ "target": "2026-12-30",
+ "made_at": "2026-12-29T22:49:37Z",
+ "calls": [
+  {
+   "symbol": "SPY",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "-0.31%, mid-range close; base rate 50-54%; Fed minutes tomorrow with yields rising; slight upward drift only."
+  },
+  {
+   "symbol": "QQQ",
+   "direction": "up",
+   "confidence": 0.53,
+   "reason": "-0.58%, close at 24% of range; size+close base rate 56% (n=219); minutes and AI worries cap confidence."
+  },
+  {
+   "symbol": "NVDA",
+   "direction": "down",
+   "confidence": 0.51,
+   "reason": "-1.23%, close at 20% of range; base rate 50%; chip weakness led by Micron and the export law taking effect 1-1."
+  },
+  {
+   "symbol": "AAPL",
+   "direction": "up",
+   "confidence": 0.53,
+   "reason": "-0.10%, mid-range; base rate 54-55%."
+  },
+  {
+   "symbol": "MSFT",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "-0.41%, close at 41% of range; base rate 52%, a coin flip."
+  },
+  {
+   "symbol": "AMZN",
+   "direction": "down",
+   "confidence": 0.51,
+   "reason": "-0.02%, held at its 20-day high; base rate 49% up."
+  },
+  {
+   "symbol": "META",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "-0.97%, second weak day, close at 28% of range; base rate 53% (n=251)."
+  },
+  {
+   "symbol": "TSLA",
+   "direction": "down",
+   "confidence": 0.54,
+   "reason": "-0.41%, close at 19% of range; base rate 45% up (n=202); deliveries about 1-2 with a high bar."
+  },
+  {
+   "symbol": "GOOGL",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "-1.59% on the stolen Gemini model code; base rate 51%, a coin flip after a two-day fall."
+  },
+  {
+   "symbol": "AMD",
+   "direction": "down",
+   "confidence": 0.51,
+   "reason": "-1.48%, close at 26% of range; base rate 50%; chips weak, China retaliation risk."
+  }
+ ]
+}
