@@ -1,6 +1,6 @@
 {
   "inception": "2026-10-14",
-  "last_asof": "2026-12-28",
+  "last_asof": "2026-12-29",
   "bench_start": {
     "L": 728.95,
     "P": 769.6,
@@ -9,21 +9,8 @@
   "books": {
     "L": {
       "start": 500.0,
-      "cash": 174.45000000000002,
-      "positions": [
-        {
-          "contract_id": 952374095,
-          "underlying": "SPY",
-          "right": "C",
-          "strike": 771.0,
-          "expiry": "2027-01-22",
-          "qty": 1,
-          "side": "long",
-          "entry_price": 0.77,
-          "entry_date": "2026-12-24",
-          "last_mid": 0.51
-        }
-      ],
+      "cash": 203.8,
+      "positions": [],
       "closed": [
         {
           "contract_id": 900733218,
@@ -72,6 +59,22 @@
           "exit_date": "2026-12-28",
           "reason": "stop (-60%)",
           "pnl": -49.3
+        },
+        {
+          "contract_id": 952374095,
+          "underlying": "SPY",
+          "right": "C",
+          "strike": 771.0,
+          "expiry": "2027-01-22",
+          "qty": 1,
+          "side": "long",
+          "entry_price": 0.77,
+          "entry_date": "2026-12-24",
+          "last_mid": 0.31,
+          "exit_price": 0.3,
+          "exit_date": "2026-12-29",
+          "reason": "stop (-60%)",
+          "pnl": -48.3
         }
       ]
     },
@@ -89,7 +92,7 @@
           "side": "short",
           "entry_price": 4.96,
           "entry_date": "2026-12-21",
-          "last_mid": 2.62
+          "last_mid": 2.785
         }
       ],
       "closed": [
@@ -189,7 +192,7 @@
           "side": "long",
           "entry_price": 0.76,
           "entry_date": "2026-12-14",
-          "last_mid": 1.325
+          "last_mid": 1.655
         },
         {
           "contract_id": 856787004,
@@ -201,7 +204,7 @@
           "side": "long",
           "entry_price": 0.26,
           "entry_date": "2026-12-17",
-          "last_mid": 0.235
+          "last_mid": 0.24
         }
       ],
       "closed": [

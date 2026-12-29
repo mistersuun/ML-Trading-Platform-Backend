@@ -1,11 +1,12 @@
-# Gap-and-go day-trading paper account (as of 2026-12-28)
+# Gap-and-go day-trading paper account (as of 2026-12-29)
 
-Paper only, US$5,000 start, rules in `PREREG.md` (frozen 2026-10-16). Forward record from 2026-10-16. Equity **US$5,092.46** (+1.85%).
+Paper only, US$5,000 start, rules in `PREREG.md` (frozen 2026-10-16). Forward record from 2026-10-16. Equity **US$5,040.41** (+0.81%).
 
-37 trades, win rate 51%, mean +0.05R (t = 0.36), total P&L +92.46, max drawdown -5.6%
+38 trades, win rate 50%, mean +0.03R (t = 0.18), total P&L +40.41, max drawdown -5.6%
 
 | Date | Stock | Gap | Entry | Exits | R | P&L |
 |---|---|---:|---:|---|---:|---:|
+| 2026-12-29 | IONQ | +8.2% | 24 @ 33.70 09:35 | 24 @ 31.62 stop 13:40 | -1.02 | -52.05 |
 | 2026-12-21 | OKLO | +4.4% | 38 @ 23.96 09:35 | 38 @ 22.61 stop 10:05 | -1.03 | -53.55 |
 | 2026-12-21 | ASTS | +15.5% | 19 @ 35.05 09:35 | 19 @ 32.38 stop 12:30 | -1.01 | -52.68 |
 | 2026-12-17 | ARM | +6.5% | 7 @ 187.90 09:35 | 7 @ 192.44 close 15:55 | +0.58 | +29.78 |
@@ -30,10 +31,10 @@ Paper only, US$5,000 start, rules in `PREREG.md` (frozen 2026-10-16). Forward re
 | 2026-11-19 | PDD | +6.4% | 16 @ 85.08 09:35 | 16 @ 85.92 close 15:55 | +0.22 | +11.42 |
 | 2026-11-17 | NKE | +5.1% | 58 @ 40.54 09:35 | 58 @ 39.61 stop 09:35 | -1.07 | -55.95 |
 | 2026-11-11 | ORCL | +5.3% | 20 @ 125.92 09:35 | 20 @ 124.03 stop 09:50 | -0.76 | -39.80 |
-| 2026-11-11 | DELL | +7.8% | 5 @ 368.73 10:05 | 5 @ 373.36 close 15:55 | +0.40 | +21.14 |
 
 ## Session log (latest first)
 
+- **2026-12-29** P&L -52.05. IONQ +8.2% (trade)
 - **2026-12-28** P&L +0.00. no gap candidates
 - **2026-12-24** P&L +0.00. HOOD +4.5% (5-minute bars missing)
 - **2026-12-23** P&L +0.00. no gap candidates
@@ -48,6 +49,5 @@ Paper only, US$5,000 start, rules in `PREREG.md` (frozen 2026-10-16). Forward re
 - **2026-12-10** P&L +0.00. no gap candidates
 - **2026-12-09** P&L +63.78. CHWY +20.1% (trade), MSTR +5.0% (trade), COIN +4.9% (daily trade limit reached)
 - **2026-12-08** P&L +0.00. no gap candidates
-- **2026-12-07** P&L -53.82. RBLX +10.5% (no breakout above the first bar's high by 10:30), SHOP +5.2% (trade)
 
 Costs: 10 bp slippage per side, US$0.005 per share (US$1 minimum). The scan uses a fixed universe of about 130 liquid US stocks, not a full-market scanner, so it misses small-cap gappers.

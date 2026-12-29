@@ -1,7 +1,7 @@
 {
   "inception": "2026-10-16",
-  "last_date": "2026-12-28",
-  "equity": 5092.46,
+  "last_date": "2026-12-29",
+  "equity": 5040.41,
   "trades": [
     {
       "date": "2026-10-26",
@@ -839,6 +839,28 @@
       ],
       "r": -1.03,
       "pnl": -53.55,
+      "fees": 2.0
+    },
+    {
+      "date": "2026-12-29",
+      "symbol": "IONQ",
+      "gap": 0.0818,
+      "trade": true,
+      "shares": 24,
+      "entry": 33.7037,
+      "entry_time": "09:35",
+      "stop": 31.65,
+      "target": 37.811,
+      "exits": [
+        {
+          "shares": 24,
+          "price": 31.6183,
+          "why": "stop",
+          "time": "13:40"
+        }
+      ],
+      "r": -1.022,
+      "pnl": -52.05,
       "fees": 2.0
     }
   ]
