@@ -1,7 +1,17 @@
 {
  "cash": 939.2000000000003,
  "position": null,
- "pending": null,
+ "pending": {
+  "ts": "2026-12-30T13:05",
+  "contract_id": 955248193,
+  "label": "META 20261230 695P",
+  "underlying": "META",
+  "right": "P",
+  "strike": 695.0,
+  "expiry": "20261230",
+  "reason": "META -2.6% (1.1x a typical day)",
+  "seen_ask": 0.09
+ },
  "trades": [
   {
    "contract_id": 943826160,
@@ -485,8 +495,8 @@
   "stopped": false
  },
  "status": "live",
- "last_ts": "2026-12-30T12:05",
+ "last_ts": "2026-12-30T13:05",
  "inception": "2026-11-23T10:13",
  "spy_start": 721.9,
- "bench_last": 1013.38
+ "bench_last": 1011.54
 }
