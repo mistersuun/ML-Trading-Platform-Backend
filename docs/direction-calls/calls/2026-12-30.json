@@ -1,0 +1,67 @@
+{
+ "asof": "2026-12-30",
+ "target": "2026-12-31",
+ "made_at": "2026-12-30T22:49:55Z",
+ "calls": [
+  {
+   "symbol": "SPY",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "-0.90%, third straight fall, close at 27% of range; base rate 53% (n=331); hawkish minutes are out and were largely priced."
+  },
+  {
+   "symbol": "QQQ",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "-0.75%, close at 34% of range; base rate 50-52%; last sessions of the year have tended to be weak."
+  },
+  {
+   "symbol": "NVDA",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "-2.46%, close at 27% of range; base rate 51-54%; small bounce lean against weak chips."
+  },
+  {
+   "symbol": "AAPL",
+   "direction": "down",
+   "confidence": 0.53,
+   "reason": "-1.00%, close at 37% of range; size+close base rate 45% up (n=173)."
+  },
+  {
+   "symbol": "MSFT",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "+0.07% on a weak day, relative strength; base rate 50-52%."
+  },
+  {
+   "symbol": "AMZN",
+   "direction": "down",
+   "confidence": 0.51,
+   "reason": "-0.78%, close at 35% of range; base rate 47-50% up."
+  },
+  {
+   "symbol": "META",
+   "direction": "down",
+   "confidence": 0.52,
+   "reason": "-2.34%, third weak day; base rate 47-50% up (n=205); no news found to explain the fall."
+  },
+  {
+   "symbol": "TSLA",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "+0.86% against a falling market; size+close base rate 52% (n=265); deliveries due about 1-2 with a high bar."
+  },
+  {
+   "symbol": "GOOGL",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "-1.23% for a third fall; base rate 51-52%, a coin flip."
+  },
+  {
+   "symbol": "AMD",
+   "direction": "down",
+   "confidence": 0.51,
+   "reason": "-0.82%, close at 21% of range; base rate 48-49% up."
+  }
+ ]
+}
