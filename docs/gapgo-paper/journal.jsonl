@@ -49,3 +49,4 @@
 {"date": "2026-12-24", "candidates": [{"symbol": "HOOD", "gap": 0.0449, "prev_close": 75.76, "adv_shares": 12610644.4, "adv_dollar": 890997625, "result": {"trade": false, "reason": "5-minute bars missing"}}], "pnl": 0}
 {"date": "2026-12-28", "candidates": [], "pnl": 0}
 {"date": "2026-12-29", "candidates": [{"symbol": "IONQ", "gap": 0.0818, "prev_close": 29.57, "adv_shares": 21144148.7, "adv_dollar": 668617984, "result": {"trade": true, "shares": 24, "entry": 33.7037, "entry_time": "09:35", "stop": 31.65, "target": 37.811, "exits": [{"shares": 24, "price": 31.6183, "why": "stop", "time": "13:40"}], "r": -1.022, "pnl": -52.05, "fees": 2.0}}], "pnl": -52.05}
+{"date": "2026-12-30", "candidates": [], "pnl": 0}

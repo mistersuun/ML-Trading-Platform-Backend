@@ -1,4 +1,4 @@
-# Gap-and-go day-trading paper account (as of 2026-12-29)
+# Gap-and-go day-trading paper account (as of 2026-12-30)
 
 Paper only, US$5,000 start, rules in `PREREG.md` (frozen 2026-10-16). Forward record from 2026-10-16. Equity **US$5,040.41** (+0.81%).
 
@@ -34,6 +34,7 @@ Paper only, US$5,000 start, rules in `PREREG.md` (frozen 2026-10-16). Forward re
 
 ## Session log (latest first)
 
+- **2026-12-30** P&L +0.00. no gap candidates
 - **2026-12-29** P&L -52.05. IONQ +8.2% (trade)
 - **2026-12-28** P&L +0.00. no gap candidates
 - **2026-12-24** P&L +0.00. HOOD +4.5% (5-minute bars missing)
@@ -48,6 +49,5 @@ Paper only, US$5,000 start, rules in `PREREG.md` (frozen 2026-10-16). Forward re
 - **2026-12-11** P&L +94.24. UAL +5.6% (trade), BIDU +4.3% (trade), DAL +4.2% (daily trade limit reached)
 - **2026-12-10** P&L +0.00. no gap candidates
 - **2026-12-09** P&L +63.78. CHWY +20.1% (trade), MSTR +5.0% (trade), COIN +4.9% (daily trade limit reached)
-- **2026-12-08** P&L +0.00. no gap candidates
 
 Costs: 10 bp slippage per side, US$0.005 per share (US$1 minimum). The scan uses a fixed universe of about 130 liquid US stocks, not a full-market scanner, so it misses small-cap gappers.
