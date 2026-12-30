@@ -1,6 +1,6 @@
 {
   "inception": "2026-10-14",
-  "last_asof": "2026-12-29",
+  "last_asof": "2026-12-30",
   "bench_start": {
     "L": 728.95,
     "P": 769.6,
@@ -92,7 +92,7 @@
           "side": "short",
           "entry_price": 4.96,
           "entry_date": "2026-12-21",
-          "last_mid": 2.785
+          "last_mid": 3.805
         }
       ],
       "closed": [
@@ -192,7 +192,7 @@
           "side": "long",
           "entry_price": 0.76,
           "entry_date": "2026-12-14",
-          "last_mid": 1.655
+          "last_mid": 1.49
         },
         {
           "contract_id": 856787004,
@@ -204,7 +204,7 @@
           "side": "long",
           "entry_price": 0.26,
           "entry_date": "2026-12-17",
-          "last_mid": 0.24
+          "last_mid": 0.225
         }
       ],
       "closed": [
