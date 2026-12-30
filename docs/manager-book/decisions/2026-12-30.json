@@ -1,0 +1,13 @@
+{
+ "asof": "2026-12-30",
+ "made_at": "2026-12-30T22:56:33Z",
+ "decision": "No new trade. Candidates: SPY 1-8 743C 1.18/1.22, QQQ 1-15 695C 1.95/2.00 (just over the limit), SPY 1-8 715P 1.82/1.86. None met the desk's own entry condition, so no red team was run; the best-case analyst says take none (central EV per $1 -0.04 to 0.00, no-drift -0.08 to -0.12). SPY closed below 734.8, but no concrete Chinese measure was found, so the put condition is only half met. Plan: a QQQ call after a close above 683.5 with China still verbal; a SPY put after concrete Chinese curbs with SPY still closing below 734.8; AMZN only after a close above 275.3 with a tighter spread.",
+ "research": {
+  "news_scout": "Hawkish December minutes (almost all see further hikes as appropriate), 10-year about 5.06-5.08%, all sectors down; META also weighed by its AI chief's apology. China still verbal; the trade truce was reportedly extended to 7-10-2027, though written rare-earth pause notices expire 1-10. Claims 12-31, closed 1-1, TSLA deliveries about 1-2, ISM 1-5, jobs 1-8, CPI 1-13.",
+  "price_scout": "Three straight down closes within 3% of the 20-day closing high: SPY (n=33) 5d median +0.84% (70% up), QQQ (n=21) +1.68% (76% up). Last session of the year was down for both in all 5 years; TSLA to 1-8 -5.03% (0 of 5 up).",
+  "options_scout": "IV percentiles (52w): SPY 38, QQQ 24, AMZN 20, TSLA 86, META 90. Straddles to 1-8: SPY 1.6%, QQQ 2.4%, AMZN 3.4%, TSLA 5.2%. Tight spreads only in the index options.",
+  "best_case": "Take none. Ranking SPY call, QQQ call, SPY put; central EV per $1 -0.03, 0.00, -0.04.",
+  "red_team": "Not run: no candidate survived its own entry test."
+ },
+ "actions": []
+}
