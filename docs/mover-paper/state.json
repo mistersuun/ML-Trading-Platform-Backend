@@ -13,7 +13,7 @@
   "ordered_ts": "2026-12-30T13:05",
   "entry_ts": "2026-12-30T13:24",
   "cost": 466.0,
-  "mark": 0.11
+  "mark": 0.12
  },
  "pending": null,
  "trades": [
@@ -499,8 +499,8 @@
   "stopped": false
  },
  "status": "live",
- "last_ts": "2026-12-30T14:05",
+ "last_ts": "2026-12-30T15:05",
  "inception": "2026-11-23T10:13",
  "spy_start": 721.9,
- "bench_last": 1009.45
+ "bench_last": 1008.31
 }
