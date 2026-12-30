@@ -1,0 +1,24 @@
+{
+ "ts": "2026-12-30T15:50",
+ "kind": "final",
+ "source": "IBKR real-time snapshots (last, open, change; prior close = last minus change); option quotes 15 minutes delayed (top_status DELAYED).",
+ "prices": {
+  "SPY": {
+   "last": 730.1,
+   "open": 736.4,
+   "prior_close": 736.27
+  }
+ },
+ "quotes": [
+  {
+   "contract_id": 955248193,
+   "underlying": "META",
+   "right": "P",
+   "strike": 695.0,
+   "expiry": "20261230",
+   "bid": 0.01,
+   "ask": 0.04,
+   "delta": null
+  }
+ ]
+}

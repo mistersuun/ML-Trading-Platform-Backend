@@ -1,20 +1,6 @@
 {
- "cash": 473.2000000000003,
- "position": {
-  "contract_id": 955248193,
-  "label": "META 20261230 695P",
-  "underlying": "META",
-  "right": "P",
-  "strike": 695.0,
-  "expiry": "20261230",
-  "reason": "META -2.6% (1.1x a typical day)",
-  "qty": 40,
-  "entry": 0.11,
-  "ordered_ts": "2026-12-30T13:05",
-  "entry_ts": "2026-12-30T13:24",
-  "cost": 466.0,
-  "mark": 0.12
- },
+ "cash": 487.2000000000003,
+ "position": null,
  "pending": null,
  "trades": [
   {
@@ -491,6 +477,25 @@
    "exit_ts": "2026-12-23T14:05",
    "why": "stop",
    "pnl": -514.6
+  },
+  {
+   "contract_id": 955248193,
+   "label": "META 20261230 695P",
+   "underlying": "META",
+   "right": "P",
+   "strike": 695.0,
+   "expiry": "20261230",
+   "reason": "META -2.6% (1.1x a typical day)",
+   "qty": 40,
+   "entry": 0.11,
+   "ordered_ts": "2026-12-30T13:05",
+   "entry_ts": "2026-12-30T13:24",
+   "cost": 466.0,
+   "mark": 0.12,
+   "exit": 0.01,
+   "exit_ts": "2026-12-30T15:50",
+   "why": "final check",
+   "pnl": -452.0
   }
  ],
  "day": {
@@ -499,8 +504,8 @@
   "stopped": false
  },
  "status": "live",
- "last_ts": "2026-12-30T15:05",
+ "last_ts": "2026-12-30T15:50",
  "inception": "2026-11-23T10:13",
  "spy_start": 721.9,
- "bench_last": 1008.31
+ "bench_last": 1011.36
 }

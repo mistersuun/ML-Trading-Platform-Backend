@@ -1,20 +1,18 @@
 # Y7 Mover sprint: US$1,000 to US$200,000
 
-As of 2026-12-30T15:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
+As of 2026-12-30T15:50 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
 
 | | Value |
 |---|---:|
-| Equity | **US$953.20** |
+| Equity | **US$487.20** |
 | Status | live |
-| Progress to US$200,000 | 0.48% |
-| US$1,000 in SPY | US$1,008.31 |
-| Closed trades | 25 (10 wins) |
+| Progress to US$200,000 | 0.24% |
+| US$1,000 in SPY | US$1,011.36 |
+| Closed trades | 26 (10 wins) |
 
 ## Last check
 
-- hold META 20261230 695P x40: bid 0.12 vs entry 0.11
-
-Open: META 20261230 695P x40, entry 0.11 at 2026-12-30T13:24, last bid 0.12.
+- sell META 20261230 695P x40 at 0.01 (final check): P&L -452.00
 
 ## Trades
 
@@ -45,3 +43,4 @@ Open: META 20261230 695P x40, entry 0.11 at 2026-12-30T13:24, last bid 0.12.
 | MSFT 20261221 467.5C | 25 | MSFT +2.3% (1.4x a typical day) | 12-21T10:25 | 0.57 | 12-21T12:05 | 0.11 | stop | -1,182.50 |
 | AMD 20261223 457.5P | 2 | AMD -7.3% (2.1x a typical day) | 12-22T12:24 | 3.50 | 12-22T15:50 | 1.99 | final check | -304.60 |
 | NVDA 20261223 142C | 62 | NVDA +3.2% (1.1x a typical day) | 12-23T13:24 | 0.11 | 12-23T14:05 | 0.04 | stop | -514.60 |
+| META 20261230 695P | 40 | META -2.6% (1.1x a typical day) | 12-30T13:24 | 0.11 | 12-30T15:50 | 0.01 | final check | -452.00 |
