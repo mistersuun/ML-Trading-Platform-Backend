@@ -1,0 +1,67 @@
+{
+ "asof": "2026-12-31",
+ "target": "2027-01-04",
+ "made_at": "2026-12-31T22:49:49Z",
+ "calls": [
+  {
+   "symbol": "SPY",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "-0.85%, fourth straight fall, close at 45% of range; base rate 48-53%; bounce lean against Iran-strike and yield risk over a three-day break."
+  },
+  {
+   "symbol": "QQQ",
+   "direction": "up",
+   "confidence": 0.52,
+   "reason": "-1.06%, fourth fall, close at 44% of range; base rate 53% (n=354)."
+  },
+  {
+   "symbol": "NVDA",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "-1.33%; base rate 50-52%; an analyst event and CES follow within days."
+  },
+  {
+   "symbol": "AAPL",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "-0.78%; base rate 50-53%, close to a coin flip."
+  },
+  {
+   "symbol": "MSFT",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "-1.05%; base rate 51-52%, close to a coin flip."
+  },
+  {
+   "symbol": "AMZN",
+   "direction": "down",
+   "confidence": 0.51,
+   "reason": "-0.67%; base rate 48-50% up; oil and yields weigh on consumer names."
+  },
+  {
+   "symbol": "META",
+   "direction": "up",
+   "confidence": 0.53,
+   "reason": "-0.29%, close at 84% of range after a weak week; base rate 54% (n=512)."
+  },
+  {
+   "symbol": "TSLA",
+   "direction": "down",
+   "confidence": 0.53,
+   "reason": "+0.63%; base rate 47-50% up; deliveries due over the break with a high bar (company consensus 481,871); early January has been weak in recent years."
+  },
+  {
+   "symbol": "GOOGL",
+   "direction": "up",
+   "confidence": 0.53,
+   "reason": "-0.28%, close at 84% of range; base rate 54-55% (n=509)."
+  },
+  {
+   "symbol": "AMD",
+   "direction": "up",
+   "confidence": 0.51,
+   "reason": "-1.41%, mid-range close; base rate 50-51%; CES event on 1-5."
+  }
+ ]
+}
