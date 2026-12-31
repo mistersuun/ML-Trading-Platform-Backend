@@ -1,0 +1,17 @@
+{
+ "ts": "2026-12-31T11:24",
+ "kind": "fill",
+ "source": "IBKR get_price_snapshot (bid_ask, 15 minutes delayed) of the ordered QQQ 2026-12-31 656 put, requested about 19 minutes after the order.",
+ "quotes": [
+  {
+   "contract_id": 927887907,
+   "underlying": "QQQ",
+   "right": "P",
+   "strike": 656.0,
+   "expiry": "20261231",
+   "bid": 0.47,
+   "ask": 0.48,
+   "delta": null
+  }
+ ]
+}
