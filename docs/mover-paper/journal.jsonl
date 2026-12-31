@@ -181,3 +181,4 @@
 {"ts": "2026-12-31T12:05", "kind": "regular", "events": ["hold QQQ 20261231 656P x5: bid 0.54 vs entry 0.48"], "equity": 513.95, "cash": 243.95, "status": "live", "pending": false, "bench_value": 998.88}
 {"ts": "2026-12-31T13:05", "kind": "regular", "events": ["hold QQQ 20261231 656P x5: bid 0.83 vs entry 0.48"], "equity": 658.95, "cash": 243.95, "status": "live", "pending": false, "bench_value": 997.6}
 {"ts": "2026-12-31T14:05", "kind": "regular", "events": ["hold QQQ 20261231 656P x5: bid 0.32 vs entry 0.48"], "equity": 403.95, "cash": 243.95, "status": "live", "pending": false, "bench_value": 998.82}
+{"ts": "2026-12-31T15:05", "kind": "regular", "events": ["sell QQQ 20261231 656P x5 at 0.07 (stop): P&L -211.50"], "equity": 275.7, "cash": 275.7, "status": "live", "pending": false, "bench_value": 1000.33}

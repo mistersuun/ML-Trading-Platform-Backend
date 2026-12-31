@@ -1,20 +1,18 @@
 # Y7 Mover sprint: US$1,000 to US$200,000
 
-As of 2026-12-31T14:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
+As of 2026-12-31T15:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
 
 | | Value |
 |---|---:|
-| Equity | **US$403.95** |
+| Equity | **US$275.70** |
 | Status | live |
-| Progress to US$200,000 | 0.20% |
-| US$1,000 in SPY | US$998.82 |
-| Closed trades | 26 (10 wins) |
+| Progress to US$200,000 | 0.14% |
+| US$1,000 in SPY | US$1,000.33 |
+| Closed trades | 27 (10 wins) |
 
 ## Last check
 
-- hold QQQ 20261231 656P x5: bid 0.32 vs entry 0.48
-
-Open: QQQ 20261231 656P x5, entry 0.48 at 2026-12-31T11:24, last bid 0.32.
+- sell QQQ 20261231 656P x5 at 0.07 (stop): P&L -211.50
 
 ## Trades
 
@@ -46,3 +44,4 @@ Open: QQQ 20261231 656P x5, entry 0.48 at 2026-12-31T11:24, last bid 0.32.
 | AMD 20261223 457.5P | 2 | AMD -7.3% (2.1x a typical day) | 12-22T12:24 | 3.50 | 12-22T15:50 | 1.99 | final check | -304.60 |
 | NVDA 20261223 142C | 62 | NVDA +3.2% (1.1x a typical day) | 12-23T13:24 | 0.11 | 12-23T14:05 | 0.04 | stop | -514.60 |
 | META 20261230 695P | 40 | META -2.6% (1.1x a typical day) | 12-30T13:24 | 0.11 | 12-30T15:50 | 0.01 | final check | -452.00 |
+| QQQ 20261231 656P | 5 | QQQ -1.3% (1.0x a typical day) | 12-31T11:24 | 0.48 | 12-31T15:05 | 0.07 | stop | -211.50 |
