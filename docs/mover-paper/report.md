@@ -1,18 +1,18 @@
 # Y7 Mover sprint: US$1,000 to US$200,000
 
-As of 2026-12-30T15:50 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
+As of 2026-12-31T10:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
 
 | | Value |
 |---|---:|
 | Equity | **US$487.20** |
 | Status | live |
 | Progress to US$200,000 | 0.24% |
-| US$1,000 in SPY | US$1,011.36 |
+| US$1,000 in SPY | US$1,006.59 |
 | Closed trades | 26 (10 wins) |
 
 ## Last check
 
-- sell META 20261230 695P x40 at 0.01 (final check): P&L -452.00
+- no order: no name has moved a typical day beyond both its open and its prior close
 
 ## Trades
 

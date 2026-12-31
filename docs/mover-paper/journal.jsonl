@@ -175,3 +175,4 @@
 {"ts": "2026-12-30T14:05", "kind": "regular", "events": ["hold META 20261230 695P x40: bid 0.11 vs entry 0.11"], "equity": 913.2, "cash": 473.2, "status": "live", "pending": false, "bench_value": 1009.45}
 {"ts": "2026-12-30T15:05", "kind": "regular", "events": ["hold META 20261230 695P x40: bid 0.12 vs entry 0.11"], "equity": 953.2, "cash": 473.2, "status": "live", "pending": false, "bench_value": 1008.31}
 {"ts": "2026-12-30T15:50", "kind": "final", "events": ["sell META 20261230 695P x40 at 0.01 (final check): P&L -452.00"], "equity": 487.2, "cash": 487.2, "status": "live", "pending": false, "bench_value": 1011.36}
+{"ts": "2026-12-31T10:05", "kind": "regular", "events": ["no order: no name has moved a typical day beyond both its open and its prior close"], "equity": 487.2, "cash": 487.2, "status": "live", "pending": false, "bench_value": 1006.59}
