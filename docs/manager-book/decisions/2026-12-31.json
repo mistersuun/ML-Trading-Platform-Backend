@@ -1,0 +1,13 @@
+{
+ "asof": "2026-12-31",
+ "made_at": "2026-12-31T22:53:33Z",
+ "decision": "No new trade. Candidates: SPY 1-15 740C 1.73/1.75, QQQ 1-15 690C 1.51/1.57, SPY 1-15 695P 1.87/1.91. None met the desk's own entry condition, so no red team was run; the best-case analyst says take none (central EV per $1 +0.08 to +0.16 for the SPY call, but only through an assumed drift, -0.04 with ordinary drift; QQQ call about -0.06; SPY put about 0.00). No concrete Chinese measure was found, and any order would carry a three-day break with a possible Iran strike. Plan unchanged: a QQQ call after a close above 683.5 with China still verbal; a SPY put after concrete Chinese curbs with SPY still closing below 734.8; AMZN only after a close above 275.3 with a tighter spread.",
+ "research": {
+  "news_scout": "Oil up 6-7% (Brent 90.33) on a report that the US is weighing strikes on Iran, no decision; 15% refined-copper tariff from 1-1; 10-year 5.21%. China still verbal on the chip export law. TSLA deliveries about 1-2, ISM, JOLTS and CES 1-5, jobs 1-8, rare-earth pause expires 1-10, CPI 1-13, monthly expiry 1-15, FOMC 1-26/27.",
+  "price_scout": "Four straight down closes within 4% of the 20-day closing high: SPY (n=15) 5d median +1.34% (67% up), QQQ (n=8) -0.04% (50% up). From the year's last close to 1-15 (5 years): SPY +1.14%, QQQ +1.07% (4 of 5 up each); TSLA to 1-8 -3.10% (0 of 5 up).",
+  "options_scout": "IV percentiles (52w): SPY 53, QQQ 24, AMZN 32, TSLA 99, META 92, MSFT 91. Straddles to 1-15: SPY 2.3%, QQQ 3.4%, AMZN 4.9%, NVDA 8.4%. Tight spreads mainly in the index options.",
+  "best_case": "Take none. Ranking SPY call, SPY put, QQQ call; the SPY call's edge rests on 15 signals.",
+  "red_team": "Not run: no candidate survived its own entry test."
+ },
+ "actions": []
+}
