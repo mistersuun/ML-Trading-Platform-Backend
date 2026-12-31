@@ -1,7 +1,17 @@
 {
  "cash": 487.2000000000003,
  "position": null,
- "pending": null,
+ "pending": {
+  "ts": "2026-12-31T11:05",
+  "contract_id": 927887907,
+  "label": "QQQ 20261231 656P",
+  "underlying": "QQQ",
+  "right": "P",
+  "strike": 656.0,
+  "expiry": "20261231",
+  "reason": "QQQ -1.3% (1.0x a typical day)",
+  "seen_ask": 0.42
+ },
  "trades": [
   {
    "contract_id": 943826160,
@@ -504,8 +514,8 @@
   "stopped": false
  },
  "status": "live",
- "last_ts": "2026-12-31T10:05",
+ "last_ts": "2026-12-31T11:05",
  "inception": "2026-11-23T10:13",
  "spy_start": 721.9,
- "bench_last": 1006.59
+ "bench_last": 1000.82
 }

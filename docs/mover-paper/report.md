@@ -1,18 +1,20 @@
 # Y7 Mover sprint: US$1,000 to US$200,000
 
-As of 2026-12-31T10:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
+As of 2026-12-31T11:05 New York. Paper only; rules frozen in `PREREG.md`. Started 2026-11-23T10:13.
 
 | | Value |
 |---|---:|
 | Equity | **US$487.20** |
 | Status | live |
 | Progress to US$200,000 | 0.24% |
-| US$1,000 in SPY | US$1,006.59 |
+| US$1,000 in SPY | US$1,000.82 |
 | Closed trades | 26 (10 wins) |
 
 ## Last check
 
-- no order: no name has moved a typical day beyond both its open and its prior close
+- order: buy QQQ 20261231 656P (delayed ask 0.42); QQQ -1.3% (1.0x a typical day); movers QQQ -1.3% (1.0x)
+
+Order waiting for its fill: QQQ 20261231 656P, placed 2026-12-31T11:05.
 
 ## Trades
 
