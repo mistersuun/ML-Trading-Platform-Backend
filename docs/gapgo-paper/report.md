@@ -1,11 +1,12 @@
-# Gap-and-go day-trading paper account (as of 2026-12-30)
+# Gap-and-go day-trading paper account (as of 2026-12-31)
 
-Paper only, US$5,000 start, rules in `PREREG.md` (frozen 2026-10-16). Forward record from 2026-10-16. Equity **US$5,040.41** (+0.81%).
+Paper only, US$5,000 start, rules in `PREREG.md` (frozen 2026-10-16). Forward record from 2026-10-16. Equity **US$4,985.78** (-0.28%).
 
-38 trades, win rate 50%, mean +0.03R (t = 0.18), total P&L +40.41, max drawdown -5.6%
+39 trades, win rate 49%, mean -0.00R (t = -0.01), total P&L -14.22, max drawdown -5.6%
 
 | Date | Stock | Gap | Entry | Exits | R | P&L |
 |---|---|---:|---:|---|---:|---:|
+| 2026-12-31 | MSTR | +6.1% | 35 @ 67.64 09:45 | 35 @ 66.13 stop 09:50 | -1.08 | -54.63 |
 | 2026-12-29 | IONQ | +8.2% | 24 @ 33.70 09:35 | 24 @ 31.62 stop 13:40 | -1.02 | -52.05 |
 | 2026-12-21 | OKLO | +4.4% | 38 @ 23.96 09:35 | 38 @ 22.61 stop 10:05 | -1.03 | -53.55 |
 | 2026-12-21 | ASTS | +15.5% | 19 @ 35.05 09:35 | 19 @ 32.38 stop 12:30 | -1.01 | -52.68 |
@@ -30,10 +31,10 @@ Paper only, US$5,000 start, rules in `PREREG.md` (frozen 2026-10-16). Forward re
 | 2026-11-19 | HOOD | +5.2% | 30 @ 73.83 09:35 | 30 @ 72.05 stop 10:15 | -1.07 | -55.58 |
 | 2026-11-19 | PDD | +6.4% | 16 @ 85.08 09:35 | 16 @ 85.92 close 15:55 | +0.22 | +11.42 |
 | 2026-11-17 | NKE | +5.1% | 58 @ 40.54 09:35 | 58 @ 39.61 stop 09:35 | -1.07 | -55.95 |
-| 2026-11-11 | ORCL | +5.3% | 20 @ 125.92 09:35 | 20 @ 124.03 stop 09:50 | -0.76 | -39.80 |
 
 ## Session log (latest first)
 
+- **2026-12-31** P&L -54.63. MSTR +6.1% (trade)
 - **2026-12-30** P&L +0.00. no gap candidates
 - **2026-12-29** P&L -52.05. IONQ +8.2% (trade)
 - **2026-12-28** P&L +0.00. no gap candidates
@@ -48,6 +49,5 @@ Paper only, US$5,000 start, rules in `PREREG.md` (frozen 2026-10-16). Forward re
 - **2026-12-14** P&L +0.00. no gap candidates
 - **2026-12-11** P&L +94.24. UAL +5.6% (trade), BIDU +4.3% (trade), DAL +4.2% (daily trade limit reached)
 - **2026-12-10** P&L +0.00. no gap candidates
-- **2026-12-09** P&L +63.78. CHWY +20.1% (trade), MSTR +5.0% (trade), COIN +4.9% (daily trade limit reached)
 
 Costs: 10 bp slippage per side, US$0.005 per share (US$1 minimum). The scan uses a fixed universe of about 130 liquid US stocks, not a full-market scanner, so it misses small-cap gappers.

@@ -50,3 +50,4 @@
 {"date": "2026-12-28", "candidates": [], "pnl": 0}
 {"date": "2026-12-29", "candidates": [{"symbol": "IONQ", "gap": 0.0818, "prev_close": 29.57, "adv_shares": 21144148.7, "adv_dollar": 668617984, "result": {"trade": true, "shares": 24, "entry": 33.7037, "entry_time": "09:35", "stop": 31.65, "target": 37.811, "exits": [{"shares": 24, "price": 31.6183, "why": "stop", "time": "13:40"}], "r": -1.022, "pnl": -52.05, "fees": 2.0}}], "pnl": -52.05}
 {"date": "2026-12-30", "candidates": [], "pnl": 0}
+{"date": "2026-12-31", "candidates": [{"symbol": "MSTR", "gap": 0.0609, "prev_close": 62.42, "adv_shares": 22089626.1, "adv_dollar": 1402201113, "result": {"trade": true, "shares": 35, "entry": 67.6376, "entry_time": "09:45", "stop": 66.2, "target": 70.5127, "exits": [{"shares": 35, "price": 66.1338, "why": "stop", "time": "09:50"}], "r": -1.084, "pnl": -54.63, "fees": 2.0}}], "pnl": -54.63}
